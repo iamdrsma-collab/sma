@@ -1,0 +1,987 @@
+{
+  "programmeId": "MFT",
+  "topics": [
+    {
+      "title": "What Is Family Systems Therapy?",
+      "hook": "What is family systems therapy?",
+      "speaker": "A counseling student",
+      "problem": "What does the word systemic mean in family therapy?",
+      "lesson": [
+        "Family systems therapy looks at the family as a system of relationships rather than a collection of individuals.",
+        "A problem in one member can reflect and maintain patterns in the whole system.",
+        "The therapist attends to patterns, boundaries, roles and power.",
+        "Change in one person can change the whole system."
+      ],
+      "action": "Ask what happens around the symptom, and who does what.",
+      "line": "When one person changes, what does everyone else do?",
+      "closing": "Look at the pattern, not just the person.",
+      "keywords": [
+        "systems",
+        "patterns",
+        "family"
+      ]
+    },
+    {
+      "title": "Understanding the Genogram: A Family Therapy Tool.",
+      "hook": "What is a genogram?",
+      "speaker": "A counseling student",
+      "problem": "What is a genogram, and what is it used for?",
+      "lesson": [
+        "A genogram is a diagram of family relationships across at least three generations.",
+        "It maps relationships, major events and patterns of illness, conflict and strength.",
+        "It helps families see patterns they have not noticed.",
+        "The genogram is drawn with the family, and the family is the expert on its own history."
+      ],
+      "action": "Draw a simple genogram of your own family and look for repeating patterns.",
+      "line": "What do you notice about the pattern across the generations?",
+      "closing": "A picture can show a pattern words miss.",
+      "keywords": [
+        "genogram",
+        "family patterns",
+        "generations"
+      ]
+    },
+    {
+      "title": "How to Draw a Three-Generation Family Genogram.",
+      "hook": "How do you draw a genogram?",
+      "speaker": "A counseling student",
+      "problem": "How do I actually draw a three-generation genogram?",
+      "lesson": [
+        "Start with the person, add parents and grandparents, and use squares for males and circles for females.",
+        "Mark marriages, separations, deaths and close or conflictual relationships with standard lines.",
+        "Then add key events and ask what the family notices.",
+        "Keep it simple at first, and add detail gradually."
+      ],
+      "action": "Draw three generations, mark relationships, and ask the family what they notice.",
+      "line": "Who is in your family, and how are they connected?",
+      "closing": "Map the family, then explore the pattern.",
+      "keywords": [
+        "genogram",
+        "three generations",
+        "mapping"
+      ]
+    },
+    {
+      "title": "What Is Structural Family Therapy?",
+      "hook": "What is structural family therapy?",
+      "speaker": "A counseling student",
+      "problem": "What does a structural family therapist actually do?",
+      "lesson": [
+        "Structural family therapy focuses on the organisation of the family: boundaries, hierarchies and subsystems.",
+        "Problems can arise when boundaries are too rigid or too diffuse, or when the hierarchy is unclear.",
+        "The therapist actively helps the family restructure these patterns.",
+        "The therapist may ask family members to talk directly to each other."
+      ],
+      "action": "Map the boundaries and hierarchy, and help the family adjust them.",
+      "line": "Parents, could you two talk to each other about this?",
+      "closing": "Structure shapes how a family functions.",
+      "keywords": [
+        "structural",
+        "boundaries",
+        "hierarchy"
+      ]
+    },
+    {
+      "title": "Understanding Family Roles Through a Practical Example.",
+      "hook": "How do family roles play out?",
+      "speaker": "A counselor",
+      "problem": "Can you show how family roles affect behaviour with an example?",
+      "lesson": [
+        "In one family, the eldest child takes on the parent role when a parent is ill, and the younger child acts out.",
+        "Each role helps the family function in the moment, but it can become fixed.",
+        "The therapist helps the family return responsibilities to the adults and let the child be a child."
+      ],
+      "action": "Map who does what in the family, and ask whether each role still fits.",
+      "line": "Who looks after everyone when things go wrong?",
+      "closing": "Roles help the family, and can also trap it.",
+      "keywords": [
+        "family roles",
+        "example",
+        "responsibility"
+      ]
+    },
+    {
+      "title": "What Is Strategic Family Therapy?",
+      "hook": "What is strategic family therapy?",
+      "speaker": "A counseling student",
+      "problem": "What is strategic family therapy, and what does the therapist do?",
+      "lesson": [
+        "Strategic family therapy focuses on the patterns that keep a problem going, rather than on its origins.",
+        "The therapist gives direct tasks or instructions designed to interrupt those patterns.",
+        "It is often brief and problem-focused."
+      ],
+      "action": "Identify the pattern that keeps the problem going and design one task to interrupt it.",
+      "line": "This week, when the arguing starts, both of you pause for ten minutes.",
+      "closing": "Change the pattern, and the problem shifts.",
+      "keywords": [
+        "strategic therapy",
+        "tasks",
+        "patterns"
+      ]
+    },
+    {
+      "title": "How Family Therapists Identify Repeated Patterns.",
+      "hook": "How do therapists spot repeated patterns?",
+      "speaker": "A counseling student",
+      "problem": "How do I notice the pattern in a family rather than just the problem?",
+      "lesson": [
+        "Therapists look at what happens before and after the problem, and how each person responds.",
+        "They track sequences, such as criticism followed by withdrawal, across situations and generations.",
+        "The pattern is described as something the family does, not something one person is."
+      ],
+      "action": "Ask what happens just before and just after the problem, and who responds how.",
+      "line": "What happens next, and then what does everyone else do?",
+      "closing": "Describe the sequence, not the person.",
+      "keywords": [
+        "patterns",
+        "sequences",
+        "formulation"
+      ]
+    },
+    {
+      "title": "What Is Family Sculpting in Therapy?",
+      "hook": "What is family sculpting?",
+      "speaker": "A counseling student",
+      "problem": "What is family sculpting, and what is it for?",
+      "lesson": [
+        "Family sculpting uses posture and distance to show how family members experience their relationships.",
+        "One person positions the others, then the family discusses what the sculpture shows.",
+        "It can reveal closeness, distance, alliances and tension that are hard to put into words."
+      ],
+      "action": "Invite one family member to place the others, then ask what each person notices.",
+      "line": "Where would you place everyone, and how would they stand?",
+      "closing": "A picture can show what words cannot.",
+      "keywords": [
+        "family sculpting",
+        "experiential",
+        "relationships"
+      ]
+    },
+    {
+      "title": "How to Conduct a Family Therapy Session.",
+      "hook": "How do you conduct a family session?",
+      "speaker": "A counselor",
+      "problem": "How do I structure a family therapy session?",
+      "lesson": [
+        "Begin by agreeing who is present, the focus, and ground rules such as one speaker at a time and no insults.",
+        "Invite each member's view, track the pattern, and intervene to keep the conversation safe.",
+        "End by summarising, agreeing any actions and checking that everyone is safe to leave."
+      ],
+      "action": "Set ground rules, hear each member, name the pattern, and close with agreed actions.",
+      "line": "We have five minutes left. What is one thing you are taking away?",
+      "closing": "Structure and warmth make family sessions safe.",
+      "keywords": [
+        "family session",
+        "ground rules",
+        "structure"
+      ]
+    },
+    {
+      "title": "Why Every Family Member Deserves to Be Heard.",
+      "hook": "Why should every family member be heard?",
+      "speaker": "A counselor",
+      "problem": "In some families, one person's voice dominates. Why does that matter?",
+      "lesson": [
+        "Each family member holds a different view of the same situation, and each view affects the others.",
+        "When one voice dominates, others may withdraw, comply or act out.",
+        "Being heard does not mean getting one's own way; it means being taken seriously."
+      ],
+      "action": "Give each member a turn, protect quieter voices, and summarise what you heard.",
+      "line": "I want to hear from everyone. Let's take turns.",
+      "closing": "Every voice shapes the family.",
+      "keywords": [
+        "listening",
+        "family",
+        "inclusion"
+      ]
+    },
+    {
+      "title": "Five Questions Every Couple Should Discuss Before Marriage.",
+      "hook": "What should couples discuss before marriage?",
+      "speaker": "An engaged couple",
+      "problem": "We are engaged, but we haven't talked about the big things. Where do we start?",
+      "lesson": [
+        "Discuss values and goals, finances, children and parenting, family and friends, and how you handle conflict.",
+        "Also talk about expectations of roles, faith, career and where you will live.",
+        "The aim is not to agree on everything, but to understand and plan."
+      ],
+      "action": "Choose one question each week and talk it through before the wedding.",
+      "line": "What do you expect our life to look like in five years?",
+      "closing": "Understand before you commit.",
+      "keywords": [
+        "premarital",
+        "questions",
+        "expectations"
+      ]
+    },
+    {
+      "title": "Why Couples Should Discuss Finances Before Marriage.",
+      "hook": "Why discuss money before marriage?",
+      "speaker": "An engaged couple",
+      "problem": "We have different attitudes to money, and we haven't talked about it properly.",
+      "lesson": [
+        "Money reflects values, security, family habits and expectations about roles.",
+        "Discuss income, debt, savings, spending, housing and how decisions will be made.",
+        "Agreeing a simple plan and a regular money meeting prevents later conflict.",
+        "Money styles often come from the families people grew up in."
+      ],
+      "action": "Share your financial position honestly and agree how you will manage money together.",
+      "line": "How do you feel about debt, savings and spending?",
+      "closing": "Talk about money before it becomes a fight.",
+      "keywords": [
+        "finances",
+        "premarital",
+        "planning"
+      ]
+    },
+    {
+      "title": "Understanding Expectations Before Marriage.",
+      "hook": "What expectations should couples discuss?",
+      "speaker": "An engaged couple",
+      "problem": "We assumed we wanted the same things. Now we are finding out we don't.",
+      "lesson": [
+        "Expectations about roles, family involvement, career, faith, children and lifestyle are often unspoken.",
+        "Unspoken expectations can become sources of disappointment and conflict.",
+        "Talking about them early helps couples plan and compromise.",
+        "Expectations can also change after marriage, so keep the conversation open."
+      ],
+      "action": "Each write down your expectations of marriage, then compare them openly.",
+      "line": "What did you expect marriage to be like?",
+      "closing": "Make expectations explicit, then negotiate.",
+      "keywords": [
+        "expectations",
+        "roles",
+        "premarital"
+      ]
+    },
+    {
+      "title": "How to Discuss Children Before Getting Married.",
+      "hook": "Should couples discuss children before marriage?",
+      "speaker": "An engaged couple",
+      "problem": "One of us wants children and the other is unsure. We keep avoiding it.",
+      "lesson": [
+        "Whether to have children, how many and when is a major life decision.",
+        "It involves values, career plans, finances, health and family expectations.",
+        "It is better discussed before marriage than assumed.",
+        "Couples can also discuss parenting values and how they were raised."
+      ],
+      "action": "Talk openly about whether, when and how you would like to have children.",
+      "line": "Do you want children, and what would that mean for us?",
+      "closing": "Do not assume. Discuss it.",
+      "keywords": [
+        "children",
+        "premarital",
+        "decisions"
+      ]
+    },
+    {
+      "title": "Why Premarital Counseling Is Important.",
+      "hook": "Why is premarital counseling important?",
+      "speaker": "A prospective client",
+      "problem": "We're happy. Why would we need premarital counseling?",
+      "lesson": [
+        "Premarital counseling gives couples a structured way to discuss expectations, finances, family and communication.",
+        "It builds skills for conflict, repair and decision-making before problems arise.",
+        "It is preparation for a long-term relationship, not a sign of trouble.",
+        "It can be brief, and it is not a test."
+      ],
+      "action": "Book a few sessions with a qualified counselor and bring your questions.",
+      "line": "What do we need to understand about each other before we marry?",
+      "closing": "Prepare for marriage, not just the wedding.",
+      "keywords": [
+        "premarital counseling",
+        "preparation",
+        "skills"
+      ]
+    },
+    {
+      "title": "What Couples Should Know About Emotional Compatibility.",
+      "hook": "What is emotional compatibility?",
+      "speaker": "An engaged couple",
+      "problem": "We get on well, but we handle feelings very differently. Is that a problem?",
+      "lesson": [
+        "Emotional compatibility is how two people express feelings, respond to stress and repair after conflict.",
+        "Differences are normal; what matters is whether each can respond to the other's needs.",
+        "Compatibility can be strengthened through communication and willingness to understand.",
+        "Compatibility is not fixed; it is built and rebuilt."
+      ],
+      "action": "Talk about how you each express and want to receive support.",
+      "line": "When you're upset, what do you need from me?",
+      "closing": "Compatibility grows through understanding.",
+      "keywords": [
+        "compatibility",
+        "emotions",
+        "support"
+      ]
+    },
+    {
+      "title": "How to Discuss Household Responsibilities Before Marriage.",
+      "hook": "How should couples divide household work?",
+      "speaker": "An engaged couple",
+      "problem": "We both assume the other will do the chores. How do we sort it out?",
+      "lesson": [
+        "Assumptions about who does what can become a major source of resentment.",
+        "Discuss tasks, preferences, time and fairness, and review the arrangement regularly.",
+        "Fairness is not always an equal split; it is an agreed and appreciated one."
+      ],
+      "action": "List all the tasks, decide who does what, and review the agreement monthly.",
+      "line": "Which tasks do you prefer, and which do you dislike?",
+      "closing": "Agree the split, then review it.",
+      "keywords": [
+        "household",
+        "fairness",
+        "roles"
+      ]
+    },
+    {
+      "title": "Understanding Personal Boundaries Before Marriage.",
+      "hook": "What boundaries should couples discuss?",
+      "speaker": "An engaged couple",
+      "problem": "How do we keep our own space and friendships once we are married?",
+      "lesson": [
+        "Healthy boundaries protect time, energy, privacy, friendships and family relationships.",
+        "Couples benefit from discussing time alone, contact with family, digital privacy and personal space.",
+        "Boundaries work best when agreed, not assumed, and when they are flexible.",
+        "Boundaries with family and friends are easier to agree before they become a problem."
+      ],
+      "action": "Discuss what time, privacy and relationships each of you needs.",
+      "line": "What do you need for yourself each week?",
+      "closing": "Clear boundaries protect closeness.",
+      "keywords": [
+        "boundaries",
+        "privacy",
+        "autonomy"
+      ]
+    },
+    {
+      "title": "Five Topics Couples Should Never Ignore Before Marriage.",
+      "hook": "Which topics should couples never ignore?",
+      "speaker": "A counseling student",
+      "problem": "Which topics are risky to leave undiscussed before marriage?",
+      "lesson": [
+        "Do not ignore finances and debt, children, family involvement, conflict and repair, and health or substance use.",
+        "Also discuss expectations about roles, career, faith and where you will live.",
+        "Unspoken assumptions in these areas often become recurring conflicts.",
+        "Each topic is easier to discuss before there is pressure."
+      ],
+      "action": "Work through the five topics one at a time, honestly and without pressure.",
+      "line": "Which of these have we not talked about yet?",
+      "closing": "Silence is not agreement.",
+      "keywords": [
+        "premarital",
+        "topics",
+        "assumptions"
+      ]
+    },
+    {
+      "title": "How to Prepare for the Transition Into Married Life.",
+      "hook": "How do you prepare for married life?",
+      "speaker": "An engaged couple",
+      "problem": "The wedding is planned, but we haven't prepared for the marriage itself.",
+      "lesson": [
+        "The transition into marriage involves new roles, routines, finances and family relationships.",
+        "Couples adjust better when they discuss expectations, keep some individual time and build shared routines.",
+        "Adjustment takes time; early difficulties are normal.",
+        "Keep the conversation going after the wedding."
+      ],
+      "action": "Agree on routines, roles and time together, and review them after the first months.",
+      "line": "What do we want our ordinary week to look like?",
+      "closing": "Prepare for the marriage, not only the wedding.",
+      "keywords": [
+        "transition",
+        "routines",
+        "adjustment"
+      ]
+    },
+    {
+      "title": "How Separation Affects Family Relationships.",
+      "hook": "How does separation affect a family?",
+      "speaker": "A parent",
+      "problem": "We are separating, and I don't know what it will do to the family.",
+      "lesson": [
+        "Separation changes roles, routines, finances, living arrangements and family relationships.",
+        "Family members may experience loss, relief, anger, guilt and uncertainty, often at different times.",
+        "Clear communication, predictable routines and support help people adjust."
+      ],
+      "action": "Explain what will change and what will stay the same, and keep routines steady.",
+      "line": "We will live in separate homes. Our care for you stays the same.",
+      "closing": "Clarity and routine ease the change.",
+      "keywords": [
+        "separation",
+        "roles",
+        "routine"
+      ]
+    },
+    {
+      "title": "What Children Need During Parental Divorce.",
+      "hook": "What do children need during a divorce?",
+      "speaker": "A parent",
+      "problem": "We're divorcing. What do the children need most right now?",
+      "lesson": [
+        "Children need clear, age-appropriate information, reassurance that they are not to blame, and predictable routines.",
+        "They need to be kept out of adult conflict and not used as messengers.",
+        "They need both parents' love and involvement where it is safe."
+      ],
+      "action": "Tell the children together if safe, avoid blame, and keep routines and relationships steady.",
+      "line": "You did not cause this. We both love you, and your routine stays.",
+      "closing": "Children need clarity, routine and both parents.",
+      "keywords": [
+        "divorce",
+        "children's needs",
+        "routine"
+      ]
+    },
+    {
+      "title": "How to Discuss Divorce With Children.",
+      "hook": "How do you tell children about divorce?",
+      "speaker": "A parent",
+      "problem": "How do I tell my children about the divorce without blaming their father?",
+      "lesson": [
+        "Use simple, honest language suited to the child's age, and say what will change and what will stay the same.",
+        "Avoid blame and adult details; children should not be asked to choose sides.",
+        "Repeat the message as needed, and answer questions calmly."
+      ],
+      "action": "Plan the conversation, tell them together if safe, and answer questions without blaming.",
+      "line": "We have decided to live in separate homes. You did not cause this.",
+      "closing": "Tell the truth. Skip the blame.",
+      "keywords": [
+        "divorce",
+        "communication",
+        "reassurance"
+      ]
+    },
+    {
+      "title": "Understanding Co-Parenting After Divorce.",
+      "hook": "How does co-parenting work after divorce?",
+      "speaker": "A parent",
+      "problem": "We are divorced, and every handover turns into an argument.",
+      "lesson": [
+        "Co-parenting works best when the child's needs are the shared priority.",
+        "Predictable routines, clear communication and no criticism of the other parent help.",
+        "Children do better when they are not used as messengers or asked to take sides.",
+        "A written schedule reduces misunderstandings."
+      ],
+      "action": "Use a short, factual communication method and agree the schedule in advance.",
+      "line": "Here is the pickup time and what she needs for school.",
+      "closing": "Keep the child out of the middle.",
+      "keywords": [
+        "co-parenting",
+        "routine",
+        "child-centred"
+      ]
+    },
+    {
+      "title": "Why Former Partners Need Healthy Communication Boundaries.",
+      "hook": "Why do former partners need boundaries?",
+      "speaker": "A parent",
+      "problem": "After the divorce, my ex still calls and messages at all hours. How do I handle it?",
+      "lesson": [
+        "Clear boundaries protect both former partners and the children from ongoing conflict.",
+        "Agree how, when and about what you will communicate, and keep messages factual.",
+        "Children should not be used to pass messages between parents."
+      ],
+      "action": "Agree a communication channel and times, and keep messages brief and child-focused.",
+      "line": "I'll reply to messages about the children between nine and five.",
+      "closing": "Clear boundaries protect everyone.",
+      "keywords": [
+        "boundaries",
+        "co-parenting",
+        "communication"
+      ]
+    },
+    {
+      "title": "How Remarriage Changes Family Dynamics.",
+      "hook": "How does remarriage change a family?",
+      "speaker": "A parent",
+      "problem": "We are getting married again. How do we prepare the children?",
+      "lesson": [
+        "Remarriage brings new roles, relationships, routines and loyalties into the family.",
+        "Children may feel loyalty conflicts, loss or fear of being replaced.",
+        "Clear roles, fair routines and one-to-one time with each parent help.",
+        "Children may need time to accept a new adult, and that is not a rejection of the couple."
+      ],
+      "action": "Discuss roles and routines together, and protect time with each child.",
+      "line": "Our family is changing. Your place in it is secure.",
+      "closing": "Remarriage changes roles. Security matters.",
+      "keywords": [
+        "remarriage",
+        "roles",
+        "loyalty"
+      ]
+    },
+    {
+      "title": "Understanding Step-Family Relationships.",
+      "hook": "How do step-family relationships work?",
+      "speaker": "A parent",
+      "problem": "My stepchild and I are polite, but there is no real warmth. Is that normal?",
+      "lesson": [
+        "Step-relationships take time and cannot be forced; warmth often grows slowly.",
+        "Children may feel loyalty to their other parent or fear losing their place in the family.",
+        "The adults should lead on rules and care, while allowing the relationship to develop."
+      ],
+      "action": "Let the relationship develop at the child's pace, and keep the couple as the parenting team.",
+      "line": "You don't have to love me yet. We can take our time.",
+      "closing": "Step-relationships grow slowly.",
+      "keywords": [
+        "step-family",
+        "loyalty",
+        "patience"
+      ]
+    },
+    {
+      "title": "How to Help Children Adjust to a New Family Structure.",
+      "hook": "How do children adjust to a new family?",
+      "speaker": "A parent",
+      "problem": "The children are struggling with our new family arrangement. How can I help?",
+      "lesson": [
+        "Children need time, predictable routines and reassurance that they are loved and not to blame.",
+        "They may show distress through behaviour, sleep problems or withdrawal.",
+        "One-to-one time with each parent and clear, fair rules help.",
+        "Avoid expecting children to feel happy about the change straight away."
+      ],
+      "action": "Keep routines, give one-to-one time, and seek support if difficulties persist.",
+      "line": "We are a new family. We will work it out together.",
+      "closing": "Patience, routine and fairness.",
+      "keywords": [
+        "adjustment",
+        "new family",
+        "routine"
+      ]
+    },
+    {
+      "title": "When Reconciliation May Not Be Safe or Appropriate.",
+      "hook": "When is reconciliation not safe?",
+      "speaker": "A counselor",
+      "problem": "A client wants to return to a partner who has been violent. How do I respond?",
+      "lesson": [
+        "Reconciliation is not safe or appropriate when there is violence, coercive control, threats or ongoing abuse.",
+        "Leaving and returning can be the most dangerous time, so safety planning matters.",
+        "The counselor should support the person's autonomy while prioritising safety and specialist advice."
+      ],
+      "action": "Work with a specialist domestic abuse service to make a safety plan.",
+      "line": "Your safety comes first. Let's plan with people who do this every day.",
+      "closing": "Safety comes before reconciliation.",
+      "keywords": [
+        "reconciliation",
+        "domestic abuse",
+        "safety planning"
+      ],
+      "flags": [
+        "crisis"
+      ]
+    },
+    {
+      "title": "The Role of Family Therapy During Major Family Transitions.",
+      "hook": "How does family therapy help in transitions?",
+      "speaker": "A counseling student",
+      "problem": "How can family therapy help when a family is going through a big change?",
+      "lesson": [
+        "Family therapy can help families talk about a transition, clarify roles and support each member.",
+        "It offers a neutral space to express feelings and agree on new routines.",
+        "It is useful for separation, remarriage, illness, bereavement, migration and other major changes."
+      ],
+      "action": "Seek a family therapist when a transition is causing distress or conflict.",
+      "line": "What has changed for each of you, and what do you need now?",
+      "closing": "Transitions are easier when a family can talk.",
+      "keywords": [
+        "transitions",
+        "family therapy",
+        "roles"
+      ]
+    },
+    {
+      "title": "A Couple Who Argue About Money Every Week.",
+      "hook": "A couple who argue about money.",
+      "speaker": "A couple",
+      "problem": "We have the same argument about money every week, and nothing changes.",
+      "lesson": [
+        "The argument may be about security, fairness, control or fear rather than the amount itself.",
+        "Different money histories can make the same purchase feel safe to one person and risky to the other.",
+        "A regular, blame-free money meeting and one shared goal can change the pattern."
+      ],
+      "action": "Set a weekly money meeting, agree one shared goal, and keep the conversation blame-free.",
+      "line": "What are we each worried about when we talk about money?",
+      "closing": "Money is the topic. The need is underneath.",
+      "keywords": [
+        "money",
+        "recurring conflict",
+        "shared goals"
+      ]
+    },
+    {
+      "title": "A Husband and Wife Who Have Stopped Communicating.",
+      "hook": "A couple who have stopped talking.",
+      "speaker": "A couple",
+      "problem": "We haven't really talked in months. We just coexist.",
+      "lesson": [
+        "Silence can become a protective habit after repeated arguments.",
+        "The first task is to create a safe, structured way to talk.",
+        "A therapist can help the couple slow the pace and hear each other.",
+        "The therapist may start by asking each partner to describe a typical day, rather than the problem."
+      ],
+      "action": "Agree a short, structured conversation with one speaker at a time.",
+      "line": "Can we take ten minutes, with no interrupting?",
+      "closing": "Structure first. Then the words can come.",
+      "keywords": [
+        "communication",
+        "structure",
+        "safety"
+      ]
+    },
+    {
+      "title": "A Couple Experiencing Trust Issues After Infidelity.",
+      "hook": "A couple dealing with infidelity.",
+      "speaker": "A couple",
+      "problem": "One of us had an affair, and we don't know whether to stay or leave.",
+      "lesson": [
+        "Infidelity is a significant breach of trust that can cause symptoms similar to trauma.",
+        "Decisions about the future do not need to be made immediately.",
+        "If both choose to work on the relationship, honesty, accountability and time are needed."
+      ],
+      "action": "Pause major decisions, seek a safe space to talk, and get professional support.",
+      "line": "We don't have to decide today. We need to understand what happened.",
+      "closing": "Rush nothing. Decide with support.",
+      "keywords": [
+        "infidelity",
+        "trust",
+        "support"
+      ]
+    },
+    {
+      "title": "Parents Who Cannot Agree on How to Discipline Their Children.",
+      "hook": "Parents who disagree on discipline.",
+      "speaker": "A couple",
+      "problem": "We discipline differently, and the children play us off against each other.",
+      "lesson": [
+        "Children need consistent limits, and differing styles can create confusion.",
+        "Underlying differences may be about values, fear or the meaning of discipline.",
+        "A shared core of rules, agreed in private, gives children predictability.",
+        "Children notice when parents disagree, and may test the rule."
+      ],
+      "action": "Agree three core rules together, and back each other up in front of the children.",
+      "line": "Let's agree our three rules before we talk to the children.",
+      "closing": "Agree in private. Present a united front.",
+      "keywords": [
+        "parenting styles",
+        "consistency",
+        "rules"
+      ]
+    },
+    {
+      "title": "A Family Experiencing Conflict Between Two Generations.",
+      "hook": "A family split between two generations.",
+      "speaker": "A family member",
+      "problem": "My parents and I argue about how to raise my children. It is constant.",
+      "lesson": [
+        "Two generations may hold different beliefs about parenting, respect, roles and independence.",
+        "The conflict can reflect loyalty, cultural expectations and a wish to protect the children.",
+        "A family therapist can help each generation be heard and agree on roles."
+      ],
+      "action": "Agree that the parents make the decisions, and listen to the grandparents' concerns.",
+      "line": "We value your advice. We will decide this as the parents.",
+      "closing": "Respect both generations. Clarify the roles.",
+      "keywords": [
+        "generations",
+        "parenting",
+        "roles"
+      ]
+    },
+    {
+      "title": "A Newly Married Couple Struggling With Expectations.",
+      "hook": "A newly married couple struggling.",
+      "speaker": "A couple",
+      "problem": "We expected marriage to feel easy, but we are disappointed and arguing.",
+      "lesson": [
+        "Newly married couples may carry unspoken expectations about roles, affection, money and family.",
+        "Disappointment can turn into criticism or withdrawal when expectations are not discussed.",
+        "Early adjustment is normal; talking openly and agreeing on routines helps.",
+        "A therapist can help the couple say what each had hoped for."
+      ],
+      "action": "Each name one expectation that has not been met, and discuss it calmly.",
+      "line": "What did you expect marriage to feel like?",
+      "closing": "Say the expectation. Then negotiate.",
+      "keywords": [
+        "newly married",
+        "expectations",
+        "adjustment"
+      ]
+    },
+    {
+      "title": "A Couple Who Feel Emotionally Disconnected.",
+      "hook": "A couple who feel disconnected.",
+      "speaker": "A couple",
+      "problem": "We get through the day fine, but at night we feel like flatmates.",
+      "lesson": [
+        "Emotional disconnection can follow years of small missed bids for connection.",
+        "Couples may be busy, stressed or protecting themselves from old hurts.",
+        "Small daily moments of attention and honest sharing can rebuild closeness.",
+        "Reconnection often starts with noticing one small bid and turning toward it."
+      ],
+      "action": "Set aside ten minutes each day to check in, without screens or criticism.",
+      "line": "How are you really feeling today?",
+      "closing": "Closeness is rebuilt in small moments.",
+      "keywords": [
+        "disconnection",
+        "connection",
+        "check-in"
+      ]
+    },
+    {
+      "title": "A Parent Who Feels Rejected by a Teenage Child.",
+      "hook": "A parent who feels rejected.",
+      "speaker": "A parent",
+      "problem": "My teenager barely speaks to me. I feel like I've lost my child.",
+      "lesson": [
+        "Disconnection can follow conflict, busy schedules, or a teenager's push for independence.",
+        "Pursuing or criticising often increases distance.",
+        "Small, non-demanding moments of connection rebuild the relationship.",
+        "The parent can stay available, keep the door open and respect the teenager's need for privacy."
+      ],
+      "action": "Offer low-pressure time together and listen without correcting.",
+      "line": "I'm here if you want company. No lecture, I promise.",
+      "closing": "Connection grows in small, pressure-free moments.",
+      "keywords": [
+        "connection",
+        "listening",
+        "low pressure"
+      ]
+    },
+    {
+      "title": "A Blended Family Struggling to Adjust.",
+      "hook": "A blended family struggling.",
+      "speaker": "A parent",
+      "problem": "Our two families have moved in together, and the children fight constantly.",
+      "lesson": [
+        "Blended families need time; relationships and loyalty cannot be forced.",
+        "Children may feel rivalry, loss or loyalty conflicts with the other parent.",
+        "Clear roles, fair rules, predictable routines and one-to-one time help.",
+        "The couple's relationship should be protected, because it holds the family together."
+      ],
+      "action": "Clarify roles, agree rules together, and protect one-to-one time with each child.",
+      "line": "What is each person's role in this house?",
+      "closing": "Clear roles and fairness reduce rivalry.",
+      "keywords": [
+        "blended family",
+        "roles",
+        "fairness"
+      ]
+    },
+    {
+      "title": "How a Marriage Therapist Helps a Couple Identify Repeated Conflict Patterns.",
+      "hook": "How does a therapist spot a pattern?",
+      "speaker": "A counseling student",
+      "problem": "A couple keeps having the same fight. How does the therapist help them see it?",
+      "lesson": [
+        "The therapist asks each partner what they do when the conflict starts and what happens next.",
+        "The sequence is drawn out and named as a pattern, such as pursue and withdraw.",
+        "The couple then chooses one place to interrupt the pattern."
+      ],
+      "action": "Map the sequence with the couple and agree one small change to interrupt it.",
+      "line": "When you ask for more, he pulls back, and you feel more alone.",
+      "closing": "Name the pattern to change it.",
+      "keywords": [
+        "conflict patterns",
+        "cycle",
+        "interruption"
+      ]
+    },
+    {
+      "title": "What Does a Marriage and Family Therapist Actually Do?",
+      "hook": "What does a family therapist do?",
+      "speaker": "A prospective student",
+      "problem": "What does a marriage and family therapist do in practice?",
+      "lesson": [
+        "Family therapists help couples and families see the patterns that keep them stuck.",
+        "They create a safe space for each member to be heard.",
+        "They teach practical skills for communication, conflict and connection.",
+        "They also screen for safety and refer when needed."
+      ],
+      "action": "Observe a family session and ask the therapist what they are working on.",
+      "line": "The therapist helps the family hear each other in a new way.",
+      "closing": "Families change when the pattern changes.",
+      "keywords": [
+        "family therapy",
+        "patterns",
+        "practice"
+      ]
+    },
+    {
+      "title": "Marriage Counseling vs. Family Therapy: What's the Difference?",
+      "hook": "Marriage counseling or family therapy?",
+      "speaker": "A student",
+      "problem": "What is the difference between marriage counseling and family therapy?",
+      "lesson": [
+        "Marriage counseling focuses on the couple's relationship, communication and conflict.",
+        "Family therapy focuses on patterns across the whole family, including parents, children and other members.",
+        "The approaches overlap; the difference is mainly who is in the room and what is the focus.",
+        "Both use similar skills."
+      ],
+      "action": "Choose the service that fits the problem, and ask the therapist about their approach.",
+      "line": "Who should be involved in the sessions, and why?",
+      "closing": "Same skills, different focus.",
+      "keywords": [
+        "marriage counseling",
+        "family therapy",
+        "focus"
+      ]
+    },
+    {
+      "title": "Five Skills Every Marriage and Family Therapist Should Develop.",
+      "hook": "What skills does a family therapist need?",
+      "speaker": "A counseling student",
+      "problem": "Which skills matter most in marriage and family therapy?",
+      "lesson": [
+        "Core skills include multi-partial listening, observing interaction patterns, managing conflict in the room and clear goal-setting.",
+        "Therapists also need self-awareness, cultural humility and strong ethical judgement.",
+        "These are developed through training, supervision and practice.",
+        "Therapists also need to keep their own reactions in check during heated sessions."
+      ],
+      "action": "Practise observing the interaction, not just the words, in every session.",
+      "line": "What is happening between them right now?",
+      "closing": "Watch the dance, not only the dancers.",
+      "keywords": [
+        "skills",
+        "observation",
+        "supervision"
+      ]
+    },
+    {
+      "title": "Why Family Systems Theory Is Important.",
+      "hook": "Why is family systems theory important?",
+      "speaker": "A counseling student",
+      "problem": "Why should counselors learn family systems theory?",
+      "lesson": [
+        "Family systems theory shows how behaviour is shaped by relationships, roles and context.",
+        "It prevents blaming one person for a problem that involves many.",
+        "It supports fairer, more effective interventions with couples and families.",
+        "It also helps counselors see how culture and community shape family life."
+      ],
+      "action": "Ask who else is involved in the problem and how they respond.",
+      "line": "Who else is affected by this, and how do they respond?",
+      "closing": "See the whole web, not one thread.",
+      "keywords": [
+        "systems theory",
+        "context",
+        "patterns"
+      ]
+    },
+    {
+      "title": "What Happens During a Professional Couples Assessment?",
+      "hook": "What happens in a couples assessment?",
+      "speaker": "A counseling student",
+      "problem": "What does a professional couples assessment involve?",
+      "lesson": [
+        "The assessment hears both partners' views of the problem, the relationship history and current functioning.",
+        "It explores communication, conflict, repair, strengths, stressors and family background.",
+        "It screens for safety and risk, and ends with agreed goals.",
+        "Both partners are asked separately about safety."
+      ],
+      "action": "Prepare by noting what you each want to change and what you value in the relationship.",
+      "line": "What brought you here, and what would you like to be different?",
+      "closing": "An assessment is a map, not a verdict.",
+      "keywords": [
+        "couples assessment",
+        "safety",
+        "goals"
+      ]
+    },
+    {
+      "title": "Five Career Opportunities in Marriage and Family Therapy.",
+      "hook": "Where can family therapists work?",
+      "speaker": "A prospective student",
+      "problem": "What careers are open to a marriage and family therapist?",
+      "lesson": [
+        "Family therapists work in private practice, hospitals, community agencies, schools, rehabilitation services and family courts.",
+        "Some focus on clinical work, others on prevention, education, research or management.",
+        "Licensure and scope vary by jurisdiction.",
+        "Some therapists also work with groups, schools, communities and organisations, and with people who may never reach a clinic."
+      ],
+      "action": "Research settings that interest you and the credentials they require.",
+      "line": "Which setting matches how you want to work?",
+      "closing": "Many settings, one shared purpose.",
+      "keywords": [
+        "careers",
+        "settings",
+        "licensure"
+      ]
+    },
+    {
+      "title": "Why Family Therapy Is Important in Modern Society.",
+      "hook": "Why is family therapy important today?",
+      "speaker": "A prospective student",
+      "problem": "Why does family therapy matter in the world we live in now?",
+      "lesson": [
+        "Families face stress from economic pressure, migration, technology, illness and changing roles.",
+        "Family therapy offers evidence-based ways to strengthen relationships and resolve conflict.",
+        "Stronger relationships support mental health, child development and community wellbeing.",
+        "It also helps families adapt to change without blaming one member."
+      ],
+      "action": "Look at the needs in your community and consider where family therapy could help.",
+      "line": "What problem in your community would you most like to help solve?",
+      "closing": "Strong relationships build strong communities.",
+      "keywords": [
+        "relevance",
+        "relationships",
+        "community"
+      ]
+    },
+    {
+      "title": "What Do Students Study in a Master's in Marriage and Family Therapy?",
+      "hook": "What do MFT students study?",
+      "speaker": "A prospective student",
+      "problem": "What would I actually study in a Master's in Marriage and Family Therapy?",
+      "lesson": [
+        "Programmes typically cover family systems theory, human development, couples and family assessment, therapeutic techniques and ethics.",
+        "They include supervised clinical practice and research methods.",
+        "Content, duration and licensure outcomes vary by institution and jurisdiction.",
+        "Students also learn about diversity and culture in family life."
+      ],
+      "action": "Request the current programme handbook and check the licensure route in your jurisdiction.",
+      "line": "What are the modules, the supervised hours and the career outcomes?",
+      "closing": "Study the systems and the practice together.",
+      "keywords": [
+        "curriculum",
+        "supervised practice",
+        "licensure"
+      ]
+    },
+    {
+      "title": "A Day in the Life of a Marriage and Family Therapist.",
+      "hook": "What does a family therapist's day look like?",
+      "speaker": "A prospective student",
+      "problem": "What does a marriage and family therapist do in a typical day?",
+      "lesson": [
+        "A day may include sessions with couples, families or individuals, assessments and meetings with other professionals.",
+        "There is also documentation, supervision, phone calls and coordination with schools or services.",
+        "The work is varied, and the emotional load is real."
+      ],
+      "action": "Shadow a family therapist and ask about the parts of the job that are not sessions.",
+      "line": "The sessions are the visible work. The rest keeps them useful.",
+      "closing": "Varied days, lasting impact.",
+      "keywords": [
+        "daily work",
+        "sessions",
+        "supervision"
+      ]
+    },
+    {
+      "title": "Why Study for a Master's in Marriage and Family Therapy at TBU-GE USA?",
+      "hook": "Why study family therapy at TBU-GE USA?",
+      "speaker": "A prospective student",
+      "problem": "Why should I consider studying marriage and family therapy at TBU-GE USA?",
+      "lesson": [
+        "The programme is designed to build knowledge of relationships and family systems, counseling skills and professional practice.",
+        "It can prepare graduates for work with couples, families and communities.",
+        "Prospective students should verify the programme details, entry requirements and licensure route for their jurisdiction."
+      ],
+      "action": "Request the current programme information and check the licensure requirements where you will practise.",
+      "line": "What are the programme structure, entry requirements and career outcomes?",
+      "closing": "Learn the systems. Strengthen the relationships.",
+      "keywords": [
+        "programme",
+        "careers",
+        "verified information"
+      ]
+    }
+  ]
+}

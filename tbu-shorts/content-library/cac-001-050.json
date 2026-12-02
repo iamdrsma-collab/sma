@@ -1,0 +1,967 @@
+{
+  "programmeId": "CAC",
+  "topics": [
+    {
+      "title": "Why Does a Child Suddenly Become Aggressive?",
+      "hook": "Why does a calm child suddenly turn aggressive?",
+      "speaker": "A parent",
+      "problem": "My seven-year-old has started hitting when he doesn't get his way. It came out of nowhere.",
+      "lesson": [
+        "Sudden aggression is usually a signal, not a personality change.",
+        "It often follows a new stressor such as a new sibling, a school change or tiredness.",
+        "The behaviour communicates a feeling the child cannot yet put into words."
+      ],
+      "action": "Look for what changed, name the feeling, and set a calm, firm limit.",
+      "line": "I can see you're angry. Hitting is not okay. Let's find another way to show it.",
+      "closing": "Behaviour is communication. Look for the need.",
+      "keywords": [
+        "aggression",
+        "triggers",
+        "limits"
+      ]
+    },
+    {
+      "title": "Five Reasons Children Refuse to Listen.",
+      "hook": "Why does your child seem to ignore you?",
+      "speaker": "A parent",
+      "problem": "I ask my daughter to do something three times and she still doesn't move. It's exhausting.",
+      "lesson": [
+        "Children may not respond because they are absorbed, overwhelmed, tired, unsure what to do, or testing a boundary.",
+        "Attention is limited, and instructions given from across the room often do not register.",
+        "Repeated commands can turn listening into a battle."
+      ],
+      "action": "Get close, say the child's name, give one clear instruction, and wait.",
+      "line": "Come here, please. Put your shoes on.",
+      "closing": "Connect before you direct.",
+      "keywords": [
+        "attention",
+        "instructions",
+        "connection"
+      ]
+    },
+    {
+      "title": "What Is Your Child Trying to Communicate Through Crying?",
+      "hook": "What is your child saying through tears?",
+      "speaker": "A parent",
+      "problem": "My toddler cries for what feels like hours, and I can't tell what he wants.",
+      "lesson": [
+        "Crying is a signal, not a behaviour to be silenced.",
+        "The context helps: hunger, tiredness, pain, fear, frustration or a need for comfort.",
+        "Comfort comes before correction; a calm adult helps the child return to calm.",
+        "Over time, a child learns that feelings can be expressed and understood."
+      ],
+      "action": "Check the basics, name what you see, and stay close.",
+      "line": "You're upset. I'm here. Let's work out what you need.",
+      "closing": "Every cry is a message. Listen first.",
+      "keywords": [
+        "crying",
+        "needs",
+        "co-regulation"
+      ]
+    },
+    {
+      "title": "Why Some Children Prefer Playing Alone.",
+      "hook": "Is it a problem if a child plays alone?",
+      "speaker": "A parent",
+      "problem": "My son is happy on his own for hours. Should I worry that he has no friends?",
+      "lesson": [
+        "Solitary play can be a normal preference and a sign of growing concentration.",
+        "Concern grows when a child seems lonely, is rejected, or cannot join play when they want to.",
+        "The child's mood matters more than the amount of time alone."
+      ],
+      "action": "Observe how the child feels and offer low-pressure chances to play with others.",
+      "line": "What do you like about playing alone? What would you like to do with a friend?",
+      "closing": "Alone is not the same as lonely.",
+      "keywords": [
+        "solitary play",
+        "friendship",
+        "observation"
+      ]
+    },
+    {
+      "title": "Understanding Attention-Seeking Behaviour in Children.",
+      "hook": "Is your child really attention-seeking?",
+      "speaker": "A teacher",
+      "problem": "One child in my class calls out constantly. I think he just wants attention.",
+      "lesson": [
+        "All behaviour seeks something; attention is one of many needs.",
+        "Behaviour that gains attention often continues because it works, even when the attention is negative.",
+        "Children who get reliable attention for positive behaviour need less of it in disruptive ways."
+      ],
+      "action": "Notice what happens before the behaviour and give attention for the behaviour you want.",
+      "line": "I can see you want my attention. I'll be with you in one minute.",
+      "closing": "Attention is a need, not a nuisance.",
+      "keywords": [
+        "attention",
+        "reinforcement",
+        "needs"
+      ]
+    },
+    {
+      "title": "Why Children Tell Lies: What Parents Should Understand.",
+      "hook": "Why does a child lie to you?",
+      "speaker": "A parent",
+      "problem": "I found out my nine-year-old lied about finishing his homework. Now I don't know what to believe.",
+      "lesson": [
+        "Young children may confuse fantasy and reality, or lie to avoid punishment.",
+        "Lying can be a sign of fear, a wish to impress, or a way to test limits.",
+        "Calm honesty teaches more than harsh punishment."
+      ],
+      "action": "Stay calm, ask what happened, and make honesty safer than lying.",
+      "line": "Thank you for telling me the truth. Let's work out what to do next.",
+      "closing": "Make honesty the safer choice.",
+      "keywords": [
+        "lying",
+        "fear",
+        "honesty"
+      ]
+    },
+    {
+      "title": "What Causes Sudden Changes in a Child's Behaviour?",
+      "hook": "Why has your child's behaviour changed?",
+      "speaker": "A parent",
+      "problem": "My daughter was doing well. In the last month she has become angry, quiet and careless about school.",
+      "lesson": [
+        "A sudden change usually points to something new: a move, a loss, a new sibling, school problems or family conflict.",
+        "Children often show stress through behaviour rather than words.",
+        "A change that persists and affects daily life deserves a conversation and, sometimes, an assessment."
+      ],
+      "action": "Ask what changed, keep routines steady, and seek advice if it persists.",
+      "line": "I've noticed things feel different for you lately. Can you tell me what's been going on?",
+      "closing": "A change in behaviour is a question.",
+      "keywords": [
+        "behaviour change",
+        "stress",
+        "assessment"
+      ]
+    },
+    {
+      "title": "Why Some Children Are Afraid of Making Mistakes.",
+      "hook": "Why is your child so afraid of mistakes?",
+      "speaker": "A parent",
+      "problem": "My son cries or gives up whenever he makes a mistake in his schoolwork.",
+      "lesson": [
+        "Fear of mistakes can come from perfectionism, harsh criticism or a belief that worth depends on performance.",
+        "Children watch how adults handle their own mistakes.",
+        "A focus on effort and strategy builds resilience better than praise for being clever."
+      ],
+      "action": "Respond calmly, praise effort, and show your own mistakes without shame.",
+      "line": "Mistakes help us learn. What could you try next?",
+      "closing": "Make mistakes safe to make.",
+      "keywords": [
+        "mistakes",
+        "perfectionism",
+        "effort"
+      ]
+    },
+    {
+      "title": "Understanding Childhood Tantrums: What Should Parents Do?",
+      "hook": "What should you do in a tantrum?",
+      "speaker": "A parent",
+      "problem": "My four-year-old melts down in the supermarket, and I don't know what to do.",
+      "lesson": [
+        "A tantrum is a loss of control, not a plan to manipulate.",
+        "During a tantrum the child's thinking brain is overwhelmed, so reasoning does not work.",
+        "Safety and calm come first; teaching happens afterwards.",
+        "Tantrums often happen when a child is tired, hungry or overstimulated."
+      ],
+      "action": "Keep the child safe, stay calm, and talk about it once the child is calm.",
+      "line": "You're safe. I'm here. We can talk when you're ready.",
+      "closing": "Stay calm, then teach.",
+      "keywords": [
+        "tantrums",
+        "self-regulation",
+        "calm"
+      ]
+    },
+    {
+      "title": "Is Your Child Stubborn or Struggling to Express Emotions?",
+      "hook": "Is your child stubborn, or overwhelmed?",
+      "speaker": "A parent",
+      "problem": "My child refuses everything, and I end up calling him stubborn. Maybe I'm missing something.",
+      "lesson": [
+        "What looks like stubbornness may be difficulty naming or managing a feeling.",
+        "Children with few words for feelings often show distress through refusal.",
+        "The label stubborn can become a fixed identity that invites more resistance."
+      ],
+      "action": "Name the feeling you see, offer a choice, and allow time to recover.",
+      "line": "It looks like you're frustrated. Do you want a minute, or do you want help?",
+      "closing": "Look past the label to the feeling.",
+      "keywords": [
+        "stubbornness",
+        "emotion",
+        "choices"
+      ]
+    },
+    {
+      "title": "Why Teenagers Suddenly Become Secretive.",
+      "hook": "Why has your teenager stopped talking?",
+      "speaker": "A parent",
+      "problem": "My fourteen-year-old used to tell me everything. Now I get one-word answers and a closed door.",
+      "lesson": [
+        "Adolescence brings a normal push for privacy and independence.",
+        "Secrecy becomes a concern when it comes with withdrawal, mood changes or loss of interest.",
+        "A teenager still needs a reliable adult, even when they do not want to talk."
+      ],
+      "action": "Ask one open question, listen without lecturing, and respect small boundaries.",
+      "line": "I'm here when you want to talk. What's one thing that went well this week?",
+      "closing": "Privacy is normal. Disconnection is the signal.",
+      "keywords": [
+        "privacy",
+        "independence",
+        "warning signs"
+      ]
+    },
+    {
+      "title": "Understanding the Teenage Identity Crisis.",
+      "hook": "What is a teenage identity crisis?",
+      "speaker": "A teenager",
+      "problem": "I don't know who I am any more. What I liked last year doesn't fit me now.",
+      "lesson": [
+        "Adolescence is a period of identity exploration: values, beliefs, appearance, friendships and future plans.",
+        "Trying on different identities is a normal part of development.",
+        "A crisis is more serious when a teenager feels hopeless, isolated or unable to function."
+      ],
+      "action": "Take their questions seriously and keep a steady, non-judgemental presence.",
+      "line": "It's okay to be figuring things out. What matters most to you right now?",
+      "closing": "Exploration is not failure. It is growth.",
+      "keywords": [
+        "identity",
+        "exploration",
+        "support"
+      ]
+    },
+    {
+      "title": "Why Teenagers Want More Independence.",
+      "hook": "Why does your teenager want independence?",
+      "speaker": "A parent",
+      "problem": "My son wants to make his own decisions about everything. I'm not ready to let go.",
+      "lesson": [
+        "The drive for independence is a normal task that prepares teenagers for adulthood.",
+        "The teenage brain is more sensitive to reward and peer approval, which can look like risk-taking.",
+        "Independence grows best when adults give responsibility in steps and stay available."
+      ],
+      "action": "Agree on clear boundaries and give choices within them.",
+      "line": "You can choose which subject to take. Let's talk about what each option involves.",
+      "closing": "Give independence in steps, not all at once.",
+      "keywords": [
+        "independence",
+        "boundaries",
+        "responsibility"
+      ]
+    },
+    {
+      "title": "Five Emotional Changes During Adolescence.",
+      "hook": "What changes emotionally in adolescence?",
+      "speaker": "A teacher",
+      "problem": "My students' moods seem to change by the hour. Is this normal?",
+      "lesson": [
+        "Teenagers experience stronger emotions, greater self-consciousness and a stronger pull toward peers.",
+        "Hormonal changes and ongoing brain development contribute to emotional variability.",
+        "Mood swings are common, but persistent low mood or hopelessness needs attention.",
+        "Teenagers also become more sensitive to social approval and rejection."
+      ],
+      "action": "Stay calm, avoid taking moods personally, and check in when a change persists.",
+      "line": "It sounds like today is hard. Want to tell me more?",
+      "closing": "Strong feelings are normal. Persistent distress is not.",
+      "keywords": [
+        "adolescence",
+        "emotions",
+        "mood"
+      ]
+    },
+    {
+      "title": "Why Teenagers Sometimes Reject Parental Advice.",
+      "hook": "Why does your teenager reject your advice?",
+      "speaker": "A parent",
+      "problem": "Every time I offer advice, my daughter rolls her eyes and says I don't understand.",
+      "lesson": [
+        "Teenagers need to separate from parents to develop their own identity.",
+        "Advice can feel like control, especially when it arrives before the teenager feels heard.",
+        "Peers become the main reference point for opinions during these years."
+      ],
+      "action": "Ask permission before giving advice and listen first.",
+      "line": "Would you like to hear what worked for me, or would you rather talk it through?",
+      "closing": "Listen first. Advise second.",
+      "keywords": [
+        "advice",
+        "autonomy",
+        "listening"
+      ]
+    },
+    {
+      "title": "Understanding Peer Pressure Among Adolescents.",
+      "hook": "How does peer pressure really work?",
+      "speaker": "A teenager",
+      "problem": "My friends are doing things I don't want to do, but I don't want to be left out.",
+      "lesson": [
+        "Peers become more influential in adolescence as teenagers seek belonging and identity.",
+        "Peer pressure can be direct, such as teasing, or indirect, such as the wish to fit in.",
+        "Teenagers who practise saying no in advance are better able to hold their ground."
+      ],
+      "action": "Help the teenager rehearse a refusal and plan an exit.",
+      "line": "No, I'm not doing that. I'm heading home.",
+      "closing": "Belonging should not cost your values.",
+      "keywords": [
+        "peer pressure",
+        "belonging",
+        "refusal skills"
+      ]
+    },
+    {
+      "title": "Why Teenagers Compare Themselves With Others.",
+      "hook": "Why do teenagers compare themselves so much?",
+      "speaker": "A parent",
+      "problem": "My daughter is always comparing her looks, marks and friends with everyone else.",
+      "lesson": [
+        "Comparison is a normal way teenagers work out where they fit.",
+        "Social media makes comparison constant and often unrealistic.",
+        "Frequent comparison can damage self-esteem when it is based on appearance or highlights.",
+        "Adults can help by noticing effort and values, not only appearance and marks."
+      ],
+      "action": "Talk about what is edited and build identity around values and strengths.",
+      "line": "What do you like about yourself that has nothing to do with how you look?",
+      "closing": "Compare less. Build more.",
+      "keywords": [
+        "comparison",
+        "social media",
+        "self-esteem"
+      ]
+    },
+    {
+      "title": "Social Media and Teenage Self-Esteem.",
+      "hook": "How does social media affect self-esteem?",
+      "speaker": "A teacher",
+      "problem": "My students seem happier online and miserable in person. What is social media doing to them?",
+      "lesson": [
+        "Social media can support connection and self-expression, but it also brings constant comparison and feedback.",
+        "Likes and comments can make self-worth feel dependent on other people's approval.",
+        "Sleep, mood and body image are affected by how, when and how long teenagers use it."
+      ],
+      "action": "Create device-free times and talk about what is curated.",
+      "line": "What do you notice about how you feel after an hour online?",
+      "closing": "Use social media. Do not let it measure you.",
+      "keywords": [
+        "social media",
+        "self-esteem",
+        "boundaries"
+      ]
+    },
+    {
+      "title": "Why Some Teenagers Withdraw From Friends.",
+      "hook": "Why is your teenager pulling away from friends?",
+      "speaker": "A parent",
+      "problem": "My son has stopped seeing his friends. He stays in his room and says he wants to be alone.",
+      "lesson": [
+        "Some withdrawal is normal as teenagers become more private and selective about friendships.",
+        "Withdrawal is a concern when it is sudden, lasts weeks, or comes with low mood or loss of interest.",
+        "It can follow conflict, bullying, rejection or a mental health difficulty."
+      ],
+      "action": "Ask gently what changed, keep inviting, and seek help if it persists.",
+      "line": "I've noticed you haven't seen your friends lately. What's that been like for you?",
+      "closing": "Check the change, not just the silence.",
+      "keywords": [
+        "withdrawal",
+        "friendships",
+        "warning signs"
+      ]
+    },
+    {
+      "title": "How to Communicate With a Difficult Teenager.",
+      "hook": "How do you talk to a difficult teenager?",
+      "speaker": "A parent",
+      "problem": "Every conversation with my teenager turns into an argument. I don't know how to reach him.",
+      "lesson": [
+        "Choose a calm moment; heated conversations rarely resolve anything.",
+        "Use open questions, listen fully, and criticise the behaviour rather than the person.",
+        "Clear, predictable boundaries are more helpful than arguments about every detail."
+      ],
+      "action": "Start with a neutral observation, ask one open question, and agree on one small step.",
+      "line": "I noticed you've been quiet. Can we talk for five minutes?",
+      "closing": "Connection opens the door to correction.",
+      "keywords": [
+        "communication",
+        "open questions",
+        "boundaries"
+      ]
+    },
+    {
+      "title": "How Children Learn to Manage Their Emotions.",
+      "hook": "How do children learn to manage feelings?",
+      "speaker": "A parent",
+      "problem": "My child has huge feelings and no idea what to do with them. How do I teach that?",
+      "lesson": [
+        "Children learn emotional regulation through co-regulation with calm adults.",
+        "Naming feelings, modelling calm and practising in low-stress moments build the skill.",
+        "The goal is not to stop feelings but to manage them safely."
+      ],
+      "action": "Name the feeling, stay calm beside the child, and practise a calming strategy.",
+      "line": "You look disappointed. Let's take three slow breaths together.",
+      "closing": "Calm is caught before it is taught.",
+      "keywords": [
+        "emotional regulation",
+        "co-regulation",
+        "modelling"
+      ]
+    },
+    {
+      "title": "Teaching Children How to Express Anger.",
+      "hook": "How do you teach a child to express anger?",
+      "speaker": "A parent",
+      "problem": "My son explodes when he's angry. I don't want to teach him to hide it, but I can't allow hitting.",
+      "lesson": [
+        "Anger is a normal feeling; aggression is a behaviour.",
+        "Children need words and safe outlets for anger before they can control it.",
+        "Limits on behaviour work best alongside acceptance of the feeling."
+      ],
+      "action": "Accept the feeling, limit the harm, and offer safe ways to express anger.",
+      "line": "It's okay to be angry. It's not okay to hit. Tell me what you're angry about.",
+      "closing": "Accept the feeling. Limit the harm.",
+      "keywords": [
+        "anger",
+        "expression",
+        "limits"
+      ]
+    },
+    {
+      "title": "What Is Emotional Regulation in Children?",
+      "hook": "What is emotional regulation?",
+      "speaker": "A teacher",
+      "problem": "I keep hearing the term emotional regulation. What does it mean in practice?",
+      "lesson": [
+        "Emotional regulation is the ability to recognise a feeling, tolerate it and choose how to respond.",
+        "It develops gradually through the child's brain development and relationships.",
+        "It is a skill to be taught, not a personality trait a child is born with."
+      ],
+      "action": "Teach three steps: notice the feeling, name it, and choose a response.",
+      "line": "Notice the feeling. Name it. Now choose what to do.",
+      "closing": "Regulation is a skill, not a trait.",
+      "keywords": [
+        "emotional regulation",
+        "skills",
+        "development"
+      ]
+    },
+    {
+      "title": "Why Emotional Security Matters in Childhood.",
+      "hook": "Why does emotional security matter so much?",
+      "speaker": "A parent",
+      "problem": "I've read that emotional security is important, but what does it look like day to day?",
+      "lesson": [
+        "Emotional security is the child's belief that a caregiver is available and responsive.",
+        "It grows through consistent care, comfort after distress and predictable routines.",
+        "Security supports exploration, learning and healthy relationships later in life.",
+        "A child who feels secure is more willing to try, fail and try again."
+      ],
+      "action": "Be predictable, comfort distress, and repair quickly after conflict.",
+      "line": "I'm here. You can count on me.",
+      "closing": "Security is built in small, repeated moments.",
+      "keywords": [
+        "emotional security",
+        "attachment",
+        "responsiveness"
+      ]
+    },
+    {
+      "title": "How to Help a Child Who Is Constantly Worried.",
+      "hook": "How do you help a constantly worried child?",
+      "speaker": "A parent",
+      "problem": "My daughter worries about everything: school, storms, bedtime, her friends. It never stops.",
+      "lesson": [
+        "Constant worry can be a sign of anxiety, which often runs in families.",
+        "Reassurance alone can keep worry going, because the child relies on it each time.",
+        "Calm problem-solving and gradual facing of fears build confidence."
+      ],
+      "action": "Validate the feeling, then help the child test the worry in small steps.",
+      "line": "I can see you're worried. Let's think about what is likely and what you can do.",
+      "closing": "Validate the feeling, then face the fear.",
+      "keywords": [
+        "worry",
+        "anxiety",
+        "gradual exposure"
+      ]
+    },
+    {
+      "title": "Understanding Childhood Separation Anxiety.",
+      "hook": "What is separation anxiety?",
+      "speaker": "A parent",
+      "problem": "My five-year-old cries every time I leave the house, even for a few minutes.",
+      "lesson": [
+        "Separation anxiety is normal in early childhood and usually eases with predictable goodbyes.",
+        "It becomes a problem when it is intense, lasts beyond the expected age, or stops the child from school or activities.",
+        "Avoidance can strengthen the anxiety; gradual, supported separation helps."
+      ],
+      "action": "Use a short, predictable goodbye and practise small separations.",
+      "line": "I'm going to work. I'll be back after lunch. You can wave from the window.",
+      "closing": "Predictable goodbyes build trust.",
+      "keywords": [
+        "separation anxiety",
+        "goodbyes",
+        "gradual steps"
+      ]
+    },
+    {
+      "title": "Five Signs a Child May Be Experiencing Emotional Distress.",
+      "hook": "What are the signs of distress in a child?",
+      "speaker": "A teacher",
+      "problem": "How can I tell whether a child in my class is struggling emotionally?",
+      "lesson": [
+        "Look for changes in mood, sleep, appetite, school performance, friendships and behaviour.",
+        "Children may complain of headaches or tummy aches without a medical cause.",
+        "One sign alone is not proof; a pattern or a clear change is a reason to listen."
+      ],
+      "action": "Notice the pattern, ask gently, share observations, and follow the safeguarding route.",
+      "line": "I've noticed you seem tired lately. How have you been feeling?",
+      "closing": "Notice the change. Ask. Listen.",
+      "keywords": [
+        "warning signs",
+        "distress",
+        "observation"
+      ]
+    },
+    {
+      "title": "How to Teach Children Empathy.",
+      "hook": "How do you teach a child empathy?",
+      "speaker": "A parent",
+      "problem": "My child doesn't seem to notice when other people are upset. Can empathy be taught?",
+      "lesson": [
+        "Empathy develops gradually: children first notice their own feelings, then others' feelings, then perspective.",
+        "Children learn empathy from how adults respond to their feelings.",
+        "Talking about feelings and perspective builds the skill over time.",
+        "Praise kind actions when you see them, and name the feeling behind them."
+      ],
+      "action": "Name feelings in everyday moments and ask how others might feel.",
+      "line": "How do you think your friend felt when that happened?",
+      "closing": "Empathy grows from being understood.",
+      "keywords": [
+        "empathy",
+        "perspective",
+        "modelling"
+      ]
+    },
+    {
+      "title": "Why Children Need Emotional Validation.",
+      "hook": "Why does a child need their feelings validated?",
+      "speaker": "A parent",
+      "problem": "When my child is upset, I tell her there's nothing to cry about. Is that wrong?",
+      "lesson": [
+        "Validation means acknowledging a feeling as real, even when the behaviour is not acceptable.",
+        "Dismissing feelings can teach children to hide or doubt their emotions.",
+        "Validated children learn to trust their feelings and to manage them."
+      ],
+      "action": "Name and accept the feeling first, then set limits or solve the problem.",
+      "line": "It's disappointing to lose. I understand. Let's work out what to do next.",
+      "closing": "Validate the feeling before fixing the problem.",
+      "keywords": [
+        "validation",
+        "feelings",
+        "acceptance"
+      ]
+    },
+    {
+      "title": "Helping Children Develop Healthy Self-Esteem.",
+      "hook": "How do children build healthy self-esteem?",
+      "speaker": "A parent",
+      "problem": "I want my child to feel confident, but I don't want to praise everything he does.",
+      "lesson": [
+        "Healthy self-esteem comes from feeling capable, connected and valued, not from constant praise.",
+        "Specific, effort-focused feedback is more useful than general praise.",
+        "Children also build self-esteem by contributing and by coping with difficulty.",
+        "Avoid labels such as 'the clever one' or 'the difficult one'."
+      ],
+      "action": "Praise effort and strategy, give real responsibilities, and allow manageable disappointment.",
+      "line": "You kept trying different ways until it worked. That's persistence.",
+      "closing": "Confidence grows from competence, not praise.",
+      "keywords": [
+        "self-esteem",
+        "effort",
+        "responsibility"
+      ]
+    },
+    {
+      "title": "How a Child Counselor Begins a First Session.",
+      "hook": "How does a child counselor begin?",
+      "speaker": "A counseling student",
+      "problem": "I'm about to see my first child client. How do I start the session?",
+      "lesson": [
+        "The first session begins with a warm, simple welcome and an explanation of what counseling is.",
+        "The counselor explains confidentiality and its limits in age-appropriate language.",
+        "The child is invited to choose an activity; the pace is set by the child."
+      ],
+      "action": "Prepare the room, introduce yourself simply, explain the rules, and follow the child's lead.",
+      "line": "Welcome. Today we can talk, draw or play. What would you like to start with?",
+      "closing": "A good first session feels safe, not tested.",
+      "keywords": [
+        "first session",
+        "rapport",
+        "confidentiality"
+      ]
+    },
+    {
+      "title": "Demonstrating a Child-Friendly Counseling Conversation.",
+      "hook": "What does child-friendly counseling sound like?",
+      "speaker": "A counseling student",
+      "problem": "How do I talk to a child without sounding like an adult interrogator?",
+      "lesson": [
+        "Use short, concrete sentences and words the child understands.",
+        "Follow the child's interests and use play, drawing or stories as bridges to conversation.",
+        "Open questions and reflective comments invite more than closed questions."
+      ],
+      "action": "Start with an observation or a game, ask one open question, and reflect the child's words.",
+      "line": "I noticed you drew a big sun. Tell me about your picture.",
+      "closing": "Speak simply. Follow the child's lead.",
+      "keywords": [
+        "child-friendly",
+        "open questions",
+        "play"
+      ]
+    },
+    {
+      "title": "How to Use Drawing in Child Counseling.",
+      "hook": "How can drawing help in child counseling?",
+      "speaker": "A counselor",
+      "problem": "A child I see finds it hard to talk. Could drawing help?",
+      "lesson": [
+        "Drawing gives children a safe, non-verbal way to express feelings and experiences.",
+        "The counselor does not interpret the picture as a test; the child is the expert on their drawing.",
+        "The drawing is a starting point for conversation, not a diagnosis."
+      ],
+      "action": "Offer simple materials, invite free drawing, and ask open questions about the picture.",
+      "line": "Tell me about your drawing. What's happening in this part?",
+      "closing": "The picture is a bridge, not a diagnosis.",
+      "keywords": [
+        "drawing",
+        "non-verbal expression",
+        "open questions"
+      ]
+    },
+    {
+      "title": "What Is Play Therapy? A Practical Demonstration.",
+      "hook": "What is play therapy?",
+      "speaker": "A counseling student",
+      "problem": "I keep hearing that play is the language of children. How does play therapy work?",
+      "lesson": [
+        "Play therapy uses play as the child's natural language to express feelings and work through difficulties.",
+        "The therapist provides a safe, predictable space and a set of carefully chosen toys.",
+        "The child leads; the therapist observes, reflects and maintains boundaries."
+      ],
+      "action": "Prepare the room, set clear limits, observe the themes, and reflect without interpreting.",
+      "line": "I notice the teddy is in the corner. What do you think he's feeling?",
+      "closing": "Play is how children speak.",
+      "keywords": [
+        "play therapy",
+        "safe space",
+        "limits"
+      ]
+    },
+    {
+      "title": "How to Build Trust With a Withdrawn Child.",
+      "hook": "How do you build trust with a withdrawn child?",
+      "speaker": "A counselor",
+      "problem": "The child I'm seeing barely speaks. How do I build trust?",
+      "lesson": [
+        "Trust grows through consistency, predictability and respect for the child's pace.",
+        "A withdrawn child may be protecting themselves after earlier rejection or unpredictability.",
+        "The counselor stays available without demanding closeness.",
+        "Small, kept promises, such as ending on time, build trust faster than big gestures."
+      ],
+      "action": "Keep your promises, offer low-demand activities, and let silence be comfortable.",
+      "line": "You don't have to talk. We can sit and build with these blocks.",
+      "closing": "Trust grows in small, kept promises.",
+      "keywords": [
+        "trust",
+        "withdrawal",
+        "pace"
+      ]
+    },
+    {
+      "title": "Three Questions to Ask an Upset Child.",
+      "hook": "What do you ask an upset child?",
+      "speaker": "A teacher",
+      "problem": "When a child is crying, I don't know what to say. What questions help?",
+      "lesson": [
+        "Simple questions help a child feel heard and help adults understand the situation.",
+        "Open questions invite the child's own words; closed questions can feel like an interrogation.",
+        "Start with safety, then ask what happened and what the child needs."
+      ],
+      "action": "Ask what happened, how the child feels, and what would help; then listen.",
+      "line": "Can you tell me what happened? How are you feeling? What would help right now?",
+      "closing": "Ask three questions. Then listen.",
+      "keywords": [
+        "questions",
+        "listening",
+        "support"
+      ]
+    },
+    {
+      "title": "How to Counsel a Child Who Refuses to Talk.",
+      "hook": "What if a child refuses to talk?",
+      "speaker": "A counselor",
+      "problem": "The child in my session has said nothing for twenty minutes. What should I do?",
+      "lesson": [
+        "Silence can be communication: safety, resistance, fear or a need for time.",
+        "Pressuring a child to speak can damage trust.",
+        "The counselor can stay present, offer alternatives and keep the door open."
+      ],
+      "action": "Stay calm, offer drawing or play, and name the silence without pressure.",
+      "line": "It's okay if you don't want to talk. We can draw, or just sit for a while.",
+      "closing": "Silence is not failure. Stay present.",
+      "keywords": [
+        "silence",
+        "non-verbal",
+        "patience"
+      ]
+    },
+    {
+      "title": "Demonstrating an Emotion Identification Exercise.",
+      "hook": "How do you help a child name feelings?",
+      "speaker": "A counselor",
+      "problem": "The child I'm working with says everything is 'fine' or 'bad'. How do I help him name feelings?",
+      "lesson": [
+        "Naming feelings helps children understand and manage them.",
+        "Emotion cards, faces and stories make abstract feelings concrete.",
+        "The exercise works best when it is playful and not a test."
+      ],
+      "action": "Lay out emotion cards and ask the child to pick one for a story.",
+      "line": "Which face shows how the boy might feel when he loses the game?",
+      "closing": "Name the feeling to tame the feeling.",
+      "keywords": [
+        "emotion identification",
+        "feelings",
+        "playful"
+      ]
+    },
+    {
+      "title": "How to Use Storytelling During Child Counseling.",
+      "hook": "How can stories help in child counseling?",
+      "speaker": "A counseling student",
+      "problem": "How can I use stories in counseling without making the child feel talked about?",
+      "lesson": [
+        "Stories let children explore feelings and solutions at a safe distance.",
+        "The child can identify with a character without speaking directly about themselves.",
+        "The counselor invites the child to change the story and explore what might help."
+      ],
+      "action": "Choose a story with a clear feeling and invite the child to create a new ending.",
+      "line": "What would you say to the rabbit if you were in the story?",
+      "closing": "Stories give children a safe distance to talk.",
+      "keywords": [
+        "storytelling",
+        "identification",
+        "safe distance"
+      ]
+    },
+    {
+      "title": "How a Counselor Handles a Child's Emotional Outburst.",
+      "hook": "How does a counselor handle an outburst?",
+      "speaker": "A counselor",
+      "problem": "A child in my session threw a toy and started screaming. What is the professional response?",
+      "lesson": [
+        "The counselor's first task is safety: for the child, the room and the counselor.",
+        "Calm, few words and a steady presence help the child return to regulation.",
+        "The event is explored later, once the child is calm, and limits are restated."
+      ],
+      "action": "Secure the space, lower your voice, reduce demands, and revisit it once the child is calm.",
+      "line": "I'm going to keep you safe. We can talk when you're ready.",
+      "closing": "Safety first. Teaching comes later.",
+      "keywords": [
+        "outburst",
+        "safety",
+        "de-escalation"
+      ]
+    },
+    {
+      "title": "Why Some Children Hate Going to School.",
+      "hook": "Why does a child refuse school?",
+      "speaker": "A parent",
+      "problem": "My son cries every morning and says he has a tummy ache. Once he's at school, he's fine.",
+      "lesson": [
+        "School refusal can follow anxiety, bullying, learning difficulties, separation anxiety or a change at school.",
+        "The physical complaint is real; the cause may be emotional.",
+        "Avoiding school brings short-term relief and makes returning harder."
+      ],
+      "action": "Talk to the child and the school, find the trigger, and plan a gradual return.",
+      "line": "I know this is hard. Let's work out what's making school difficult.",
+      "closing": "Find the reason, then plan the return.",
+      "keywords": [
+        "school refusal",
+        "anxiety",
+        "gradual return"
+      ]
+    },
+    {
+      "title": "Understanding Bullying Among Schoolchildren.",
+      "hook": "What does bullying really look like?",
+      "speaker": "A teacher",
+      "problem": "Two children in my class are being teased every day. How do I recognise bullying?",
+      "lesson": [
+        "Bullying is repeated, intentional harm in a relationship where there is a power imbalance.",
+        "It can be physical, verbal, social or online.",
+        "Children who are bullied may not report it because of fear, shame or not recognising it."
+      ],
+      "action": "Listen, record what you observe, follow the anti-bullying policy, and address the group behaviour.",
+      "line": "Thank you for telling me. You don't deserve this, and I will help.",
+      "closing": "Bullying is a pattern, not a one-off.",
+      "keywords": [
+        "bullying",
+        "power imbalance",
+        "reporting"
+      ]
+    },
+    {
+      "title": "How to Recognise the Emotional Effects of Bullying.",
+      "hook": "What does bullying do to a child?",
+      "speaker": "A parent",
+      "problem": "My daughter is being bullied. She says she's fine, but she's not sleeping and her marks have dropped.",
+      "lesson": [
+        "Bullying can cause anxiety, low mood, sleep problems, loss of confidence and withdrawal.",
+        "Some children show distress through behaviour or physical complaints rather than words.",
+        "The effects can continue after the bullying stops and deserve support."
+      ],
+      "action": "Watch for changes, involve the school, and seek counseling when symptoms persist.",
+      "line": "I'm glad you told me. You don't have to handle this alone.",
+      "closing": "Bullying wounds the mind as well as the day.",
+      "keywords": [
+        "effects",
+        "distress",
+        "support"
+      ]
+    },
+    {
+      "title": "Helping a Child Who Has No Friends.",
+      "hook": "How do you help a lonely child?",
+      "speaker": "A parent",
+      "problem": "My son is never invited to play. He says he has no friends.",
+      "lesson": [
+        "Friendship skills can be taught: joining play, sharing, taking turns and reading social cues.",
+        "Some children are overlooked because they are quiet or different.",
+        "Adults can create structured opportunities for connection.",
+        "One consistent friendship matters more than being popular."
+      ],
+      "action": "Arrange small play opportunities, coach one skill at a time, and talk to the school.",
+      "line": "What could you say to join in? Let's practise.",
+      "closing": "Friendship is a skill that can be practised.",
+      "keywords": [
+        "friendship",
+        "social skills",
+        "inclusion"
+      ]
+    },
+    {
+      "title": "Why Some Children Fear Classroom Participation.",
+      "hook": "Why is a child afraid to speak in class?",
+      "speaker": "A teacher",
+      "problem": "One of my pupils knows the answers but freezes whenever I ask her a question.",
+      "lesson": [
+        "Fear of speaking can come from social anxiety, fear of mistakes or past ridicule.",
+        "The fear is not a lack of ability.",
+        "Pressure to perform in public can increase the fear.",
+        "A predictable, supportive classroom reduces the fear over time."
+      ],
+      "action": "Give low-pressure ways to take part and build participation gradually.",
+      "line": "You can share your answer with me first, then with your group.",
+      "closing": "Build participation in small steps.",
+      "keywords": [
+        "classroom participation",
+        "anxiety",
+        "gradual steps"
+      ]
+    },
+    {
+      "title": "Understanding Examination Anxiety in Children.",
+      "hook": "Why do children freeze in exams?",
+      "speaker": "A parent",
+      "problem": "My daughter knows the work, but in exams her mind goes blank.",
+      "lesson": [
+        "Exam anxiety is a stress response that can temporarily block recall.",
+        "It often includes physical symptoms such as a racing heart, nausea or sweating.",
+        "Preparation, sleep and calm breathing help, but severe anxiety deserves support.",
+        "Rehearsing the exam calmly can make the setting feel familiar."
+      ],
+      "action": "Prepare in small steps, practise relaxation, and ask the school about exam adjustments.",
+      "line": "Let's practise the breathing we use before a test.",
+      "closing": "Prepare the body as well as the subject.",
+      "keywords": [
+        "exam anxiety",
+        "stress response",
+        "preparation"
+      ]
+    },
+    {
+      "title": "How Teachers Can Recognise Emotional Distress.",
+      "hook": "How can teachers spot emotional distress?",
+      "speaker": "A teacher",
+      "problem": "What should I look for in my classroom beyond academic performance?",
+      "lesson": [
+        "Look for changes in behaviour, attendance, appearance, concentration, friendships and mood.",
+        "A quiet child can be as distressed as a disruptive one.",
+        "Teachers are not expected to diagnose; they are expected to notice and respond.",
+        "Record what you see, and share it with the safeguarding lead."
+      ],
+      "action": "Record specific observations, speak privately with the child, and follow school procedures.",
+      "line": "I've noticed you seem quieter than usual. How are you doing?",
+      "closing": "Notice, record, and refer.",
+      "keywords": [
+        "distress",
+        "observation",
+        "referral"
+      ]
+    },
+    {
+      "title": "The Psychological Impact of School Rejection.",
+      "hook": "What does rejection at school do to a child?",
+      "speaker": "A parent",
+      "problem": "My son was left out of a group and now says he doesn't want to go to school any more.",
+      "lesson": [
+        "Rejection by peers can threaten a child's sense of belonging and self-worth.",
+        "Children may respond with withdrawal, anger, anxiety or loss of confidence.",
+        "Repeated rejection has a stronger effect than a single incident."
+      ],
+      "action": "Listen without minimising, and work with the school to build inclusive friendships.",
+      "line": "That sounds really painful. What happened next?",
+      "closing": "Belonging is a basic need, not a luxury.",
+      "keywords": [
+        "rejection",
+        "belonging",
+        "self-worth"
+      ]
+    },
+    {
+      "title": "How to Help Children Adjust to a New School.",
+      "hook": "How do you help a child start a new school?",
+      "speaker": "A parent",
+      "problem": "We're moving to a new city. My daughter is worried about starting a new school.",
+      "lesson": [
+        "A new school means new routines, teachers, peers and expectations.",
+        "Children adjust better when they know what to expect and have a predictable routine at home.",
+        "Adjustment can take weeks; patience and steady routines help."
+      ],
+      "action": "Visit the school in advance, talk through the first day, and keep home routines steady.",
+      "line": "Let's look at the school together and plan your first day.",
+      "closing": "Predictability eases change.",
+      "keywords": [
+        "adjustment",
+        "routine",
+        "transition"
+      ]
+    },
+    {
+      "title": "Five Ways to Build a Child's Social Confidence.",
+      "hook": "How do you build a child's social confidence?",
+      "speaker": "A parent",
+      "problem": "My child is shy and avoids groups. How can I help without pushing him?",
+      "lesson": [
+        "Social confidence grows through practice in safe, structured settings.",
+        "Skills such as greeting, joining play and asking for help can be rehearsed.",
+        "Pushing a child too fast can increase anxiety; small steps work better."
+      ],
+      "action": "Practise one skill at a time, arrange small playdates, and praise specific efforts.",
+      "line": "You said hello to the new boy. That took courage.",
+      "closing": "Confidence grows one small step at a time.",
+      "keywords": [
+        "social confidence",
+        "practice",
+        "small steps"
+      ]
+    }
+  ]
+}

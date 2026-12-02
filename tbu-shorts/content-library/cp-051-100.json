@@ -1,0 +1,995 @@
+{
+  "programmeId": "CP",
+  "topics": [
+    {
+      "title": "Why Do People Experience Social Anxiety?",
+      "hook": "Why do people experience social anxiety?",
+      "speaker": "A client",
+      "problem": "I dread parties and meetings. My heart races and I want to leave.",
+      "lesson": [
+        "Social anxiety is an intense fear of being judged or embarrassed in front of others.",
+        "It can lead to avoidance, which brings relief and keeps the fear alive.",
+        "Gradual exposure and cognitive work are well-supported treatments."
+      ],
+      "action": "Build a ladder of feared situations and practise them one step at a time.",
+      "line": "I'll go for half an hour and focus on one conversation.",
+      "closing": "The fear shrinks when it is faced.",
+      "keywords": [
+        "social anxiety",
+        "fear of judgment",
+        "exposure"
+      ]
+    },
+    {
+      "title": "Understanding the Psychology of Loneliness.",
+      "hook": "What does loneliness do to the mind?",
+      "speaker": "A client",
+      "problem": "I'm surrounded by people, but I feel like nobody really knows me.",
+      "lesson": [
+        "Loneliness is the gap between the connection we have and the connection we need.",
+        "It can affect mood, sleep, health and how we interpret others' behaviour.",
+        "Quality of connection matters more than the number of contacts.",
+        "Loneliness can also occur in close relationships when people do not feel understood."
+      ],
+      "action": "Reach out to one person, and deepen one existing relationship rather than adding more.",
+      "line": "I've been thinking about you. How have you been?",
+      "closing": "Connection is a need, not a luxury.",
+      "keywords": [
+        "loneliness",
+        "connection",
+        "belonging"
+      ]
+    },
+    {
+      "title": "Why Do Some People Struggle With Self-Worth?",
+      "hook": "Why do some people feel they are not enough?",
+      "speaker": "A client",
+      "problem": "No matter what I achieve, I still feel like I'm not good enough.",
+      "lesson": [
+        "Self-worth can be tied to achievement, approval or comparison, which makes it fragile.",
+        "Early criticism and conditional acceptance can shape the belief.",
+        "Self-compassion and values-based living build a steadier base.",
+        "Self-worth is steadier when it rests on values rather than on results."
+      ],
+      "action": "Notice the voice that judges you, and answer it as you would to a friend.",
+      "line": "Would I say this to someone I care about?",
+      "closing": "Worth is not a performance.",
+      "keywords": [
+        "self-worth",
+        "self-compassion",
+        "values"
+      ]
+    },
+    {
+      "title": "What Is Imposter Syndrome?",
+      "hook": "What is imposter syndrome?",
+      "speaker": "A student",
+      "problem": "I got the place, but I feel like a fraud who will be found out.",
+      "lesson": [
+        "Imposter syndrome is the persistent belief that your success is undeserved and will be exposed.",
+        "It is common among students and professionals, especially in new roles.",
+        "Naming the pattern, checking the evidence and talking to trusted people can help."
+      ],
+      "action": "Keep a record of real achievements and share the feeling with someone you trust.",
+      "line": "I feel like a fraud, but the evidence says I earned this.",
+      "closing": "The feeling is not the evidence.",
+      "keywords": [
+        "imposter syndrome",
+        "evidence",
+        "support"
+      ]
+    },
+    {
+      "title": "Understanding Procrastination From a Psychological Perspective.",
+      "hook": "Why do we procrastinate?",
+      "speaker": "A student",
+      "problem": "I leave everything to the last minute, then panic and rush.",
+      "lesson": [
+        "Procrastination is often an emotion-regulation problem, not a time-management problem.",
+        "Tasks feel threatening when they carry fear of failure, perfectionism or uncertainty.",
+        "Breaking the task down and reducing the threat can help you start.",
+        "Self-criticism after procrastinating makes the next task feel even harder."
+      ],
+      "action": "Shrink the task to one small first step and start for five minutes.",
+      "line": "I'll just open the document and write the first sentence.",
+      "closing": "Start small to start at all.",
+      "keywords": [
+        "procrastination",
+        "emotion regulation",
+        "first step"
+      ]
+    },
+    {
+      "title": "Why Do People Find It Difficult to Forgive?",
+      "hook": "Why is forgiveness so difficult?",
+      "speaker": "A client",
+      "problem": "I want to forgive my brother, but I can't let go of what he did.",
+      "lesson": [
+        "Forgiveness is the process of letting go of resentment, not excusing the harm.",
+        "It can be blocked by ongoing hurt, unfairness, or fear that it will happen again.",
+        "Forgiveness is a choice that takes time and does not require reconciliation."
+      ],
+      "action": "Acknowledge the harm, set boundaries, and allow forgiveness to be gradual.",
+      "line": "I can let go of the anger without letting go of the boundary.",
+      "closing": "Forgiveness frees you. It does not erase the harm.",
+      "keywords": [
+        "forgiveness",
+        "resentment",
+        "boundaries"
+      ]
+    },
+    {
+      "title": "The Psychology of Fear.",
+      "hook": "What is fear for?",
+      "speaker": "A student",
+      "problem": "Why do I feel fear even when I'm not in real danger?",
+      "lesson": [
+        "Fear is the body's alarm system, designed to protect us from threat.",
+        "It can fire in response to memories, uncertainty or imagined outcomes.",
+        "Avoidance keeps fear alive; gradual facing reduces it.",
+        "Fear and excitement share many of the same bodily sensations."
+      ],
+      "action": "Name the fear, check the evidence, and approach the situation in small steps.",
+      "line": "What is the worst that could realistically happen, and how would I cope?",
+      "closing": "Fear protects. It does not have to decide.",
+      "keywords": [
+        "fear",
+        "alarm system",
+        "avoidance"
+      ]
+    },
+    {
+      "title": "How Stress Influences Human Behaviour.",
+      "hook": "How does stress change behaviour?",
+      "speaker": "A manager",
+      "problem": "My team becomes irritable and forgetful whenever deadlines pile up.",
+      "lesson": [
+        "Stress activates the body's fight-or-flight response and narrows attention.",
+        "Short-term stress can help performance; chronic stress impairs thinking, sleep and mood.",
+        "Recovery, support and control over workload reduce the impact.",
+        "Under stress, people may become more irritable, forgetful or withdrawn, and may also rely on habits rather than careful thought."
+      ],
+      "action": "Reduce unnecessary demands, restore breaks, and check how people are coping.",
+      "line": "What can we take off your plate this week?",
+      "closing": "Stress narrows us. Recovery widens us.",
+      "keywords": [
+        "stress",
+        "fight-or-flight",
+        "recovery"
+      ]
+    },
+    {
+      "title": "Understanding Grief and Bereavement.",
+      "hook": "What does grief actually look like?",
+      "speaker": "A client",
+      "problem": "It's been a year since my mother died, and people think I should be over it.",
+      "lesson": [
+        "Grief is a natural response to loss and takes many forms.",
+        "There is no single correct timeline or order of stages.",
+        "Support, routine and professional help when needed can make grief more bearable.",
+        "Grief can include anger, guilt, relief and numbness, sometimes all on the same day."
+      ],
+      "action": "Allow the grief its own pace, keep routines, and accept support.",
+      "line": "I miss her a lot, especially on Sundays.",
+      "closing": "Grief has no deadline.",
+      "keywords": [
+        "grief",
+        "loss",
+        "support"
+      ]
+    },
+    {
+      "title": "Why Do People Sometimes Feel Emotionally Exhausted?",
+      "hook": "Why do people feel emotionally exhausted?",
+      "speaker": "A client",
+      "problem": "I have nothing left to give, and I feel guilty about it.",
+      "lesson": [
+        "Emotional exhaustion is a state of depletion after sustained stress or caring.",
+        "It is a core feature of burnout and can affect mood, sleep and concentration.",
+        "Rest, boundaries and support are protective, and persistent exhaustion deserves attention.",
+        "It can build slowly, so early warning signs are easy to miss."
+      ],
+      "action": "Identify what is draining you, set one boundary, and protect real rest.",
+      "line": "I can't take this on this week. I need to rest.",
+      "closing": "Empty is a signal, not a failure.",
+      "keywords": [
+        "emotional exhaustion",
+        "burnout",
+        "boundaries"
+      ]
+    },
+    {
+      "title": "What Happens During Cognitive Behavioural Therapy?",
+      "hook": "What actually happens in CBT?",
+      "speaker": "A client",
+      "problem": "I've been offered CBT. What will I actually do in the sessions?",
+      "lesson": [
+        "The therapist and client identify a current problem and the thoughts and behaviours that keep it going.",
+        "Sessions include practical exercises, such as thought records or behavioural experiments.",
+        "The client practises new skills between sessions.",
+        "The therapist and client agree the agenda at the start of each session."
+      ],
+      "action": "Bring one real example from your week and look at it with the therapist.",
+      "line": "What was I thinking in that moment, and what did I do next?",
+      "closing": "CBT is a practical, shared process.",
+      "keywords": [
+        "CBT",
+        "thought records",
+        "practice"
+      ]
+    },
+    {
+      "title": "How to Identify Negative Thought Patterns.",
+      "hook": "How do you spot negative thought patterns?",
+      "speaker": "A counseling student",
+      "problem": "My clients say 'I'm a failure'. How do I help them see the pattern?",
+      "lesson": [
+        "Common patterns include all-or-nothing thinking, overgeneralisation, catastrophising and mind reading.",
+        "They often appear as absolute words such as always, never or should.",
+        "Naming the pattern reduces its pull.",
+        "A thought record can help a client spot the pattern for themselves."
+      ],
+      "action": "Ask what evidence supports the thought and what evidence contradicts it.",
+      "line": "You said 'always'. Can you think of a time when it was different?",
+      "closing": "Name the pattern to loosen its grip.",
+      "keywords": [
+        "thought patterns",
+        "evidence",
+        "all-or-nothing"
+      ]
+    },
+    {
+      "title": "Demonstrating a Thought Record Exercise.",
+      "hook": "How does a thought record work?",
+      "speaker": "A counseling student",
+      "problem": "How do I walk a client through a thought record without it feeling like paperwork?",
+      "lesson": [
+        "A thought record captures the situation, the emotion, the automatic thought and the evidence for and against it.",
+        "The client then writes a more balanced thought and rates the emotion again.",
+        "The aim is a fairer view, not positive thinking."
+      ],
+      "action": "Use one real situation and ask the six questions in order.",
+      "line": "What was the situation, and what went through your mind?",
+      "closing": "Balance the thought, not just the mood.",
+      "keywords": [
+        "thought record",
+        "evidence",
+        "balanced thought"
+      ]
+    },
+    {
+      "title": "What Is Solution-Focused Brief Therapy?",
+      "hook": "What is solution-focused brief therapy?",
+      "speaker": "A counseling student",
+      "problem": "What does a solution-focused therapist actually ask?",
+      "lesson": [
+        "Solution-focused therapy looks for what is already working and what the client wants to be different.",
+        "It uses small, concrete goals and exceptions to the problem.",
+        "It is brief, practical and future-oriented.",
+        "It does not ignore the problem; it asks when the problem is less present and what is different then."
+      ],
+      "action": "Ask about exceptions: when was the problem less present, and what was different?",
+      "line": "If tonight went well, what would be different?",
+      "closing": "Build on what already works.",
+      "keywords": [
+        "solution-focused",
+        "exceptions",
+        "goals"
+      ]
+    },
+    {
+      "title": "How to Use Goal Setting in Counseling.",
+      "hook": "How do you set goals in counseling?",
+      "speaker": "A counseling student",
+      "problem": "Clients say they want to feel better. How do I turn that into a goal?",
+      "lesson": [
+        "Effective goals are specific, achievable, meaningful and within the client's control.",
+        "They describe what the client will do, not what others will do.",
+        "Progress is reviewed and the goals adjusted.",
+        "A goal that is too large can be broken into smaller steps."
+      ],
+      "action": "Turn a vague wish into one observable step the client can do this week.",
+      "line": "What is one small thing you could do differently this week?",
+      "closing": "A good goal is small enough to start.",
+      "keywords": [
+        "goal setting",
+        "specificity",
+        "review"
+      ]
+    },
+    {
+      "title": "What Is Motivational Interviewing?",
+      "hook": "What is motivational interviewing?",
+      "speaker": "A counselor",
+      "problem": "My client says he wants to change, but nothing changes. What can I do?",
+      "lesson": [
+        "Motivational interviewing is a collaborative way of exploring and strengthening a person's own reasons for change.",
+        "It uses open questions, affirmations, reflections and summaries.",
+        "It avoids confrontation and respects the person's autonomy.",
+        "The spirit of the approach is partnership, acceptance, compassion and evocation."
+      ],
+      "action": "Ask what the change would give them, and reflect their own reasons back.",
+      "line": "What would be different in your life if you stopped?",
+      "closing": "People change for their own reasons.",
+      "keywords": [
+        "motivational interviewing",
+        "ambivalence",
+        "autonomy"
+      ]
+    },
+    {
+      "title": "How to Help a Client Explore Personal Strengths.",
+      "hook": "How do you help a client see their strengths?",
+      "speaker": "A counselor",
+      "problem": "My client can list every failure but none of her strengths. How do I help?",
+      "lesson": [
+        "Strengths include qualities, skills, values and the ways a person has coped before.",
+        "Clients often overlook them because they feel ordinary.",
+        "Naming strengths builds hope and self-efficacy.",
+        "Ask who the client has supported, and what that says about them."
+      ],
+      "action": "Ask about a difficult time they got through, and what it says about them.",
+      "line": "What helped you get through that period?",
+      "closing": "Strengths are often hidden in plain sight.",
+      "keywords": [
+        "strengths",
+        "self-efficacy",
+        "coping"
+      ]
+    },
+    {
+      "title": "Understanding Behavioural Activation.",
+      "hook": "What is behavioural activation?",
+      "speaker": "A counseling student",
+      "problem": "My client waits to feel motivated before doing anything. How do I help?",
+      "lesson": [
+        "Behavioural activation helps people re-engage with meaningful activities when low mood leads to withdrawal.",
+        "It starts with small, achievable actions and builds momentum.",
+        "Action often comes before motivation, not after it.",
+        "The activity is chosen by the person and rated for pleasure or meaning, not for performance."
+      ],
+      "action": "Choose one small, meaningful activity and schedule it for a specific time.",
+      "line": "Let's plan one thing for tomorrow morning, however small.",
+      "closing": "Action first. Motivation follows.",
+      "keywords": [
+        "behavioural activation",
+        "activity",
+        "mood"
+      ]
+    },
+    {
+      "title": "What Is Mindfulness-Based Counseling?",
+      "hook": "What is mindfulness-based counseling?",
+      "speaker": "A counseling student",
+      "problem": "Is mindfulness just relaxation, or is it something more?",
+      "lesson": [
+        "Mindfulness-based approaches teach present-moment awareness without judgement.",
+        "They can help people notice thoughts and feelings without being overwhelmed by them.",
+        "They are used alongside other treatments, not as a cure-all.",
+        "Mindfulness is a skill that takes regular practice, and it does not suit everyone."
+      ],
+      "action": "Practise a short daily exercise: notice the breath and return when the mind wanders.",
+      "line": "Notice the thought, and come back to the breath.",
+      "closing": "Mindfulness is noticing, not emptying the mind.",
+      "keywords": [
+        "mindfulness",
+        "present moment",
+        "non-judgement"
+      ]
+    },
+    {
+      "title": "How to Measure Progress in Counseling.",
+      "hook": "How do you measure progress in counseling?",
+      "speaker": "A counseling student",
+      "problem": "How do I know whether counseling is helping?",
+      "lesson": [
+        "Progress can be measured with the client's own goals, session feedback and validated outcome measures.",
+        "Tracking helps adjust the plan and notice what is working.",
+        "Measures support the conversation; they do not replace it.",
+        "Measures should be used with the client's consent and explained in plain language."
+      ],
+      "action": "Agree on one goal and one measure at the start, and review them together.",
+      "line": "Since we started, what feels a little easier?",
+      "closing": "Measure to support the conversation.",
+      "keywords": [
+        "outcome measures",
+        "feedback",
+        "goals"
+      ]
+    },
+    {
+      "title": "Why Confidentiality Is Important in Counseling.",
+      "hook": "Why does confidentiality matter so much?",
+      "speaker": "A counseling student",
+      "problem": "Why is confidentiality so important, and what does it protect?",
+      "lesson": [
+        "Confidentiality protects the client's privacy, dignity and trust.",
+        "It makes it safe to disclose sensitive information.",
+        "It is a professional and legal duty, with defined limits.",
+        "Clients should know what is recorded, where it is stored and who can access it."
+      ],
+      "action": "Explain confidentiality and its limits at the start and keep records secure.",
+      "line": "What you share here stays private, except where there is serious risk.",
+      "closing": "Confidentiality makes honesty possible.",
+      "keywords": [
+        "confidentiality",
+        "trust",
+        "limits"
+      ]
+    },
+    {
+      "title": "What Are the Limits of Client Confidentiality?",
+      "hook": "What are the limits of confidentiality?",
+      "speaker": "A counseling student",
+      "problem": "When can a counselor share what a client has told them?",
+      "lesson": [
+        "Confidentiality protects the client, but it is not absolute.",
+        "Common limits include serious risk of harm, suspected abuse of a child or vulnerable person, and legal requirements.",
+        "The limits should be explained at the start and discussed openly when they arise."
+      ],
+      "action": "Explain the limits at the first session and revisit them when risk arises.",
+      "line": "If someone is in serious danger, I may need to share information.",
+      "closing": "Clear limits protect trust.",
+      "keywords": [
+        "confidentiality",
+        "risk",
+        "mandatory reporting"
+      ]
+    },
+    {
+      "title": "What Is Informed Consent?",
+      "hook": "What is informed consent?",
+      "speaker": "A counseling student",
+      "problem": "Is informed consent just a form the client signs?",
+      "lesson": [
+        "Informed consent means the client understands the service, its risks, benefits and alternatives before agreeing.",
+        "It includes confidentiality limits, fees and the right to withdraw.",
+        "Consent is an ongoing process, not a one-time signature.",
+        "A client can withdraw consent, and the counselor should explain what happens if they do."
+      ],
+      "action": "Explain in plain language, check understanding, and revisit consent as the work changes.",
+      "line": "What questions do you have before we begin?",
+      "closing": "Consent is a conversation, not a signature.",
+      "keywords": [
+        "informed consent",
+        "autonomy",
+        "ongoing process"
+      ]
+    },
+    {
+      "title": "How to Maintain Professional Boundaries.",
+      "hook": "How do counselors keep professional boundaries?",
+      "speaker": "A counseling student",
+      "problem": "A client has started texting me at weekends. How do I handle it?",
+      "lesson": [
+        "Boundaries define the counselor's role, availability and the limits of the relationship.",
+        "They protect the client and the counselor from confusion and harm.",
+        "Clear, communicated boundaries are part of ethical practice.",
+        "A boundary that is stated early is easier to hold later."
+      ],
+      "action": "State your availability at the start and follow your policy when it is tested.",
+      "line": "I don't reply to messages at weekends. If it is urgent, please contact the crisis service.",
+      "closing": "Boundaries protect the work.",
+      "keywords": [
+        "boundaries",
+        "availability",
+        "ethics"
+      ]
+    },
+    {
+      "title": "What Is a Psychological Assessment?",
+      "hook": "What is a psychological assessment?",
+      "speaker": "A counseling student",
+      "problem": "What does a psychological assessment involve, and what is it for?",
+      "lesson": [
+        "A psychological assessment uses interviews, observation and validated tools to understand behaviour, thoughts and emotions.",
+        "It can support diagnosis, treatment planning and referral.",
+        "Results are interpreted in context, not used as labels on their own."
+      ],
+      "action": "Explain the purpose, methods and limits before beginning, and share results clearly.",
+      "line": "This will help us understand what is going on and what would help.",
+      "closing": "An assessment informs care. It does not define you.",
+      "keywords": [
+        "assessment",
+        "tools",
+        "context"
+      ]
+    },
+    {
+      "title": "Counseling Psychology vs. Clinical Psychology.",
+      "hook": "What is the difference between counseling and clinical psychology?",
+      "speaker": "A student",
+      "problem": "How do counseling psychology and clinical psychology differ?",
+      "lesson": [
+        "Both fields train professionals to help people with mental health concerns.",
+        "Counseling psychology often focuses on everyday adjustment, wellbeing and growth; clinical psychology often focuses on more severe difficulties.",
+        "Training, licensure and scope vary by country and state.",
+        "In practice, the overlap is large, and the setting often matters more than the title."
+      ],
+      "action": "Check the training, licensure and scope in the place where you intend to practise.",
+      "line": "The overlap is large. The regulations differ.",
+      "closing": "Similar work, different routes.",
+      "keywords": [
+        "counseling psychology",
+        "clinical psychology",
+        "licensure"
+      ]
+    },
+    {
+      "title": "Why Counselors Must Avoid Labelling Clients.",
+      "hook": "Why should counselors avoid labelling clients?",
+      "speaker": "A counseling student",
+      "problem": "A client asked me what diagnosis he has. Should I tell him?",
+      "lesson": [
+        "Labels can reduce a person to a category and shape how others treat them.",
+        "A diagnosis requires a proper assessment by a qualified professional.",
+        "Counselors describe what they observe and refer when a diagnosis is needed.",
+        "Person-first language keeps the person in view."
+      ],
+      "action": "Describe the person, not the category, and refer for diagnosis when appropriate.",
+      "line": "I can describe what I see. A diagnosis needs a specialist assessment.",
+      "closing": "Describe the person, not the label.",
+      "keywords": [
+        "labelling",
+        "diagnosis",
+        "person-first language"
+      ]
+    },
+    {
+      "title": "Understanding Cultural Competence in Counseling.",
+      "hook": "What is cultural competence in counseling?",
+      "speaker": "A counseling student",
+      "problem": "How do I work well with clients whose background is different from mine?",
+      "lesson": [
+        "Cultural competence is the ability to work respectfully and effectively across cultures.",
+        "It involves awareness of your own assumptions, knowledge of the client's context, and skills.",
+        "Many counselors now speak of cultural humility: an ongoing willingness to learn."
+      ],
+      "action": "Ask about the client's cultural context rather than assuming it.",
+      "line": "What should I understand about your background to be most helpful?",
+      "closing": "Cultural humility is a practice, not a checklist.",
+      "keywords": [
+        "cultural competence",
+        "humility",
+        "context"
+      ]
+    },
+    {
+      "title": "How to Recognise When a Client Needs Referral.",
+      "hook": "When does a client need a referral?",
+      "speaker": "A counselor",
+      "problem": "How do I know when a client's needs are beyond my competence?",
+      "lesson": [
+        "Refer when the client's needs exceed your competence, or when risk requires specialist care.",
+        "Warning signs include risk to self or others, complex medical needs, or no progress.",
+        "A good referral explains the reason and supports the client through the transition."
+      ],
+      "action": "Discuss the referral with the client, explain the reason, and support the handover.",
+      "line": "I think a colleague with more specialist training can help you better.",
+      "closing": "Referral is part of good care.",
+      "keywords": [
+        "referral",
+        "competence",
+        "risk"
+      ]
+    },
+    {
+      "title": "Why Evidence-Based Practice Matters.",
+      "hook": "Why does evidence-based practice matter?",
+      "speaker": "A counseling student",
+      "problem": "Does evidence-based practice mean using a manual for every client?",
+      "lesson": [
+        "Evidence-based practice integrates research evidence, clinical expertise and the client's values and context.",
+        "It helps counselors choose methods that are likely to help.",
+        "It does not mean using the same technique with everyone.",
+        "It also means being honest about what is not yet known."
+      ],
+      "action": "Ask what the evidence says, what you know from practice, and what fits this client.",
+      "line": "What has helped you before, and what feels right for you now?",
+      "closing": "Evidence guides. The client decides.",
+      "keywords": [
+        "evidence-based practice",
+        "research",
+        "client values"
+      ]
+    },
+    {
+      "title": "A Client Who Cannot Make Important Decisions.",
+      "hook": "A client who cannot decide anything.",
+      "speaker": "A client",
+      "problem": "I've been offered a job in another city, and I've been stuck for weeks.",
+      "lesson": [
+        "Decision paralysis can follow fear of making the wrong choice, or of disappointing others.",
+        "It can also reflect low confidence in tolerating uncertainty.",
+        "Structured steps reduce the pressure and build confidence.",
+        "Talking the decision through with someone neutral can reduce the pressure."
+      ],
+      "action": "List the options, the values at stake, and the smallest next step.",
+      "line": "If you had to choose by tomorrow, what would you pick?",
+      "closing": "A decision made beats a decision delayed forever.",
+      "keywords": [
+        "decision-making",
+        "uncertainty",
+        "values"
+      ]
+    },
+    {
+      "title": "A University Student Experiencing Examination Stress.",
+      "hook": "A student who freezes in exams.",
+      "speaker": "A university student",
+      "problem": "I study for weeks, then my mind goes blank in the exam hall.",
+      "lesson": [
+        "Exam stress can block recall even when preparation is good.",
+        "It is maintained by catastrophic predictions and avoidance.",
+        "Preparation, breathing and testing predictions reduce the block.",
+        "Regular sleep and a realistic study plan reduce the pressure that feeds the anxiety."
+      ],
+      "action": "Practise under timed conditions and challenge the catastrophic prediction.",
+      "line": "If I blank, I will pause, breathe and move to the next question.",
+      "closing": "Prepare the plan, not only the content.",
+      "keywords": [
+        "exam stress",
+        "recall",
+        "preparation"
+      ]
+    },
+    {
+      "title": "A Client Who Constantly Blames Themselves.",
+      "hook": "A client who blames herself for everything.",
+      "speaker": "A client",
+      "problem": "Whatever goes wrong, I assume it's my fault. I can't see another explanation.",
+      "lesson": [
+        "Self-blame can be a way to make a painful event feel controllable.",
+        "It is often learned in environments where the child was blamed.",
+        "Examining the evidence and practising self-compassion reduce the pattern.",
+        "The counselor helps the client separate responsibility from blame."
+      ],
+      "action": "Ask what part was actually within the client's control, and what was not.",
+      "line": "If a friend were in your position, would you blame her?",
+      "closing": "Responsibility is not the same as blame.",
+      "keywords": [
+        "self-blame",
+        "control",
+        "self-compassion"
+      ]
+    },
+    {
+      "title": "A Person Who Cannot Accept Constructive Criticism.",
+      "hook": "A person who cannot take feedback.",
+      "speaker": "A client",
+      "problem": "My manager gave me useful feedback, and I left feeling attacked.",
+      "lesson": [
+        "Feedback can feel like a threat when self-worth depends on being seen as competent.",
+        "Defensiveness protects against shame but blocks learning.",
+        "Separating the information from the judgment makes feedback usable.",
+        "It can help to ask for feedback in advance, so it does not arrive as a surprise."
+      ],
+      "action": "Ask for one specific example and one change that would help.",
+      "line": "What is one thing I could do differently next time?",
+      "closing": "Feedback is information, not a verdict.",
+      "keywords": [
+        "feedback",
+        "defensiveness",
+        "learning"
+      ]
+    },
+    {
+      "title": "A Client Who Feels Unworthy of Success.",
+      "hook": "A client who feels unworthy of success.",
+      "speaker": "A client",
+      "problem": "I got the promotion, but I feel like I don't deserve it.",
+      "lesson": [
+        "Feeling unworthy can come from early messages that love or value must be earned.",
+        "It can also be a way to avoid the pressure of higher expectations.",
+        "The belief can be tested against the evidence of real achievements.",
+        "Accepting a compliment is a small skill that can be practised."
+      ],
+      "action": "List the evidence for the achievement and the skills that made it possible.",
+      "line": "What did you do that led to this offer?",
+      "closing": "You can accept success without apology.",
+      "keywords": [
+        "self-worth",
+        "success",
+        "evidence"
+      ]
+    },
+    {
+      "title": "A Person Who Struggles to Maintain Friendships.",
+      "hook": "A person who keeps losing friendships.",
+      "speaker": "A client",
+      "problem": "I make friends easily, but they always drift away after a few months.",
+      "lesson": [
+        "Friendships need maintenance: regular contact, reciprocity and repair after conflict.",
+        "Patterns such as withdrawing, testing or people-pleasing can strain them.",
+        "Understanding the pattern makes a different choice possible.",
+        "Friendships also change as people's circumstances change, and some drift is normal."
+      ],
+      "action": "Identify the point where friendships fade, and try one different response.",
+      "line": "I've been thinking about you. Shall we catch up this week?",
+      "closing": "Friendship needs maintenance, not perfection.",
+      "keywords": [
+        "friendship",
+        "reciprocity",
+        "patterns"
+      ]
+    },
+    {
+      "title": "A Client Who Experiences Persistent Worry.",
+      "hook": "A client who worries all day.",
+      "speaker": "A client",
+      "problem": "I worry about my health, my family and my job from the moment I wake up.",
+      "lesson": [
+        "Persistent worry is often an attempt to prepare for or prevent bad outcomes.",
+        "It is maintained by reassurance and avoidance.",
+        "Cognitive and behavioural strategies can reduce it.",
+        "Worry often feels productive, which is why it is hard to give up."
+      ],
+      "action": "Set a short daily worry period and postpone worries to it.",
+      "line": "I'll write this down and look at it in my worry time.",
+      "closing": "Postpone the worry, then act.",
+      "keywords": [
+        "worry",
+        "generalised anxiety",
+        "worry time"
+      ]
+    },
+    {
+      "title": "A Professional Who Is Experiencing Workplace Burnout.",
+      "hook": "A professional who has burned out.",
+      "speaker": "A professional",
+      "problem": "I used to care about my work. Now I feel empty and exhausted every day.",
+      "lesson": [
+        "Burnout involves exhaustion, cynicism and reduced sense of accomplishment.",
+        "It usually follows chronic workplace stress and a lack of control or support.",
+        "Recovery needs rest, boundaries and often a change in conditions."
+      ],
+      "action": "Identify the main drains, restore rest, and raise the workload with a manager.",
+      "line": "I need to talk about my workload. It is not sustainable.",
+      "closing": "Burnout is a workplace problem, not a personal failing.",
+      "keywords": [
+        "burnout",
+        "workplace stress",
+        "boundaries"
+      ]
+    },
+    {
+      "title": "A Client Who Has Lost Motivation.",
+      "hook": "A client who has lost all motivation.",
+      "speaker": "A client",
+      "problem": "I don't want to do anything, even things I used to enjoy.",
+      "lesson": [
+        "Loss of motivation can be a sign of depression, burnout or chronic stress.",
+        "It can also follow a loss of meaning or a major life change.",
+        "Small, values-based actions can rebuild momentum.",
+        "The counselor first checks for depression, then looks for activities that still carry meaning."
+      ],
+      "action": "Choose one small activity tied to a value and schedule it.",
+      "line": "What is one thing that still matters to you?",
+      "closing": "Start with one small thing that matters.",
+      "keywords": [
+        "motivation",
+        "values",
+        "action"
+      ]
+    },
+    {
+      "title": "How a Counselor Helps Someone Develop Self-Awareness.",
+      "hook": "How does counseling build self-awareness?",
+      "speaker": "A client",
+      "problem": "I react without thinking and only understand myself afterwards.",
+      "lesson": [
+        "Self-awareness grows through reflection, feedback and noticing patterns in real time.",
+        "The counselor offers observations and asks questions that help the client see themselves clearly.",
+        "Awareness supports choice.",
+        "The counselor may invite the client to notice thoughts, feelings and body sensations between sessions."
+      ],
+      "action": "Ask the client to notice one pattern between sessions and bring it back.",
+      "line": "What did you notice happening just before you reacted?",
+      "closing": "Awareness creates the space to choose.",
+      "keywords": [
+        "self-awareness",
+        "reflection",
+        "patterns"
+      ]
+    },
+    {
+      "title": "What Does a Counseling Psychologist Actually Do?",
+      "hook": "What does a counseling psychologist do?",
+      "speaker": "A prospective student",
+      "problem": "What does a counseling psychologist actually do in practice?",
+      "lesson": [
+        "Counseling psychologists help people understand and change thoughts, feelings and behaviour.",
+        "They use assessment, therapeutic interventions, prevention and consultation.",
+        "They work in universities, hospitals, agencies, private practice and community settings.",
+        "They also help people build on strengths and plan for change."
+      ],
+      "action": "Speak to a practicing counseling psychologist about their week and their route into the field.",
+      "line": "A counseling psychologist helps people make sense of themselves and their relationships.",
+      "closing": "Counseling psychologists turn understanding into change.",
+      "keywords": [
+        "role",
+        "settings",
+        "interventions"
+      ]
+    },
+    {
+      "title": "Five Qualities of an Effective Counseling Psychologist.",
+      "hook": "What makes an effective counseling psychologist?",
+      "speaker": "A counseling student",
+      "problem": "Which qualities matter most in this work?",
+      "lesson": [
+        "Effective practitioners show empathy, self-awareness, curiosity, reliability and respect for boundaries.",
+        "They are willing to examine their own assumptions and biases.",
+        "These qualities are developed through training, supervision and reflection.",
+        "They are also willing to say when they do not know something."
+      ],
+      "action": "Ask for honest feedback from supervisors and clients, and act on it.",
+      "line": "What do I bring to this work that helps, and what gets in the way?",
+      "closing": "The professional is the instrument. Keep it tuned.",
+      "keywords": [
+        "qualities",
+        "self-awareness",
+        "supervision"
+      ]
+    },
+    {
+      "title": "Why Is Psychological Theory Important in Counseling?",
+      "hook": "Why does theory matter in counseling?",
+      "speaker": "A counseling student",
+      "problem": "Why do I need to learn theory if the relationship matters most?",
+      "lesson": [
+        "Theory gives counselors a way to make sense of what a client is experiencing.",
+        "It guides assessment, formulation and the choice of intervention.",
+        "Without theory, practice can become a collection of techniques.",
+        "Theory also helps counselors explain their reasoning to clients and colleagues."
+      ],
+      "action": "Learn one theory deeply, then test it against real clients.",
+      "line": "How does this theory explain what the client is experiencing?",
+      "closing": "Theory turns experience into understanding.",
+      "keywords": [
+        "theory",
+        "formulation",
+        "practice"
+      ]
+    },
+    {
+      "title": "How Do Counseling Psychologists Help Communities?",
+      "hook": "How do counseling psychologists help communities?",
+      "speaker": "A prospective student",
+      "problem": "Is counseling psychology only about one-to-one therapy?",
+      "lesson": [
+        "Counseling psychologists also work on prevention, education, consultation and program evaluation.",
+        "They support schools, workplaces and community organisations.",
+        "The aim is to improve wellbeing beyond the individual.",
+        "They may design programmes, train staff, evaluate services and advise on policy."
+      ],
+      "action": "Look for roles in prevention, consultation or program development in your community.",
+      "line": "Sometimes the most useful work is with the system, not the individual.",
+      "closing": "The work reaches beyond the consulting room.",
+      "keywords": [
+        "prevention",
+        "consultation",
+        "community"
+      ]
+    },
+    {
+      "title": "Five Areas of Specialisation in Counseling Psychology.",
+      "hook": "What can you specialise in?",
+      "speaker": "A prospective student",
+      "problem": "What areas of specialisation are available in counseling psychology?",
+      "lesson": [
+        "Specialisations include child and adolescent work, couples and family, trauma, addiction, and health or rehabilitation.",
+        "Others focus on career, educational or forensic settings.",
+        "Specialist training and licensure requirements vary by jurisdiction.",
+        "Specialists usually continue learning throughout their careers, and many also teach, supervise or carry out research alongside their practice."
+      ],
+      "action": "Identify the population you care about most and research the training route.",
+      "line": "Who do you most want to help, and in what setting?",
+      "closing": "Choose a specialism that fits your values.",
+      "keywords": [
+        "specialisation",
+        "populations",
+        "training"
+      ]
+    },
+    {
+      "title": "What Makes a Good Counseling Researcher?",
+      "hook": "What makes a good counseling researcher?",
+      "speaker": "A student",
+      "problem": "What skills do I need to do research in counseling?",
+      "lesson": [
+        "Good researchers ask clear questions, use sound methods and report honestly.",
+        "They involve clients and practitioners in shaping the research.",
+        "They consider ethics, diversity and the limits of their findings.",
+        "A good researcher also reports null findings and studies that did not work."
+      ],
+      "action": "Start with a question from practice, and learn the methods needed to answer it.",
+      "line": "What would change in practice if we knew the answer?",
+      "closing": "Good research starts with a real question.",
+      "keywords": [
+        "research",
+        "methods",
+        "ethics"
+      ]
+    },
+    {
+      "title": "Why Counseling Psychology Is Relevant in Modern Society.",
+      "hook": "Why is counseling psychology relevant today?",
+      "speaker": "A prospective student",
+      "problem": "Why does counseling psychology matter in the world we live in now?",
+      "lesson": [
+        "Modern life brings stress, isolation, rapid change and uncertainty.",
+        "Counseling psychology offers evidence-based ways to support mental health, relationships and wellbeing.",
+        "It also works to prevent problems and reduce stigma.",
+        "It also helps people navigate work, study and family transitions."
+      ],
+      "action": "Look at the needs in your own community and consider where you could contribute.",
+      "line": "What problem in your community would you most like to help solve?",
+      "closing": "The need is real. The skills are learnable.",
+      "keywords": [
+        "relevance",
+        "mental health",
+        "prevention"
+      ]
+    },
+    {
+      "title": "What Can You Learn in a Master's in Counseling Psychology?",
+      "hook": "What do you learn in a counseling psychology Master's?",
+      "speaker": "A prospective student",
+      "problem": "What would I actually study in a Master's in Counseling Psychology?",
+      "lesson": [
+        "Programmes typically cover psychological theory, human development, assessment, counseling skills and ethics.",
+        "They include supervised practice and research methods.",
+        "Exact content, duration and licensure outcomes vary by institution and jurisdiction.",
+        "Students also learn to reflect on their own values and biases."
+      ],
+      "action": "Request the current programme handbook and check the licensure route in your jurisdiction.",
+      "line": "What are the modules, the supervised practice hours and the career outcomes?",
+      "closing": "Study the science and the practice together.",
+      "keywords": [
+        "curriculum",
+        "supervised practice",
+        "licensure"
+      ]
+    },
+    {
+      "title": "The Difference Between a Counseling Student and a Professional Counselor.",
+      "hook": "What separates a student from a professional counselor?",
+      "speaker": "A counseling student",
+      "problem": "When do I stop being a student and become a professional?",
+      "lesson": [
+        "A student practises under supervision, within the limits of their training.",
+        "A professional has met the education, supervised practice and licensure requirements of their jurisdiction.",
+        "Both must work within their competence and ethical codes.",
+        "Both are expected to keep learning and to seek supervision when needed."
+      ],
+      "action": "Keep a record of your supervised hours and know the licensure requirements.",
+      "line": "What do I need to complete before I can practise independently?",
+      "closing": "Competence is earned, then maintained.",
+      "keywords": [
+        "supervision",
+        "licensure",
+        "competence"
+      ]
+    },
+    {
+      "title": "Why Study Counseling Psychology at TBU-GE USA?",
+      "hook": "Why study counseling psychology at TBU-GE USA?",
+      "speaker": "A prospective student",
+      "problem": "Why should I consider studying counseling psychology at TBU-GE USA?",
+      "lesson": [
+        "The programme is designed to build knowledge of human behaviour, counseling skills and professional practice.",
+        "It can prepare graduates for work in education, community, health and private settings.",
+        "Prospective students should verify the programme details, entry requirements and licensure route for their jurisdiction."
+      ],
+      "action": "Request the current programme information and check the licensure requirements where you will practise.",
+      "line": "What are the programme structure, entry requirements and career outcomes?",
+      "closing": "Understand people. Practise with skill.",
+      "keywords": [
+        "programme",
+        "careers",
+        "verified information"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,986 @@
+{
+  "programmeId": "CAC",
+  "topics": [
+    {
+      "title": "How Parental Arguments Affect Children.",
+      "hook": "What do parental arguments do to children?",
+      "speaker": "A parent",
+      "problem": "My partner and I argue a lot. Our children are in the next room. Are we damaging them?",
+      "lesson": [
+        "Frequent, intense and unresolved conflict can make children anxious, watchful or withdrawn.",
+        "Conflict that is resolved constructively can teach children how to disagree safely.",
+        "Children should never be asked to take sides or act as messengers."
+      ],
+      "action": "Argue away from the children where possible, and repair in front of them.",
+      "line": "We disagreed, and we worked it out. You are not responsible for our argument.",
+      "closing": "How you repair matters more than whether you argue.",
+      "keywords": [
+        "parental conflict",
+        "repair",
+        "children's anxiety"
+      ]
+    },
+    {
+      "title": "What Children Experience During Parental Separation.",
+      "hook": "What does separation feel like for a child?",
+      "speaker": "A parent",
+      "problem": "We're separating. I don't know how to explain it to our children.",
+      "lesson": [
+        "Children may experience separation as loss, fear and uncertainty about the future.",
+        "Common reactions include sadness, anger, regression, sleep problems and difficulty concentrating.",
+        "Reactions vary by age and by how the adults manage the change."
+      ],
+      "action": "Tell the children together if safe, explain what changes, and keep routines stable.",
+      "line": "We have decided to live in separate homes. You did not cause this, and we both love you.",
+      "closing": "Children need clarity, routine and reassurance.",
+      "keywords": [
+        "separation",
+        "loss",
+        "routine"
+      ]
+    },
+    {
+      "title": "How to Talk to Children About Divorce.",
+      "hook": "How do you tell a child about divorce?",
+      "speaker": "A parent",
+      "problem": "How do I tell my children about the divorce without blaming their father?",
+      "lesson": [
+        "Use simple, honest language suited to the child's age.",
+        "Say what will change and what will stay the same, and repeat the message as needed.",
+        "Avoid blame and adult details; children should not be asked to choose sides."
+      ],
+      "action": "Plan the conversation, tell them together if safe, and answer questions without blaming.",
+      "line": "We will be two homes now. You will still see both of us, and your routine stays.",
+      "closing": "Tell the truth. Skip the blame.",
+      "keywords": [
+        "divorce",
+        "communication",
+        "reassurance"
+      ]
+    },
+    {
+      "title": "Why Children Need Consistent Boundaries.",
+      "hook": "Why do children need boundaries?",
+      "speaker": "A parent",
+      "problem": "I hate saying no. Is it really necessary to have rules?",
+      "lesson": [
+        "Boundaries give children a sense of safety and predictability.",
+        "They teach self-regulation, responsibility and respect for others.",
+        "Inconsistent rules are harder for children than firm, fair ones.",
+        "Children test boundaries to find out whether the adults mean what they say."
+      ],
+      "action": "Agree on a few clear rules, explain why, and follow through calmly.",
+      "line": "The rule is that we stop playing and tidy up before dinner.",
+      "closing": "Firm and kind is not the same as harsh.",
+      "keywords": [
+        "boundaries",
+        "consistency",
+        "safety"
+      ]
+    },
+    {
+      "title": "The Difference Between Discipline and Punishment.",
+      "hook": "Is discipline the same as punishment?",
+      "speaker": "A parent",
+      "problem": "I want to discipline my children well. What is the difference between discipline and punishment?",
+      "lesson": [
+        "Discipline teaches; punishment aims to hurt or deter.",
+        "Discipline is firm, predictable and focused on learning a better behaviour.",
+        "Punishment can teach fear and avoidance rather than responsibility.",
+        "The goal is a child who can manage themselves when no one is watching."
+      ],
+      "action": "Use consequences that are related, respectful and proportionate, and teach the replacement behaviour.",
+      "line": "You threw the toy, so we will put it away and practise asking for it.",
+      "closing": "Discipline teaches. Punishment only stops.",
+      "keywords": [
+        "discipline",
+        "punishment",
+        "consequences"
+      ]
+    },
+    {
+      "title": "How Parents Can Respond to Childhood Anger.",
+      "hook": "How should a parent respond to anger?",
+      "speaker": "A parent",
+      "problem": "When my child is angry, I get angry too. Then we both lose control.",
+      "lesson": [
+        "Children borrow the adult's calm; an angry adult cannot teach regulation.",
+        "The parent's task is to hold the limit and the child's dignity at the same time.",
+        "Repair after the moment teaches that mistakes can be mended."
+      ],
+      "action": "Pause, lower your voice, hold the boundary, and repair afterwards.",
+      "line": "I'm going to take a breath. I still won't let you hit.",
+      "closing": "Hold the limit. Keep the calm.",
+      "keywords": [
+        "anger",
+        "co-regulation",
+        "repair"
+      ]
+    },
+    {
+      "title": "Why Comparing Siblings Can Be Harmful.",
+      "hook": "Why is comparing siblings harmful?",
+      "speaker": "A parent",
+      "problem": "I often tell my son he should be more like his sister. Is that a problem?",
+      "lesson": [
+        "Comparison teaches children to measure their worth against each other.",
+        "It can create rivalry, resentment and a fixed view of each child's abilities.",
+        "Each child needs to be seen as an individual.",
+        "Fairness means giving each child what they need, not the same thing."
+      ],
+      "action": "Describe each child's own effort and progress, and avoid labels.",
+      "line": "You worked hard on that. Tell me what you found difficult.",
+      "closing": "Compare a child only with their own yesterday.",
+      "keywords": [
+        "sibling comparison",
+        "identity",
+        "fairness"
+      ]
+    },
+    {
+      "title": "Understanding Sibling Rivalry.",
+      "hook": "Why do siblings fight so much?",
+      "speaker": "A parent",
+      "problem": "My two children fight constantly. It feels like I spend all day refereeing.",
+      "lesson": [
+        "Sibling rivalry is common and often reflects competition for attention, fairness and space.",
+        "Some conflict helps children learn negotiation and repair.",
+        "Adult intervention should teach skills, not declare a winner.",
+        "Children need some space from each other, and time alone with each parent."
+      ],
+      "action": "Avoid taking sides, teach conflict skills, and give each child individual attention.",
+      "line": "I won't decide who started it. Tell me what each of you needs.",
+      "closing": "Teach the skill, not the verdict.",
+      "keywords": [
+        "sibling rivalry",
+        "fairness",
+        "conflict skills"
+      ]
+    },
+    {
+      "title": "How to Rebuild Trust After Shouting at Your Child.",
+      "hook": "How do you repair after shouting?",
+      "speaker": "A parent",
+      "problem": "I lost my temper and shouted at my child. I feel terrible, and I don't know what to say.",
+      "lesson": [
+        "Repair matters more than perfection; children learn from how adults handle mistakes.",
+        "A sincere apology names what happened and its effect.",
+        "The adult takes responsibility without asking the child to comfort them."
+      ],
+      "action": "Apologise simply, acknowledge the child's feelings, and say what you will do differently.",
+      "line": "I shouted, and that wasn't okay. I'm sorry. Next time I will take a break.",
+      "closing": "Repair teaches more than never failing.",
+      "keywords": [
+        "repair",
+        "apology",
+        "trust"
+      ]
+    },
+    {
+      "title": "Five Parenting Habits That Support Emotional Development.",
+      "hook": "Which parenting habits build emotional health?",
+      "speaker": "A parent",
+      "problem": "What everyday habits actually help my child's emotional development?",
+      "lesson": [
+        "Predictable routines, warm responsiveness, naming feelings, calm limits and repair support emotional development.",
+        "These habits are repeated in ordinary moments, not in special lessons.",
+        "Parents do not need to be perfect; they need to be consistent enough."
+      ],
+      "action": "Choose one habit to practise this week, such as naming feelings at bedtime.",
+      "line": "Tell me one thing that made you happy today and one thing that felt hard.",
+      "closing": "Small habits, repeated daily, build emotional health.",
+      "keywords": [
+        "routines",
+        "responsiveness",
+        "repair"
+      ]
+    },
+    {
+      "title": "Recognising Possible Signs of Childhood Trauma.",
+      "hook": "What are the signs of childhood trauma?",
+      "speaker": "A teacher",
+      "problem": "What should I look for if I suspect a child has experienced something traumatic?",
+      "lesson": [
+        "Trauma can show as changes in sleep, mood, behaviour, school performance or relationships.",
+        "Children may re-enact experiences in play or become unusually watchful, withdrawn or aggressive.",
+        "These signs are not proof of trauma; they are a reason to listen and seek assessment."
+      ],
+      "action": "Record what you observe, avoid investigating, and follow your safeguarding route.",
+      "line": "I've noticed you seem on edge. You're safe here.",
+      "closing": "Signs are a reason to listen, not to label.",
+      "keywords": [
+        "trauma",
+        "signs",
+        "safeguarding"
+      ]
+    },
+    {
+      "title": "What Is Childhood Neglect?",
+      "hook": "What is childhood neglect?",
+      "speaker": "A counseling student",
+      "problem": "Is neglect only about food and shelter, or is it broader than that?",
+      "lesson": [
+        "Neglect is the ongoing failure to meet a child's basic physical, emotional, educational or medical needs.",
+        "It is often hidden and can occur even when a child's material needs are met.",
+        "Neglect is not always intentional, but it always affects the child."
+      ],
+      "action": "Notice patterns of unmet need, record observations, and report through your safeguarding route.",
+      "line": "Every child deserves to be noticed, fed, kept safe and cared for.",
+      "closing": "Neglect is the absence of care.",
+      "keywords": [
+        "neglect",
+        "basic needs",
+        "safeguarding"
+      ]
+    },
+    {
+      "title": "How Childhood Experiences Can Affect Adult Behaviour.",
+      "hook": "How does childhood shape adult behaviour?",
+      "speaker": "A client",
+      "problem": "I keep reacting the same way in relationships, and I don't know why.",
+      "lesson": [
+        "Early experiences shape how people learn to trust, cope and relate to others.",
+        "Patterns learned in childhood can continue into adulthood without awareness.",
+        "Patterns can be changed; understanding is the first step.",
+        "Awareness can be enough to interrupt a pattern; support helps when it is not."
+      ],
+      "action": "Notice the pattern, trace it with curiosity, and practise new responses with support.",
+      "line": "What did you learn about yourself growing up?",
+      "closing": "The past explains the pattern, not the future.",
+      "keywords": [
+        "early experiences",
+        "patterns",
+        "change"
+      ]
+    },
+    {
+      "title": "Recognising Possible Developmental Delays.",
+      "hook": "When should you worry about development?",
+      "speaker": "A parent",
+      "problem": "My two-year-old isn't talking much yet. Everyone says wait and see.",
+      "lesson": [
+        "A developmental delay is when a child takes longer to reach milestones in speech, movement, social or thinking skills.",
+        "Milestones vary, and one late skill does not prove a disorder.",
+        "Early assessment and support can make a significant difference."
+      ],
+      "action": "Track milestones, ask for a developmental check, and do not wait if you are concerned.",
+      "line": "I'd like to have his speech checked. What is the referral process?",
+      "closing": "Ask early. Support early.",
+      "keywords": [
+        "developmental delay",
+        "milestones",
+        "early intervention"
+      ]
+    },
+    {
+      "title": "What Is Neurodiversity in Children?",
+      "hook": "What does neurodiversity mean?",
+      "speaker": "A teacher",
+      "problem": "I keep hearing the word neurodiversity. What does it mean for my classroom?",
+      "lesson": [
+        "Neurodiversity recognises that brains develop and process information in different ways.",
+        "It includes autism, ADHD, dyslexia and other developmental differences.",
+        "The aim is to remove barriers and build on strengths, not to make every child the same.",
+        "Support should fit the child, rather than expecting every child to fit one way of learning."
+      ],
+      "action": "Learn each child's profile, adjust the environment, and focus on strengths.",
+      "line": "What helps you learn best?",
+      "closing": "Different is not deficient.",
+      "keywords": [
+        "neurodiversity",
+        "strengths",
+        "inclusion"
+      ]
+    },
+    {
+      "title": "Understanding Attention-Deficit/Hyperactivity Disorder (ADHD).",
+      "hook": "What is ADHD, really?",
+      "speaker": "A parent",
+      "problem": "My son can't sit still and forgets everything. Is it just bad behaviour?",
+      "lesson": [
+        "ADHD is a neurodevelopmental condition involving persistent difficulties with attention, organisation, impulse control and, for some, hyperactivity.",
+        "It is not a lack of discipline or intelligence.",
+        "Support can include behavioural strategies, school adjustments and, sometimes, medication."
+      ],
+      "action": "Seek a professional assessment, build predictable routines, and break tasks into small steps.",
+      "line": "Let's do one thing at a time. First, shoes.",
+      "closing": "ADHD is a regulation difference, not a character flaw.",
+      "keywords": [
+        "ADHD",
+        "attention",
+        "support"
+      ]
+    },
+    {
+      "title": "Autism: Understanding Different Communication Needs.",
+      "hook": "How do autistic children communicate?",
+      "speaker": "A parent",
+      "problem": "My child doesn't speak much. Does that mean he can't understand or think?",
+      "lesson": [
+        "Autism is a neurodevelopmental condition that affects communication, social interaction and sensory processing.",
+        "Communication may be spoken, non-speaking, gestural or assisted; all are valid.",
+        "Understanding each child's communication style is the starting point for support.",
+        "Sensory overload can make communication harder, so reduce noise and light."
+      ],
+      "action": "Observe how the child communicates, offer alternatives, and reduce sensory overload.",
+      "line": "Show me what you want. You can point, sign or use your words.",
+      "closing": "Behaviour is communication. Find the channel.",
+      "keywords": [
+        "autism",
+        "communication",
+        "sensory"
+      ]
+    },
+    {
+      "title": "How to Respond When a Child Discloses Abuse.",
+      "hook": "What if a child discloses abuse?",
+      "speaker": "A teacher",
+      "problem": "A child told me something that worries me. What do I say, and what do I do next?",
+      "lesson": [
+        "Stay calm, listen carefully and take the child seriously.",
+        "Do not promise secrecy, ask leading questions or investigate yourself.",
+        "Record the child's words accurately and follow safeguarding and reporting procedures without delay."
+      ],
+      "action": "Listen, reassure, record and report through your safeguarding route without delay.",
+      "line": "Thank you for telling me. This is not your fault. I need to tell someone who can help.",
+      "closing": "Listen. Reassure. Record. Report.",
+      "keywords": [
+        "disclosure",
+        "safeguarding",
+        "reporting"
+      ]
+    },
+    {
+      "title": "Why Child Safeguarding Matters in Counseling.",
+      "hook": "Why does safeguarding matter in counseling?",
+      "speaker": "A counseling student",
+      "problem": "Why does a counselor need safeguarding training if the child is already in therapy?",
+      "lesson": [
+        "Children are vulnerable and may not recognise or report abuse.",
+        "Counselors need safeguarding policies, training and clear reporting routes.",
+        "Safeguarding is a shared responsibility, not only the counselor's.",
+        "Supervision helps counselors notice concerns they might otherwise miss."
+      ],
+      "action": "Know your policy, keep records, consult your supervisor, and report concerns promptly.",
+      "line": "I have a duty to keep you safe, and that sometimes means telling others.",
+      "closing": "Safeguarding protects the child, not the reputation.",
+      "keywords": [
+        "safeguarding",
+        "policy",
+        "responsibility"
+      ]
+    },
+    {
+      "title": "When Should a Child Be Referred to a Specialist?",
+      "hook": "When should a child be referred?",
+      "speaker": "A counselor",
+      "problem": "How do I know when a child's needs are beyond what I can offer?",
+      "lesson": [
+        "Refer when concerns persist, worsen, affect daily functioning, or require specialist assessment or treatment.",
+        "Referral is not a failure; it is part of responsible care.",
+        "A good referral shares clear observations and the child's strengths alongside the concerns."
+      ],
+      "action": "Document the concerns, discuss them with the caregiver and supervisor, and make a supported referral.",
+      "line": "I think a specialist can help. Let's talk about what that would look like.",
+      "closing": "Referring is caring, not giving up.",
+      "keywords": [
+        "referral",
+        "specialist",
+        "assessment"
+      ]
+    },
+    {
+      "title": "What Is Attachment Theory?",
+      "hook": "What is attachment theory?",
+      "speaker": "A counseling student",
+      "problem": "Attachment is mentioned everywhere. What does it actually mean?",
+      "lesson": [
+        "Attachment theory describes how early relationships with caregivers shape a child's sense of safety and later relationships.",
+        "The quality of care matters more than the amount of time.",
+        "Attachment patterns can change through later relationships and therapy.",
+        "Attachment is a two-way process: the child seeks, and the adult responds."
+      ],
+      "action": "Look for patterns of seeking and avoiding closeness, and build a reliable relationship.",
+      "line": "I notice you pull away when we get close. That makes sense.",
+      "closing": "Early bonds shape later ones. They can be repaired.",
+      "keywords": [
+        "attachment",
+        "caregivers",
+        "repair"
+      ]
+    },
+    {
+      "title": "Secure vs. Insecure Attachment in Children.",
+      "hook": "What is secure attachment?",
+      "speaker": "A parent",
+      "problem": "How do I know whether my child has a secure attachment?",
+      "lesson": [
+        "A securely attached child uses the caregiver as a safe base and is comforted by their return.",
+        "Insecure patterns include avoiding closeness, resisting comfort, or showing confusion about the caregiver.",
+        "Patterns describe relationship behaviour, not a child's worth.",
+        "Insecure patterns are not permanent; consistent care can change them."
+      ],
+      "action": "Be responsive to distress, keep promises, and repair after conflict.",
+      "line": "I'm here. You can come to me when you're upset.",
+      "closing": "Secure attachment is built, not given.",
+      "keywords": [
+        "secure attachment",
+        "insecure attachment",
+        "responsiveness"
+      ]
+    },
+    {
+      "title": "Understanding Piaget's Stages of Cognitive Development.",
+      "hook": "How do children think differently?",
+      "speaker": "A teacher",
+      "problem": "Why do young children believe things that are obviously wrong?",
+      "lesson": [
+        "Piaget proposed four stages of cognitive development: sensorimotor, preoperational, concrete operational and formal operational.",
+        "Younger children think concretely and may struggle with abstract ideas.",
+        "The stages are a useful guide, though children vary in timing and later research has refined the model.",
+        "The stages are not a race; timing varies between children."
+      ],
+      "action": "Match explanations to the child's level and use concrete examples.",
+      "line": "Let's use these blocks to show what happens.",
+      "closing": "Meet the child at their stage.",
+      "keywords": [
+        "Piaget",
+        "cognitive development",
+        "stages"
+      ]
+    },
+    {
+      "title": "Erikson's Theory of Psychosocial Development Explained.",
+      "hook": "What did Erikson say about development?",
+      "speaker": "A counseling student",
+      "problem": "Erikson is on every exam. What are the stages, and why do they matter?",
+      "lesson": [
+        "Erikson described eight stages, each with a psychosocial crisis such as trust versus mistrust.",
+        "The stages run from infancy to older adulthood.",
+        "The model is influential, though not all stages are equally supported by evidence."
+      ],
+      "action": "Use the model as a lens for the child's current task, not as a label.",
+      "line": "At this stage, children are learning whether they can trust the adults around them.",
+      "closing": "Use the stage as a lens, not a label.",
+      "keywords": [
+        "Erikson",
+        "psychosocial",
+        "stages"
+      ]
+    },
+    {
+      "title": "What Is Behavioural Observation in Child Counseling?",
+      "hook": "What do counselors observe in a child?",
+      "speaker": "A counseling student",
+      "problem": "What exactly should I be observing in a child counseling session?",
+      "lesson": [
+        "Behavioural observation records what the child does, says and shows in the session.",
+        "It includes play themes, affect, attention, interaction with the counselor and responses to limits.",
+        "Observation is descriptive; interpretation comes later and should be checked."
+      ],
+      "action": "Record concrete details, avoid judgements, and review observations with a supervisor.",
+      "line": "The child lined up the figures and then placed one apart from the rest.",
+      "closing": "Describe first. Interpret second.",
+      "keywords": [
+        "observation",
+        "play",
+        "supervision"
+      ]
+    },
+    {
+      "title": "How to Conduct a Child Development Assessment.",
+      "hook": "How do you assess a child's development?",
+      "speaker": "A counseling student",
+      "problem": "What is involved in a child development assessment?",
+      "lesson": [
+        "A development assessment gathers information from caregivers, teachers, observation and, where appropriate, standardised tools.",
+        "It looks at language, movement, social, emotional and cognitive skills.",
+        "The assessment identifies strengths and needs; it is not a test the child can fail."
+      ],
+      "action": "Gather information from several sources and share the findings with the family clearly.",
+      "line": "We're looking at what your child can do and what would help them next.",
+      "closing": "Assess to understand, not to label.",
+      "keywords": [
+        "assessment",
+        "development",
+        "strengths"
+      ]
+    },
+    {
+      "title": "Understanding Family Systems in Child Behaviour.",
+      "hook": "Why does family context matter?",
+      "speaker": "A counselor",
+      "problem": "A child's behaviour is causing problems at school. Why look at the family?",
+      "lesson": [
+        "Family systems theory sees behaviour as part of a pattern of relationships, not only as a child's trait.",
+        "A child's symptoms can reflect stress, conflict or change in the family.",
+        "Working with the family can change the pattern that keeps the problem going."
+      ],
+      "action": "Ask about family routines, roles and stress, and involve caregivers in the plan.",
+      "line": "What happens at home just before the behaviour starts?",
+      "closing": "Look at the pattern, not only the child.",
+      "keywords": [
+        "family systems",
+        "patterns",
+        "context"
+      ]
+    },
+    {
+      "title": "What Is Cognitive Behavioural Therapy for Children?",
+      "hook": "How does CBT work with children?",
+      "speaker": "A counseling student",
+      "problem": "Can cognitive behavioural therapy be used with children?",
+      "lesson": [
+        "CBT for children adapts cognitive and behavioural methods to the child's age and language.",
+        "It uses play, stories, drawings and concrete activities to explore thoughts, feelings and behaviour.",
+        "It is often combined with parent involvement.",
+        "Sessions are usually short, structured and focused on a current problem."
+      ],
+      "action": "Use age-appropriate activities, involve caregivers, and practise skills in everyday situations.",
+      "line": "Let's draw what the worry says and what you can say back.",
+      "closing": "CBT for children speaks in play and pictures.",
+      "keywords": [
+        "CBT",
+        "children",
+        "parent involvement"
+      ]
+    },
+    {
+      "title": "How to Set Counseling Goals for Adolescents.",
+      "hook": "How do you set goals with a teenager?",
+      "speaker": "A counselor",
+      "problem": "Teenagers often say they don't know what they want. How do I set goals?",
+      "lesson": [
+        "Goals should come from the teenager's own concerns and language.",
+        "Specific, achievable goals build motivation and make progress visible.",
+        "Goals can be revised as the teenager grows and circumstances change.",
+        "Review the goal together, and notice even small progress."
+      ],
+      "action": "Ask what would be different if things were better, then choose one small goal.",
+      "line": "If counseling helped, what would be different in your week?",
+      "closing": "The teenager's goal is the real goal.",
+      "keywords": [
+        "goals",
+        "adolescents",
+        "motivation"
+      ]
+    },
+    {
+      "title": "Ethical Boundaries in Child and Adolescent Counseling.",
+      "hook": "What are ethical boundaries in child counseling?",
+      "speaker": "A counseling student",
+      "problem": "What boundaries matter most when working with children and teenagers?",
+      "lesson": [
+        "Boundaries protect the child and the therapeutic relationship.",
+        "They include clear roles, appropriate contact, confidentiality limits and safeguarding duties.",
+        "The child's welfare and safety come first, within the law and professional codes.",
+        "When in doubt, consult a supervisor and record the decision."
+      ],
+      "action": "Explain your role and limits, keep records, consult a supervisor, and avoid dual relationships.",
+      "line": "I'm your counselor, not your friend. What you tell me stays private unless someone is in danger.",
+      "closing": "Clear boundaries create safety.",
+      "keywords": [
+        "ethics",
+        "boundaries",
+        "safeguarding"
+      ]
+    },
+    {
+      "title": "A Child Who Suddenly Stops Talking at School.",
+      "hook": "A child stops talking at school.",
+      "speaker": "A teacher",
+      "problem": "A pupil who was chatty last term now says nothing at school, though his mother says he talks at home.",
+      "lesson": [
+        "This pattern is sometimes called selective mutism, an anxiety-related difficulty speaking in certain settings.",
+        "It is not stubbornness or a language disorder.",
+        "The child needs a calm, non-pressuring response and a gradual plan."
+      ],
+      "action": "Avoid pressure to speak, offer non-verbal ways to communicate, and involve a specialist.",
+      "line": "You can point, write or nod. There's no rush.",
+      "closing": "Silence can be anxiety, not defiance.",
+      "keywords": [
+        "selective mutism",
+        "anxiety",
+        "gradual plan"
+      ],
+      "flags": [
+        "clinical"
+      ]
+    },
+    {
+      "title": "A Teenager Who Refuses to Leave Their Bedroom.",
+      "hook": "A teenager who won't leave the bedroom.",
+      "speaker": "A parent",
+      "problem": "My sixteen-year-old stays in the bedroom all day and won't come out for meals.",
+      "lesson": [
+        "Persistent withdrawal can signal depression, anxiety, bullying, school problems or a need for control.",
+        "Forcing the teenager out rarely works and can increase conflict.",
+        "A calm conversation and professional assessment are more helpful than confrontation."
+      ],
+      "action": "Start with a gentle conversation, keep basic routines, and seek support if it persists.",
+      "line": "I've noticed you've been staying in your room. What's been going on?",
+      "closing": "Withdrawal is a signal. Approach, don't force.",
+      "keywords": [
+        "withdrawal",
+        "depression",
+        "assessment"
+      ]
+    },
+    {
+      "title": "A Child Who Becomes Aggressive After a New Sibling Arrives.",
+      "hook": "Aggression after a new baby arrives.",
+      "speaker": "A parent",
+      "problem": "Since the baby came, our four-year-old has started hitting and throwing things.",
+      "lesson": [
+        "A new sibling can trigger jealousy, loss of attention and fear of being replaced.",
+        "The child's aggression is a sign of distress, not a sign of being a bad child.",
+        "The child needs connection and clear limits, not punishment for the feeling."
+      ],
+      "action": "Protect the baby, set a firm limit on harm, and give the older child individual attention.",
+      "line": "You may not hit the baby. Come, show me what you need.",
+      "closing": "Jealousy needs connection, not shame.",
+      "keywords": [
+        "sibling",
+        "jealousy",
+        "limits"
+      ]
+    },
+    {
+      "title": "A Teenager Who Is Constantly Afraid of Rejection.",
+      "hook": "A teenager terrified of rejection.",
+      "speaker": "A teenager",
+      "problem": "I don't say what I think because I'm scared people won't like me.",
+      "lesson": [
+        "Fear of rejection can come from temperament, past experiences or social anxiety.",
+        "Avoiding situations brings short-term relief and long-term isolation.",
+        "Gradual, supported exposure and self-compassion can help.",
+        "The fear can be eased in small steps, with support from a trusted adult or counselor."
+      ],
+      "action": "Start with small, safe risks and notice what actually happens.",
+      "line": "I'll say one thing in the group and see what happens.",
+      "closing": "Rejection fear shrinks with small, safe risks.",
+      "keywords": [
+        "rejection",
+        "social anxiety",
+        "exposure"
+      ]
+    },
+    {
+      "title": "A Child Who Cries Every Morning Before School.",
+      "hook": "Tears every morning before school.",
+      "speaker": "A parent",
+      "problem": "My daughter cries every morning and clings to me at the school gate.",
+      "lesson": [
+        "Morning distress often points to separation anxiety or something difficult at school.",
+        "The pattern can become a habit that is hard to break.",
+        "A predictable goodbye and a plan for the school day reduce uncertainty.",
+        "Ask what happens after the goodbye, and whether the distress fades."
+      ],
+      "action": "Find out what is happening at school and keep the goodbye short and predictable.",
+      "line": "I'll pick you up at three. Have a good day.",
+      "closing": "Short, predictable goodbyes build trust.",
+      "keywords": [
+        "separation anxiety",
+        "school",
+        "routine"
+      ]
+    },
+    {
+      "title": "A Teenager Who Has Lost Interest in Favourite Activities.",
+      "hook": "A teenager who stopped caring.",
+      "speaker": "A parent",
+      "problem": "My son has dropped football and music, the things he used to love.",
+      "lesson": [
+        "Losing interest in enjoyable activities is a common sign of depression.",
+        "It can also follow burnout, bullying, physical illness or a major change.",
+        "The change deserves a conversation and, if it persists, professional assessment.",
+        "Ask about sleep, appetite and friendships as well as mood."
+      ],
+      "action": "Ask about mood, sleep and friendships, and encourage a professional check.",
+      "line": "I've noticed you've stopped doing the things you loved. How have you been feeling?",
+      "closing": "Loss of interest is a signal worth hearing.",
+      "keywords": [
+        "loss of interest",
+        "depression",
+        "assessment"
+      ]
+    },
+    {
+      "title": "A Child Who Constantly Seeks Approval.",
+      "hook": "A child who needs constant approval.",
+      "speaker": "A parent",
+      "problem": "My daughter asks me if everything she does is good. She can't seem to trust her own judgment.",
+      "lesson": [
+        "Constant approval-seeking can come from anxiety, perfectionism or conditional praise.",
+        "It can make a child dependent on other people's opinions.",
+        "Children build confidence when adults support their own judgement.",
+        "Let the child make small choices and live with the result."
+      ],
+      "action": "Ask the child what they think before giving your opinion, and praise effort.",
+      "line": "What do you think of it? What would you change?",
+      "closing": "Help them hear their own voice.",
+      "keywords": [
+        "approval",
+        "confidence",
+        "self-evaluation"
+      ]
+    },
+    {
+      "title": "A Teenager Experiencing Friendship Breakdown.",
+      "hook": "A teenager whose friendship ended.",
+      "speaker": "A teenager",
+      "problem": "My best friend has stopped talking to me and is hanging out with other people.",
+      "lesson": [
+        "Friendship breakdowns are common in adolescence and can feel like a real loss.",
+        "Teenagers may not have the skills to repair or end friendships gently.",
+        "Adults can support without taking over.",
+        "Avoid criticising the other teenager, and focus on how your teenager is coping."
+      ],
+      "action": "Listen to the teenager's feelings and help them think about what they want.",
+      "line": "That sounds really painful. What would you like to happen?",
+      "closing": "Heartbreak at any age deserves listening.",
+      "keywords": [
+        "friendship",
+        "loss",
+        "support"
+      ]
+    },
+    {
+      "title": "A Child Who Is Afraid of Sleeping Alone.",
+      "hook": "A child who can't sleep alone.",
+      "speaker": "A parent",
+      "problem": "My six-year-old comes into our bed every night. I'm exhausted.",
+      "lesson": [
+        "Fear of the dark or of being alone is common in early childhood.",
+        "It can be strengthened by anxiety, a frightening experience or an inconsistent bedtime response.",
+        "The goal is a calm, gradual move toward independent sleep.",
+        "A night light or a comfort object can help during the transition."
+      ],
+      "action": "Keep a predictable bedtime routine and return the child to bed calmly and consistently.",
+      "line": "You're safe. I'll check on you in five minutes.",
+      "closing": "Predictable comfort beats endless reassurance.",
+      "keywords": [
+        "sleep",
+        "fear",
+        "routine"
+      ]
+    },
+    {
+      "title": "How a Counselor Approaches a Child With Low Self-Confidence.",
+      "hook": "Helping a child who lacks confidence.",
+      "speaker": "A counselor",
+      "problem": "The child I'm seeing says he's useless at everything.",
+      "lesson": [
+        "Low self-confidence often comes from repeated criticism, failure or comparison.",
+        "The counselor helps the child notice strengths and test negative beliefs.",
+        "Small, achievable tasks build evidence that the child can succeed.",
+        "The counselor avoids empty praise and uses the child's own words and interests."
+      ],
+      "action": "Start with small tasks the child can complete and challenge global labels.",
+      "line": "You said you can't do anything. Let's look at what you did this week.",
+      "closing": "Confidence grows from evidence, not reassurance.",
+      "keywords": [
+        "self-confidence",
+        "strengths",
+        "small steps"
+      ]
+    },
+    {
+      "title": "What Does a Child and Adolescent Counselor Actually Do?",
+      "hook": "What does a child counselor do?",
+      "speaker": "A prospective student",
+      "problem": "What does a child and adolescent counselor actually do in a typical week?",
+      "lesson": [
+        "Child and adolescent counselors help young people understand feelings, behaviour and relationships.",
+        "They use play, conversation, assessment and collaboration with families and schools.",
+        "They also safeguard, refer and work within professional and legal boundaries.",
+        "Sessions are adapted to the child's age, language and culture."
+      ],
+      "action": "Observe a session, read the professional standards, and talk to a practicing counselor.",
+      "line": "A child counselor listens, observes, supports and protects.",
+      "closing": "Child counselors help young lives change direction.",
+      "keywords": [
+        "role",
+        "counseling",
+        "safeguarding"
+      ]
+    },
+    {
+      "title": "Five Skills Every Child Counselor Should Develop.",
+      "hook": "What skills does a child counselor need?",
+      "speaker": "A counseling student",
+      "problem": "Which skills matter most for working with children?",
+      "lesson": [
+        "Core skills include active listening, observation, play-based communication, collaboration with caregivers, and safeguarding.",
+        "Self-awareness and supervision help counselors manage their own reactions.",
+        "These skills are developed through practice and reflection.",
+        "Patience and the ability to sit with uncertainty are just as important as technique."
+      ],
+      "action": "Practise one skill at a time, record your learning, and use supervision.",
+      "line": "What did I notice, and what did I assume?",
+      "closing": "Skills grow through practice and supervision.",
+      "keywords": [
+        "skills",
+        "supervision",
+        "practice"
+      ]
+    },
+    {
+      "title": "Child Counseling vs. Adult Counseling: What's the Difference?",
+      "hook": "How is child counseling different?",
+      "speaker": "A counseling student",
+      "problem": "Can I use the same approach with children as with adults?",
+      "lesson": [
+        "Child counseling uses play, drawing and concrete language, and involves caregivers and schools.",
+        "Adult counseling relies more on talk and the client's own motivation.",
+        "Both require empathy, boundaries and ethical practice.",
+        "With children, progress often shows in play and behaviour before it shows in words."
+      ],
+      "action": "Adapt your language and methods to the child's developmental level.",
+      "line": "With a child, the relationship is built through play as much as words.",
+      "closing": "Same principles, different language.",
+      "keywords": [
+        "child counseling",
+        "adult counseling",
+        "development"
+      ]
+    },
+    {
+      "title": "Why Study Children's Developmental Psychology?",
+      "hook": "Why study developmental psychology?",
+      "speaker": "A prospective student",
+      "problem": "Why should I study children's developmental psychology?",
+      "lesson": [
+        "Developmental psychology explains how children think, feel and relate as they grow.",
+        "It helps professionals distinguish normal variation from difficulty.",
+        "It informs assessment, intervention, teaching and parenting.",
+        "It also reminds professionals that a child's behaviour makes sense in the context of their stage and environment."
+      ],
+      "action": "Connect each theory to a real child and notice what it explains and misses.",
+      "line": "Theory is useful when it helps you see a child more clearly.",
+      "closing": "Understand development to understand the child.",
+      "keywords": [
+        "developmental psychology",
+        "theory",
+        "practice"
+      ]
+    },
+    {
+      "title": "What Happens During a Child Counseling Assessment?",
+      "hook": "What happens in a child assessment?",
+      "speaker": "A parent",
+      "problem": "We've been referred for an assessment. What will happen?",
+      "lesson": [
+        "An assessment usually includes a conversation with caregivers, an age-appropriate session with the child, and sometimes school information.",
+        "It explores the child's strengths, difficulties, history and current functioning.",
+        "The findings are shared with the family and inform a plan."
+      ],
+      "action": "Note what you have observed, bring relevant reports, and ask for clear explanations.",
+      "line": "What will you be looking at, and how will you share the results?",
+      "closing": "An assessment is a map, not a verdict.",
+      "keywords": [
+        "assessment",
+        "caregivers",
+        "plan"
+      ]
+    },
+    {
+      "title": "Can Teachers Benefit From Studying Child Counseling?",
+      "hook": "Why should teachers study counseling?",
+      "speaker": "A teacher",
+      "problem": "I'm a teacher. Would studying child counseling help me in my work?",
+      "lesson": [
+        "Counseling skills help teachers listen, notice distress and respond to behaviour more effectively.",
+        "They also clarify the teacher's role and the limits of that role.",
+        "Teachers still need to follow school safeguarding and referral procedures.",
+        "These skills also improve classroom relationships and behaviour management."
+      ],
+      "action": "Practise active listening in class and know your school's referral route.",
+      "line": "I can see this is hard. Let's talk about who can help.",
+      "closing": "Counseling skills make better teachers, not therapists.",
+      "keywords": [
+        "teachers",
+        "counseling skills",
+        "referral"
+      ]
+    },
+    {
+      "title": "Five Career Areas in Child and Adolescent Counseling.",
+      "hook": "Where can child counselors work?",
+      "speaker": "A prospective student",
+      "problem": "What career options are there in child and adolescent counseling?",
+      "lesson": [
+        "Graduates may work in schools, community agencies, hospitals, private practice, or family and youth services.",
+        "Some focus on assessment, others on therapy, prevention, education or program development.",
+        "Licensure, scope and job titles vary by country and state.",
+        "Many counselors combine roles across more than one setting."
+      ],
+      "action": "Research the requirements in your jurisdiction and speak to professionals in settings that interest you.",
+      "line": "What does a child counselor do in your setting?",
+      "closing": "The settings vary. The need is constant.",
+      "keywords": [
+        "careers",
+        "settings",
+        "licensure"
+      ]
+    },
+    {
+      "title": "Why Play Therapy Is Important in Child Counseling.",
+      "hook": "Why is play therapy important?",
+      "speaker": "A counseling student",
+      "problem": "Why do counselors use play instead of just talking?",
+      "lesson": [
+        "Play is the natural language of children and gives them a safe way to express feelings.",
+        "Play therapy supports emotional regulation, problem-solving and relationship skills.",
+        "It is most effective when the therapist is trained and the setting is safe.",
+        "Play therapy needs training, supervision and clear limits."
+      ],
+      "action": "Study the evidence, observe a trained play therapist, and practise under supervision.",
+      "line": "In play, children say what they cannot yet say in words.",
+      "closing": "Play is how children heal and learn.",
+      "keywords": [
+        "play therapy",
+        "expression",
+        "training"
+      ]
+    },
+    {
+      "title": "A Day in the Life of a Child and Adolescent Counselor.",
+      "hook": "What does a child counselor's day look like?",
+      "speaker": "A prospective student",
+      "problem": "What does a child and adolescent counselor do in a typical day?",
+      "lesson": [
+        "A typical day may include sessions with children, meetings with caregivers and schools, assessments, notes and supervision.",
+        "There is also crisis response, referral and safeguarding work.",
+        "The work is varied, and the emotional load is real."
+      ],
+      "action": "Ask a practicing counselor about their week, including the parts that are not sessions.",
+      "line": "The sessions are the visible part. The preparation and follow-up are the rest.",
+      "closing": "Varied days, lasting impact.",
+      "keywords": [
+        "daily work",
+        "sessions",
+        "supervision"
+      ]
+    },
+    {
+      "title": "Why Study for a Master's in Children and Adolescent Counseling at TBU-GE USA?",
+      "hook": "Why study child counseling at TBU-GE USA?",
+      "speaker": "A prospective student",
+      "problem": "Why should I consider the Master's in Children and Adolescent Counseling at TBU-GE USA?",
+      "lesson": [
+        "The programme is designed to build knowledge of child development, counseling skills and professional practice.",
+        "It can prepare graduates for work with children, adolescents, families and schools.",
+        "Prospective students should verify the programme details, entry requirements and licensure route for their jurisdiction."
+      ],
+      "action": "Request the current programme information and check the licensure requirements where you will practise.",
+      "line": "What are the programme structure, entry requirements and career outcomes?",
+      "closing": "Study the science of young lives. Serve with skill.",
+      "keywords": [
+        "programme",
+        "careers",
+        "verified information"
+      ]
+    }
+  ]
+}

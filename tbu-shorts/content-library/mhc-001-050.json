@@ -1,0 +1,984 @@
+{
+  "programmeId": "MHC",
+  "topics": [
+    {
+      "title": "What Does Mental Health Really Mean?",
+      "hook": "What does mental health really mean?",
+      "speaker": "A student",
+      "problem": "People say mental health matters, but what does the word actually mean?",
+      "lesson": [
+        "Mental health is a state of wellbeing in which a person can cope with life stresses, work and contribute to their community.",
+        "It is not simply the absence of illness; it includes emotional, psychological and social wellbeing.",
+        "It changes over time and across life circumstances."
+      ],
+      "action": "Check your mental health as you check your physical health: notice changes and respond.",
+      "line": "How have I been feeling, and what do I need?",
+      "closing": "Mental health is something to care for.",
+      "keywords": [
+        "wellbeing",
+        "coping",
+        "care"
+      ]
+    },
+    {
+      "title": "Mental Health vs. Mental Illness: What's the Difference?",
+      "hook": "Is mental health the same as mental illness?",
+      "speaker": "A student",
+      "problem": "People use these words as if they mean the same thing. What is the difference?",
+      "lesson": [
+        "Mental health is a state of wellbeing that everyone has, and it can change.",
+        "Mental illness refers to a pattern of thoughts, feelings or behaviour that causes significant distress or impairment.",
+        "A person can have poor mental health without a diagnosed condition, and can have a condition while managing well."
+      ],
+      "action": "Use the words precisely, and check how someone is doing rather than labelling them.",
+      "line": "How have you been coping lately?",
+      "closing": "Mental health is for everyone.",
+      "keywords": [
+        "mental health",
+        "mental illness",
+        "language"
+      ]
+    },
+    {
+      "title": "Five Common Misconceptions About Mental Health.",
+      "hook": "What are the myths about mental health?",
+      "speaker": "A student",
+      "problem": "What are the most common misconceptions about mental health?",
+      "lesson": [
+        "Common misconceptions include that mental illness is weakness, that talking makes it worse, and that people can simply snap out of it.",
+        "Another is that people with mental illness are dangerous, which is not supported by evidence.",
+        "These beliefs increase shame and delay help."
+      ],
+      "action": "Check the claim against evidence and correct misconceptions when you hear them.",
+      "line": "Mental health conditions are health conditions, not character flaws.",
+      "closing": "Correct the myth. Keep the person.",
+      "keywords": [
+        "misconceptions",
+        "stigma",
+        "evidence"
+      ]
+    },
+    {
+      "title": "Why Mental Health Is Just as Important as Physical Health.",
+      "hook": "Is mental health as important as physical health?",
+      "speaker": "A teacher",
+      "problem": "We check our physical health, but we ignore our minds. Why does that matter?",
+      "lesson": [
+        "Mental and physical health are connected: each affects the other.",
+        "Poor mental health can affect sleep, immunity, pain, heart health and how people care for themselves.",
+        "Treating mental health as secondary delays care and worsens outcomes."
+      ],
+      "action": "Treat mental health check-ins as routine, and seek help early when something changes.",
+      "line": "I've noticed I'm not sleeping well. Let me talk to someone.",
+      "closing": "Mind and body are one person.",
+      "keywords": [
+        "physical health",
+        "connection",
+        "early care"
+      ]
+    },
+    {
+      "title": "Can Someone Appear Happy While Struggling Emotionally?",
+      "hook": "Can someone look happy and still be struggling?",
+      "speaker": "A friend",
+      "problem": "My friend always smiles, but lately something feels off. How would I know?",
+      "lesson": [
+        "People often hide distress because they fear judgement, worry about burdening others or feel ashamed.",
+        "A cheerful appearance does not show someone's inner state.",
+        "Changes in sleep, energy, appetite, withdrawal or hopeless comments are better clues than a smile."
+      ],
+      "action": "Ask gently how they are really doing, and listen without assuming everything is fine.",
+      "line": "You seem upbeat, but how are you really feeling?",
+      "closing": "A smile is not proof of wellbeing.",
+      "keywords": [
+        "masking",
+        "distress",
+        "checking in"
+      ]
+    },
+    {
+      "title": "Understanding Emotional and Psychological Well-Being.",
+      "hook": "What is psychological wellbeing?",
+      "speaker": "A student",
+      "problem": "What does emotional and psychological wellbeing actually mean?",
+      "lesson": [
+        "Emotional wellbeing is the ability to recognise, express and manage feelings.",
+        "Psychological wellbeing includes purpose, positive relationships, self-acceptance and a sense of growth.",
+        "They support each other, and both can be strengthened.",
+        "Wellbeing is not the absence of distress; it is the ability to move through distress and recover."
+      ],
+      "action": "Notice which area feels weakest and choose one small habit to strengthen it.",
+      "line": "What gives me a sense of purpose right now?",
+      "closing": "Wellbeing is built, not given.",
+      "keywords": [
+        "emotional wellbeing",
+        "purpose",
+        "relationships"
+      ]
+    },
+    {
+      "title": "Why People Sometimes Hide Their Mental Health Struggles.",
+      "hook": "Why do people hide their struggles?",
+      "speaker": "A client",
+      "problem": "I've been struggling for months, and nobody knows. I don't know how to tell anyone.",
+      "lesson": [
+        "People hide distress because of stigma, fear of judgement, past bad experiences or a wish to protect others.",
+        "Hiding can bring short-term safety and long-term isolation.",
+        "One trusted person and one honest sentence can begin to change that."
+      ],
+      "action": "Choose one trusted person and say one honest sentence about how you feel.",
+      "line": "I've been struggling lately. Can we talk?",
+      "closing": "One honest sentence can open the door.",
+      "keywords": [
+        "hiding",
+        "stigma",
+        "help-seeking"
+      ]
+    },
+    {
+      "title": "Five Signs Someone May Need Emotional Support.",
+      "hook": "How do you know someone needs support?",
+      "speaker": "A teacher",
+      "problem": "What are the signs that someone may need emotional support?",
+      "lesson": [
+        "Look for persistent changes in mood, sleep, appetite, energy or concentration.",
+        "Other signs include withdrawing from others, losing interest, irritability and hopeless statements.",
+        "One sign alone is not proof; a pattern or a clear change is a reason to ask.",
+        "Trust your concern, and ask."
+      ],
+      "action": "Notice the pattern, ask gently, and help them find support if it continues.",
+      "line": "I've noticed you seem different lately. How are you doing?",
+      "closing": "Notice the change. Ask.",
+      "keywords": [
+        "warning signs",
+        "changes",
+        "asking"
+      ]
+    },
+    {
+      "title": "Why Mental Health Conversations Should Not Be Stigmatised.",
+      "hook": "Why should we talk about mental health?",
+      "speaker": "A teacher",
+      "problem": "In my school, mental health is never discussed. Why does that matter?",
+      "lesson": [
+        "Stigma is the negative attitudes and beliefs that surround mental illness.",
+        "It leads to shame, secrecy, discrimination and delayed help-seeking.",
+        "Open, respectful language and contact with people who have lived experience reduce stigma.",
+        "Leaders, teachers and professionals can model this by speaking openly and respectfully."
+      ],
+      "action": "Use respectful language and speak about mental health without shame.",
+      "line": "We say 'a person with depression', not 'a depressed person'.",
+      "closing": "Change the language, change the response.",
+      "keywords": [
+        "stigma",
+        "language",
+        "help-seeking"
+      ]
+    },
+    {
+      "title": "When Should Someone Consider Speaking to a Mental Health Professional?",
+      "hook": "When should you speak to a professional?",
+      "speaker": "A client",
+      "problem": "How do I know whether my struggles are serious enough to ask for help?",
+      "lesson": [
+        "Consider help when distress lasts weeks, affects daily life, or feels hard to manage alone.",
+        "Seek help sooner for thoughts of self-harm or suicide, or if you cannot stay safe.",
+        "You do not need to be in crisis to deserve support."
+      ],
+      "action": "Speak to a professional if distress persists, and seek urgent help for any risk to safety.",
+      "line": "I've been struggling for weeks. I'd like to speak to someone.",
+      "closing": "You do not need a crisis to ask.",
+      "keywords": [
+        "when to seek help",
+        "distress",
+        "safety"
+      ],
+      "flags": [
+        "crisis"
+      ]
+    },
+    {
+      "title": "What Happens to Your Body During Anxiety?",
+      "hook": "What does anxiety do to the body?",
+      "speaker": "A client",
+      "problem": "My heart races and my hands shake before meetings. What is happening to my body?",
+      "lesson": [
+        "Anxiety activates the fight-or-flight response, releasing adrenaline and cortisol.",
+        "The heart beats faster, breathing quickens, muscles tense and digestion slows.",
+        "These sensations are uncomfortable but not dangerous, and they usually pass.",
+        "Some people also notice dizziness, sweating or tingling."
+      ],
+      "action": "Slow your breathing, lengthening the out-breath, and remind yourself the surge will pass.",
+      "line": "This is my body's alarm. It will pass.",
+      "closing": "The alarm is real. The danger may not be.",
+      "keywords": [
+        "fight-or-flight",
+        "adrenaline",
+        "breathing"
+      ]
+    },
+    {
+      "title": "Understanding Generalised Anxiety Disorder.",
+      "hook": "What is generalised anxiety disorder?",
+      "speaker": "A student",
+      "problem": "How is generalised anxiety disorder different from ordinary worry?",
+      "lesson": [
+        "Generalised anxiety disorder involves persistent, excessive worry about several areas of life.",
+        "It is hard to control and often comes with restlessness, fatigue, poor concentration, irritability, muscle tension or sleep problems.",
+        "A diagnosis requires assessment by a qualified professional, and treatment can help."
+      ],
+      "action": "If worry is hard to control and affects daily life, seek a professional assessment.",
+      "line": "I worry about everything, and I can't switch it off.",
+      "closing": "When worry takes over, help is available.",
+      "keywords": [
+        "GAD",
+        "worry",
+        "assessment"
+      ]
+    },
+    {
+      "title": "Why Do Some People Experience Panic Attacks?",
+      "hook": "Why do panic attacks happen?",
+      "speaker": "A client",
+      "problem": "My heart raced, I couldn't breathe, and I thought I was dying. It came from nowhere.",
+      "lesson": [
+        "A panic attack is a sudden surge of intense fear with strong physical symptoms.",
+        "It can be triggered by stress, bodily sensations or anxious thoughts, and often peaks within minutes.",
+        "It is not dangerous, but recurring attacks deserve professional assessment."
+      ],
+      "action": "Slow the breath, ground yourself in the room, and seek assessment if attacks recur.",
+      "line": "This is a panic attack. It will pass.",
+      "closing": "A panic attack feels dangerous. It is not.",
+      "keywords": [
+        "panic attack",
+        "physical symptoms",
+        "assessment"
+      ]
+    },
+    {
+      "title": "Panic Attack vs. Anxiety Attack: Understanding the Difference.",
+      "hook": "Is a panic attack the same as anxiety?",
+      "speaker": "A student",
+      "problem": "People use panic attack and anxiety attack as if they are the same. Are they?",
+      "lesson": [
+        "A panic attack is a sudden surge of intense fear that peaks within minutes.",
+        "Anxiety is more gradual and can last longer, with worry and tension building over time.",
+        "Anxiety attack is a common phrase, not a formal diagnosis."
+      ],
+      "action": "Describe what you feel and how fast it builds, and seek assessment if it recurs.",
+      "line": "It came on suddenly and peaked within minutes.",
+      "closing": "Sudden and intense, or gradual and lasting.",
+      "keywords": [
+        "panic",
+        "anxiety",
+        "distinction"
+      ]
+    },
+    {
+      "title": "Five Everyday Activities That Can Increase Stress.",
+      "hook": "Which everyday habits raise stress?",
+      "speaker": "A professional",
+      "problem": "My stress is high, but I can't see what is causing it. Is it my routine?",
+      "lesson": [
+        "Skipping sleep, overusing caffeine, skipping meals, constant notifications and working without breaks can all raise stress.",
+        "Social media comparison and lack of movement can add to the load.",
+        "Small, regular changes usually help more than a complete overhaul."
+      ],
+      "action": "Pick one habit, change it for a week, and notice what happens to your stress.",
+      "line": "I'll switch my phone off an hour before bed.",
+      "closing": "Small routine changes lower the load.",
+      "keywords": [
+        "stress",
+        "habits",
+        "routine"
+      ]
+    },
+    {
+      "title": "What Is Social Anxiety Disorder?",
+      "hook": "What is social anxiety disorder?",
+      "speaker": "A client",
+      "problem": "I dread speaking in groups and avoid situations where I might be judged.",
+      "lesson": [
+        "Social anxiety disorder is an intense fear of being judged, embarrassed or rejected in social situations.",
+        "It often leads to avoidance, which brings short-term relief and keeps the fear strong.",
+        "Cognitive behavioural therapy and gradual exposure can help."
+      ],
+      "action": "Build a ladder of feared situations and practise them one step at a time.",
+      "line": "I'll stay for twenty minutes and focus on one conversation.",
+      "closing": "The fear shrinks when it is faced.",
+      "keywords": [
+        "social anxiety",
+        "fear of judgment",
+        "exposure"
+      ]
+    },
+    {
+      "title": "Why Do Some People Fear Leaving Their Homes?",
+      "hook": "Why do some people fear leaving home?",
+      "speaker": "A family member",
+      "problem": "My sister rarely leaves the house. She says she feels unsafe outside.",
+      "lesson": [
+        "Intense fear of leaving home can be a sign of agoraphobia, an anxiety condition.",
+        "It often develops after panic attacks, when a person starts avoiding places where escape feels difficult.",
+        "Avoidance makes the fear stronger; gradual, supported exposure can help."
+      ],
+      "action": "Encourage a professional assessment and small, supported steps rather than forcing.",
+      "line": "Would you like me to walk with you to the corner?",
+      "closing": "Avoidance shrinks the world. Steps widen it.",
+      "keywords": [
+        "agoraphobia",
+        "avoidance",
+        "gradual steps"
+      ]
+    },
+    {
+      "title": "Understanding Health Anxiety.",
+      "hook": "What is health anxiety?",
+      "speaker": "A client",
+      "problem": "Every ache makes me think I have a serious illness. I check symptoms constantly.",
+      "lesson": [
+        "Health anxiety is persistent worry about having or developing a serious illness.",
+        "Repeated checking and reassurance bring brief relief and then strengthen the worry.",
+        "It can be treated with cognitive behavioural approaches.",
+        "Medical advice is still needed for real symptoms."
+      ],
+      "action": "Limit checking and reassurance, and seek a professional assessment for the worry itself.",
+      "line": "I've checked this three times. What else could I do right now?",
+      "closing": "Reassurance calms briefly, then feeds the worry.",
+      "keywords": [
+        "health anxiety",
+        "checking",
+        "reassurance"
+      ]
+    },
+    {
+      "title": "How Does Chronic Stress Affect the Brain?",
+      "hook": "How does chronic stress affect the brain?",
+      "speaker": "A student",
+      "problem": "I've been stressed for months. Now I can't concentrate or remember things.",
+      "lesson": [
+        "Short-term stress can sharpen attention, but chronic stress keeps the stress system activated.",
+        "Over time this can affect memory, concentration, sleep and mood.",
+        "The brain is adaptable, and recovery, rest and support can help.",
+        "It can also make small problems feel harder to solve."
+      ],
+      "action": "Reduce ongoing demands, restore sleep and rest, and seek support if changes persist.",
+      "line": "What can I take off my list this week?",
+      "closing": "Stress narrows us. Recovery widens us.",
+      "keywords": [
+        "chronic stress",
+        "memory",
+        "recovery"
+      ]
+    },
+    {
+      "title": "Demonstrating a Simple Grounding Exercise.",
+      "hook": "How do you ground yourself in a moment?",
+      "speaker": "A counselor",
+      "problem": "When anxiety spikes, I lose track of where I am. What can help quickly?",
+      "lesson": [
+        "Grounding brings attention back to the present through the senses.",
+        "A simple method is to name five things you see, four you feel, three you hear, two you smell and one you taste.",
+        "It is a coping tool, not a cure, and works best when practised when calm."
+      ],
+      "action": "Practise the five-senses exercise when calm, then use it when anxiety rises.",
+      "line": "Five things I see. Four I feel. Three I hear.",
+      "closing": "Come back to the room you are in.",
+      "keywords": [
+        "grounding",
+        "five senses",
+        "anxiety"
+      ]
+    },
+    {
+      "title": "What Is Depression? Beyond Feeling Sad.",
+      "hook": "Is depression just sadness?",
+      "speaker": "A client",
+      "problem": "I don't feel sad. I just feel empty and tired all the time.",
+      "lesson": [
+        "Depression can involve persistent low mood, loss of interest, fatigue, changes in sleep and appetite, poor concentration and hopelessness.",
+        "It is not the same as ordinary sadness and is not a personal weakness.",
+        "It is treatable, and help is available."
+      ],
+      "action": "If these signs last two weeks or more, seek a professional assessment.",
+      "line": "I've felt empty for weeks. I think I need help.",
+      "closing": "Depression is more than sadness. It is treatable.",
+      "keywords": [
+        "depression",
+        "symptoms",
+        "help"
+      ]
+    },
+    {
+      "title": "Five Possible Warning Signs of Depression.",
+      "hook": "What are the warning signs of depression?",
+      "speaker": "A family member",
+      "problem": "What should I look for if I think someone may be depressed?",
+      "lesson": [
+        "Common signs include persistent low mood, loss of interest, fatigue, sleep and appetite changes, and poor concentration.",
+        "Others include withdrawal, irritability, guilt, hopelessness and thoughts of self-harm or suicide.",
+        "Signs lasting two weeks or more deserve a professional assessment."
+      ],
+      "action": "Notice the pattern, ask gently, and encourage a professional assessment.",
+      "line": "I've noticed you've been low. How have you been feeling?",
+      "closing": "Notice the pattern. Ask. Encourage help.",
+      "keywords": [
+        "warning signs",
+        "depression",
+        "assessment"
+      ],
+      "flags": [
+        "crisis"
+      ]
+    },
+    {
+      "title": "Can Someone Experience Depression Without Crying?",
+      "hook": "Can you be depressed without crying?",
+      "speaker": "A client",
+      "problem": "I never cry, but I feel flat and empty. Does that still count?",
+      "lesson": [
+        "Depression does not always involve crying; some people feel numb, flat or empty instead.",
+        "Others show it through irritability, fatigue, poor sleep or losing interest in things they used to enjoy.",
+        "What matters is the pattern and its effect on daily life, not the presence of tears."
+      ],
+      "action": "Describe how you feel to a professional rather than comparing yourself with others.",
+      "line": "I don't cry, but I feel flat most days.",
+      "closing": "Depression has many faces, not only tears.",
+      "keywords": [
+        "depression",
+        "numbness",
+        "pattern"
+      ]
+    },
+    {
+      "title": "Understanding Persistent Depressive Disorder.",
+      "hook": "What is persistent depressive disorder?",
+      "speaker": "A student",
+      "problem": "What is persistent depressive disorder, and how is it different?",
+      "lesson": [
+        "Persistent depressive disorder is a long-lasting depression, with low mood on most days for at least two years in adults.",
+        "It is often milder but more chronic, and may include fatigue, poor concentration and low self-esteem.",
+        "Diagnosis requires a professional assessment, and treatment can help."
+      ],
+      "action": "If low mood has lasted years, seek a professional assessment rather than waiting.",
+      "line": "I've felt like this for as long as I can remember.",
+      "closing": "Long-lasting low mood deserves help too.",
+      "keywords": [
+        "persistent depression",
+        "chronic",
+        "assessment"
+      ]
+    },
+    {
+      "title": "What Is Bipolar Disorder?",
+      "hook": "What is bipolar disorder?",
+      "speaker": "A student",
+      "problem": "Is bipolar disorder just mood swings?",
+      "lesson": [
+        "Bipolar disorder involves episodes of depression and episodes of mania or hypomania.",
+        "Episodes last days or weeks, not hours, and include changes in energy, sleep, speech and behaviour.",
+        "It is a long-term condition that can be managed with professional care.",
+        "Support from family and professionals helps people manage the condition."
+      ],
+      "action": "Learn the signs of mania and seek professional assessment for a clear pattern.",
+      "line": "How long did the high energy last, and how much did you sleep?",
+      "closing": "Bipolar disorder is more than mood swings.",
+      "keywords": [
+        "bipolar disorder",
+        "mania",
+        "professional care"
+      ]
+    },
+    {
+      "title": "Bipolar Disorder vs. Ordinary Mood Changes.",
+      "hook": "How is bipolar different from mood swings?",
+      "speaker": "A student",
+      "problem": "Everyone has ups and downs. How is bipolar disorder different?",
+      "lesson": [
+        "Ordinary mood changes are usually brief and tied to events.",
+        "Bipolar episodes last days or weeks and bring clear changes in energy, sleep, speech and behaviour.",
+        "Mania can include reduced need for sleep, racing thoughts, impulsivity and loss of insight."
+      ],
+      "action": "Track how long mood changes last and what else changes, and share it with a professional.",
+      "line": "How long did the high energy last, and how much did you sleep?",
+      "closing": "Duration and intensity mark the difference.",
+      "keywords": [
+        "bipolar",
+        "mania",
+        "mood changes"
+      ]
+    },
+    {
+      "title": "Why Depression Can Affect Sleep and Appetite.",
+      "hook": "Why does depression affect sleep and appetite?",
+      "speaker": "A client",
+      "problem": "Since I started feeling low, I wake early and food has no taste.",
+      "lesson": [
+        "Depression can disrupt the body's rhythms, leading to insomnia, early waking or oversleeping.",
+        "Appetite may fall or rise, which can change weight and energy.",
+        "Sleep and appetite changes are also symptoms to mention in an assessment."
+      ],
+      "action": "Mention sleep and appetite changes to a professional, and keep a simple daily routine.",
+      "line": "I wake at four and can't get back to sleep.",
+      "closing": "Sleep and appetite are part of the picture.",
+      "keywords": [
+        "sleep",
+        "appetite",
+        "depression"
+      ]
+    },
+    {
+      "title": "Understanding Seasonal Affective Disorder.",
+      "hook": "What is seasonal affective disorder?",
+      "speaker": "A client",
+      "problem": "Every winter I feel low and exhausted, and it lifts in spring. Is that a thing?",
+      "lesson": [
+        "Seasonal affective disorder is a form of depression with a seasonal pattern, often in winter.",
+        "It is associated with reduced daylight and can include low mood, fatigue, oversleeping and craving carbohydrates.",
+        "A professional assessment is needed; treatments include light therapy, psychotherapy and sometimes medication."
+      ],
+      "action": "Track your mood across seasons and discuss the pattern with a professional.",
+      "line": "My mood drops every winter and lifts in spring.",
+      "closing": "A seasonal pattern deserves assessment.",
+      "keywords": [
+        "seasonal depression",
+        "winter",
+        "light therapy"
+      ]
+    },
+    {
+      "title": "Why Telling Someone With Depression to Cheer Up Is Unhelpful.",
+      "hook": "Why does 'cheer up' not help?",
+      "speaker": "A family member",
+      "problem": "I told my brother to cheer up, and he pulled away. What should I do instead?",
+      "lesson": [
+        "Depression is a health condition, not a choice, so willpower alone does not lift it.",
+        "Cheerful advice can feel dismissive and increase shame and isolation.",
+        "Listening, practical support and professional care are more helpful.",
+        "Even well-meant advice can sound like a judgment."
+      ],
+      "action": "Listen without judgement and offer one specific, practical thing.",
+      "line": "I'm here. Would you like me to sit with you?",
+      "closing": "Be present. Do not minimise.",
+      "keywords": [
+        "depression",
+        "support",
+        "minimising"
+      ]
+    },
+    {
+      "title": "How Mental Health Counselors Support People Experiencing Depression.",
+      "hook": "How do counselors support depression?",
+      "speaker": "A prospective student",
+      "problem": "How does a counselor actually help someone experiencing depression?",
+      "lesson": [
+        "Counselors assess symptoms, risk and history, and work with the person to set goals.",
+        "They may use therapies such as cognitive behavioural therapy, behavioural activation or interpersonal approaches.",
+        "They also coordinate with doctors, families and other services when needed.",
+        "They also check for risk and safety at each stage."
+      ],
+      "action": "If you are supporting someone, encourage professional care and stay involved.",
+      "line": "What would you like to be different in your week?",
+      "closing": "Counseling offers structure, skills and support.",
+      "keywords": [
+        "counseling",
+        "depression",
+        "treatment"
+      ]
+    },
+    {
+      "title": "What Is Psychological Trauma?",
+      "hook": "What is psychological trauma?",
+      "speaker": "A student",
+      "problem": "What counts as trauma? Is it only major disasters?",
+      "lesson": [
+        "Trauma is a response to an event or situation that overwhelms a person's ability to cope.",
+        "It can follow violence, abuse, accidents, disasters, war, medical events or chronic stress.",
+        "The same event can affect people differently; what matters is the person's response.",
+        "It can affect the body as well as the mind."
+      ],
+      "action": "Take a person's response seriously and offer a professional assessment.",
+      "line": "That sounds overwhelming. How have you been coping?",
+      "closing": "Trauma is defined by the response, not the event.",
+      "keywords": [
+        "trauma",
+        "coping",
+        "response"
+      ]
+    },
+    {
+      "title": "How Traumatic Experiences Can Affect the Brain.",
+      "hook": "How does trauma affect the brain?",
+      "speaker": "A counseling student",
+      "problem": "How do traumatic experiences change the way the brain works?",
+      "lesson": [
+        "Trauma can heighten the brain's threat response, so danger feels present even when it is not.",
+        "It can affect memory, attention, sleep and emotion regulation.",
+        "The brain remains adaptable, and trauma-focused therapy can support recovery.",
+        "This is a common response, not a sign of weakness."
+      ],
+      "action": "Seek a professional who works with trauma rather than trying to manage it alone.",
+      "line": "Your body is still reacting as if the danger were here.",
+      "closing": "The brain can relearn safety.",
+      "keywords": [
+        "trauma",
+        "threat response",
+        "recovery"
+      ]
+    },
+    {
+      "title": "Understanding Post-Traumatic Stress Disorder (PTSD).",
+      "hook": "What is PTSD?",
+      "speaker": "A counseling student",
+      "problem": "What is PTSD, and how is it different from normal distress after a frightening event?",
+      "lesson": [
+        "PTSD can develop after exposure to a traumatic event.",
+        "It involves intrusive memories, avoidance, negative beliefs and hyperarousal lasting more than a month.",
+        "Trauma-focused therapies are effective, and assessment should be done by a qualified professional.",
+        "Symptoms can also appear months after the event."
+      ],
+      "action": "If symptoms persist after a month, seek a professional assessment.",
+      "line": "These memories keep coming back. I'd like to get help.",
+      "closing": "Trauma leaves marks. They can be treated.",
+      "keywords": [
+        "PTSD",
+        "trauma",
+        "treatment"
+      ]
+    },
+    {
+      "title": "What Are Trauma Triggers?",
+      "hook": "What are trauma triggers?",
+      "speaker": "A counselor",
+      "problem": "A client feels sudden panic when she smells smoke. What is happening?",
+      "lesson": [
+        "A trigger is a sight, sound, smell, place, person or feeling that recalls a traumatic experience.",
+        "It can set off intense fear, memories or bodily reactions, often without warning.",
+        "Triggers are not deliberate, and they can be worked with in therapy."
+      ],
+      "action": "Identify triggers with the person and plan a grounding response for each one.",
+      "line": "What did you notice just before the feeling started?",
+      "closing": "Name the trigger to gain some choice.",
+      "keywords": [
+        "triggers",
+        "trauma",
+        "grounding"
+      ]
+    },
+    {
+      "title": "Why Some People Avoid Talking About Painful Experiences.",
+      "hook": "Why do people avoid painful memories?",
+      "speaker": "A client",
+      "problem": "I can't talk about what happened. I just want to move on.",
+      "lesson": [
+        "Avoidance can be a way of protecting yourself from overwhelming feelings.",
+        "It brings short-term relief, but can keep the experience unresolved and increase distress.",
+        "Talking is not forced; a professional can help at a pace that feels safe."
+      ],
+      "action": "Respect the person's pace, and offer a professional who works with trauma.",
+      "line": "You don't have to talk about it before you're ready.",
+      "closing": "Avoidance protects, and it can also limit healing.",
+      "keywords": [
+        "avoidance",
+        "trauma",
+        "pacing"
+      ]
+    },
+    {
+      "title": "Understanding Emotional Flashbacks.",
+      "hook": "What is an emotional flashback?",
+      "speaker": "A counselor",
+      "problem": "A client suddenly feels like a frightened child, with no memory of why.",
+      "lesson": [
+        "An emotional flashback is a sudden, intense feeling linked to a past experience, often without a clear memory.",
+        "It can include fear, shame, helplessness or a sense of being small and unsafe.",
+        "Grounding and trauma-focused therapy can help people recognise and manage them."
+      ],
+      "action": "Help the person ground in the present and name what is happening without judgement.",
+      "line": "You are here now. The feeling is from the past.",
+      "closing": "The feeling is old. The moment is now.",
+      "keywords": [
+        "flashbacks",
+        "trauma",
+        "grounding"
+      ]
+    },
+    {
+      "title": "What Is Trauma-Informed Counseling?",
+      "hook": "What is trauma-informed counseling?",
+      "speaker": "A counseling student",
+      "problem": "What does it mean to be trauma-informed in counseling?",
+      "lesson": [
+        "Trauma-informed counseling recognises how common trauma is and how it affects behaviour, relationships and help-seeking.",
+        "It emphasises safety, trustworthiness, choice, collaboration and empowerment.",
+        "It avoids practices that could re-traumatise the person.",
+        "It applies to the whole service, from the first contact to the way sessions are ended."
+      ],
+      "action": "Explain what you are doing, offer choices, and prioritise safety in every session.",
+      "line": "You are in control here. You can pause at any time.",
+      "closing": "Safety and choice are the foundation.",
+      "keywords": [
+        "trauma-informed",
+        "safety",
+        "choice"
+      ]
+    },
+    {
+      "title": "Why Safety Matters in Trauma Counseling.",
+      "hook": "Why does safety matter in trauma work?",
+      "speaker": "A counseling student",
+      "problem": "Why do trauma therapists talk so much about safety?",
+      "lesson": [
+        "People who have experienced trauma may have learned that the world is unpredictable and unsafe.",
+        "A safe, predictable setting and a reliable relationship make processing difficult experiences possible.",
+        "Safety includes physical safety, emotional safety, clear boundaries and control over the pace.",
+        "The client should be able to pause or stop at any time."
+      ],
+      "action": "Make the room, the relationship and the pace predictable, and check safety often.",
+      "line": "What would help you feel safer here today?",
+      "closing": "Safety comes before processing.",
+      "keywords": [
+        "safety",
+        "trauma",
+        "pacing"
+      ]
+    },
+    {
+      "title": "How to Respond to Someone Experiencing Emotional Distress.",
+      "hook": "How do you respond to emotional distress?",
+      "speaker": "A friend",
+      "problem": "A friend is in tears and says she can't cope. What do I say?",
+      "lesson": [
+        "Stay calm, give the person your attention, and let them speak without interruption.",
+        "Validate the feeling and ask what would help; avoid minimising, comparing or rushing to fix.",
+        "If there is risk to safety, stay with the person and contact professional or emergency support."
+      ],
+      "action": "Listen, validate, ask what would help, and get professional support if there is risk.",
+      "line": "I'm here. What would help right now?",
+      "closing": "Listen first. Get help if needed.",
+      "keywords": [
+        "distress",
+        "listening",
+        "support"
+      ],
+      "flags": [
+        "crisis"
+      ]
+    },
+    {
+      "title": "What Does Psychological Recovery Look Like?",
+      "hook": "What does recovery from mental illness look like?",
+      "speaker": "A client",
+      "problem": "Will I ever feel like myself again? What does recovery actually mean?",
+      "lesson": [
+        "Recovery is not simply the absence of symptoms; it is a meaningful, satisfying life, even with ongoing difficulties.",
+        "It often involves hope, self-determination, supportive relationships and practical skills.",
+        "Recovery is not linear; setbacks can happen and do not erase progress."
+      ],
+      "action": "Focus on what matters to you and take one small step, with support.",
+      "line": "What would a good day look like for you now?",
+      "closing": "Recovery is a life rebuilt, not just symptoms removed.",
+      "keywords": [
+        "recovery",
+        "hope",
+        "meaning"
+      ]
+    },
+    {
+      "title": "How to Conduct an Initial Mental Health Counseling Session.",
+      "hook": "How do you conduct a first session?",
+      "speaker": "A counseling student",
+      "problem": "How do I structure my first session with a new client?",
+      "lesson": [
+        "Welcome the client, explain confidentiality and its limits, and check their understanding.",
+        "Ask what brought them in, explore current difficulties and risk, and agree a focus.",
+        "End by agreeing on goals and what happens next.",
+        "Check the client's understanding and invite questions."
+      ],
+      "action": "Greet, explain the limits, assess risk, agree a focus, and confirm the next step.",
+      "line": "Before we start, let me explain how confidentiality works here.",
+      "closing": "A clear opening builds trust.",
+      "keywords": [
+        "first session",
+        "confidentiality",
+        "risk"
+      ]
+    },
+    {
+      "title": "What Is a Mental Status Examination?",
+      "hook": "What is a mental status examination?",
+      "speaker": "A counseling student",
+      "problem": "What is a mental status examination, and what does it include?",
+      "lesson": [
+        "It is a structured observation of appearance, behaviour, speech, mood, thought, perception, cognition and insight.",
+        "It is part of a wider assessment, not a diagnosis by itself.",
+        "Findings should be recorded clearly and interpreted in context.",
+        "It is usually completed early and reviewed over time."
+      ],
+      "action": "Observe and describe each domain, and review your notes with a supervisor.",
+      "line": "The client was alert, oriented and speaking quietly with a low mood.",
+      "closing": "Describe what you observe. Interpret with care.",
+      "keywords": [
+        "mental status",
+        "observation",
+        "assessment"
+      ]
+    },
+    {
+      "title": "Demonstrating a Mental Health Screening Conversation.",
+      "hook": "How do you introduce a screening?",
+      "speaker": "A counseling student",
+      "problem": "How do I introduce a screening questionnaire without alarming the client?",
+      "lesson": [
+        "Explain the purpose, the limits and what will happen with the results.",
+        "Ask the questions in a calm, respectful way and allow time for questions.",
+        "Screening is not a diagnosis; follow up with assessment and referral where needed."
+      ],
+      "action": "Explain the purpose and limits first, then ask the questions and review the results together.",
+      "line": "This questionnaire is a starting point, not a diagnosis.",
+      "closing": "Screening is a first step, not a verdict.",
+      "keywords": [
+        "screening",
+        "questionnaires",
+        "assessment"
+      ]
+    },
+    {
+      "title": "How Counselors Assess Emotional Distress.",
+      "hook": "How do counselors assess distress?",
+      "speaker": "A counseling student",
+      "problem": "How do I assess how distressed a client is?",
+      "lesson": [
+        "Assessment combines the client's own description, observation, history and, where appropriate, validated measures.",
+        "It looks at severity, duration, effect on daily life, risk and protective factors.",
+        "The counselor checks understanding with the client rather than assuming.",
+        "Cultural context and the person's own explanation are part of the assessment."
+      ],
+      "action": "Ask about severity, duration, daily impact and safety, and check your understanding.",
+      "line": "How long has this been going on, and how is it affecting your week?",
+      "closing": "Assess with the client, not about them.",
+      "keywords": [
+        "assessment",
+        "distress",
+        "risk"
+      ]
+    },
+    {
+      "title": "What Is a Suicide Risk Assessment?",
+      "hook": "What is a suicide risk assessment?",
+      "speaker": "A counseling student",
+      "problem": "What does a suicide risk assessment involve?",
+      "lesson": [
+        "A suicide risk assessment asks about thoughts, plans, intent, means, past behaviour, protective factors and current stressors.",
+        "It is done by trained professionals using a structured approach.",
+        "It informs safety planning and the level of care needed.",
+        "It is not a one-off checklist; risk can change and should be reviewed."
+      ],
+      "action": "Ask directly and calmly, and follow your organisation's protocol.",
+      "line": "Are you having thoughts of ending your life?",
+      "closing": "Asking directly is the safest approach.",
+      "keywords": [
+        "risk assessment",
+        "suicide",
+        "safety planning"
+      ]
+    },
+    {
+      "title": "How to Respond to a Client Expressing Hopelessness.",
+      "hook": "How do you respond to hopelessness?",
+      "speaker": "A counselor",
+      "problem": "My client says nothing will ever get better and there is no point trying.",
+      "lesson": [
+        "Persistent hopelessness is a serious warning sign for depression and suicide risk.",
+        "Ask directly about thoughts of self-harm or suicide, and assess risk without judgement.",
+        "Safety planning and professional care are the priority, and the counselor follows policy."
+      ],
+      "action": "Ask directly about suicide, make a safety plan, and follow your organisation's protocol.",
+      "line": "When you say there is no point, are you having thoughts of ending your life?",
+      "closing": "Hopelessness needs a direct, caring response.",
+      "keywords": [
+        "hopelessness",
+        "risk",
+        "safety plan"
+      ]
+    },
+    {
+      "title": "Understanding Safety Planning in Mental Health Counseling.",
+      "hook": "What is safety planning?",
+      "speaker": "A counseling student",
+      "problem": "What is safety planning, and how does it differ from a no-harm contract?",
+      "lesson": [
+        "A safety plan is a short, practical list of steps a person can take when they feel unsafe.",
+        "It includes warning signs, coping strategies, people to contact, services to call and ways to make the environment safer.",
+        "It is created with the person and kept accessible, and it is not a guarantee of safety."
+      ],
+      "action": "Build the plan with the client, write it down, and check they can use it.",
+      "line": "When you notice these signs, what is the first thing you can do?",
+      "closing": "A plan written in calm times helps in crisis.",
+      "keywords": [
+        "safety plan",
+        "coping",
+        "contacts"
+      ]
+    },
+    {
+      "title": "What Is Cognitive Behavioural Therapy?",
+      "hook": "What is cognitive behavioural therapy?",
+      "speaker": "A student",
+      "problem": "What is cognitive behavioural therapy, and how does it help?",
+      "lesson": [
+        "Cognitive behavioural therapy looks at how thoughts, feelings and behaviours influence each other.",
+        "It helps people identify unhelpful thought patterns, test them against evidence and change behaviour.",
+        "It is one of the most widely researched therapies for depression and anxiety."
+      ],
+      "action": "Notice one unhelpful thought, weigh the evidence for and against it, and test it.",
+      "line": "What would I say to a friend who had this thought?",
+      "closing": "Test the thought, then change the behaviour.",
+      "keywords": [
+        "CBT",
+        "thoughts",
+        "behaviour"
+      ]
+    },
+    {
+      "title": "How to Use Grounding Techniques in Counseling.",
+      "hook": "How do counselors use grounding?",
+      "speaker": "A counseling student",
+      "problem": "When should I use grounding with a client, and how?",
+      "lesson": [
+        "Grounding helps a person shift attention from overwhelming feelings to the present moment.",
+        "Techniques include the five senses, breathing, muscle relaxation and noticing the environment.",
+        "It is a coping skill to practise when calm, not a substitute for processing trauma.",
+        "Choose the technique that suits the person."
+      ],
+      "action": "Teach one technique when the client is calm, then practise it together in session.",
+      "line": "Let's practise the five-senses exercise together now.",
+      "closing": "Practise when calm to use it when distressed.",
+      "keywords": [
+        "grounding",
+        "coping skills",
+        "practice"
+      ]
+    },
+    {
+      "title": "Why Therapeutic Rapport Matters in Mental Health Treatment.",
+      "hook": "Why does rapport matter in treatment?",
+      "speaker": "A counseling student",
+      "problem": "Why do therapists talk so much about rapport?",
+      "lesson": [
+        "Rapport is the sense of trust, safety and understanding between counselor and client.",
+        "It grows through warmth, attentiveness, reliability and respect for the client's pace.",
+        "A strong therapeutic relationship is one of the best predictors of helpful outcomes.",
+        "When rapport is weak, the counselor should ask about it openly."
+      ],
+      "action": "Slow down, reflect the client's words, and ask about what matters to them.",
+      "line": "How is this working for you so far?",
+      "closing": "The relationship is part of the treatment.",
+      "keywords": [
+        "rapport",
+        "therapeutic alliance",
+        "trust"
+      ]
+    }
+  ]
+}
