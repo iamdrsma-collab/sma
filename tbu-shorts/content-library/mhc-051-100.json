@@ -1,0 +1,991 @@
+{
+  "programmeId": "MHC",
+  "topics": [
+    {
+      "title": "Five Habits That Support Psychological Well-Being.",
+      "hook": "Which habits support wellbeing?",
+      "speaker": "A student",
+      "problem": "What small daily habits actually make a difference?",
+      "lesson": [
+        "Regular sleep, movement, meals, social contact and a few minutes of reflection support wellbeing.",
+        "They work through consistency rather than intensity.",
+        "Choose one habit rather than trying to change everything at once.",
+        "The habits protect against stress but do not replace treatment when it is needed."
+      ],
+      "action": "Pick one habit and do it at the same time each day for a week.",
+      "line": "I'll take a ten-minute walk after lunch every day.",
+      "closing": "Small habits, repeated, change how you feel.",
+      "keywords": [
+        "daily habits",
+        "consistency",
+        "wellbeing"
+      ]
+    },
+    {
+      "title": "Why Sleep Matters for Mental Health.",
+      "hook": "Why does sleep matter so much?",
+      "speaker": "A student",
+      "problem": "I get five hours of sleep and feel fine. Does it really matter?",
+      "lesson": [
+        "Sleep supports memory, emotional regulation, immune function and concentration.",
+        "Chronic sleep loss increases the risk of low mood, anxiety and poor decisions.",
+        "A regular sleep routine is one of the most effective protective habits.",
+        "Persistent sleep problems are also a reason to seek help."
+      ],
+      "action": "Keep a consistent bedtime, reduce late screens, and protect a wind-down routine.",
+      "line": "I'll start my wind-down routine at ten.",
+      "closing": "Sleep is the foundation, not a luxury.",
+      "keywords": [
+        "sleep",
+        "emotional regulation",
+        "routine"
+      ]
+    },
+    {
+      "title": "How Physical Activity Supports Emotional Well-Being.",
+      "hook": "How does exercise help the mind?",
+      "speaker": "A professional",
+      "problem": "I know exercise is good for me, but how does it change how I feel?",
+      "lesson": [
+        "Regular movement can improve mood, sleep, concentration and tolerance of stress.",
+        "It supports brain chemicals involved in regulation and reduces physical tension.",
+        "It is a helpful complement to, not a replacement for, professional treatment."
+      ],
+      "action": "Choose an activity you can do three times a week and start with ten minutes.",
+      "line": "I'll walk for ten minutes after lunch.",
+      "closing": "Movement supports the mind as well as the body.",
+      "keywords": [
+        "exercise",
+        "mood",
+        "routine"
+      ]
+    },
+    {
+      "title": "The Psychology of Loneliness.",
+      "hook": "What does loneliness do to the mind?",
+      "speaker": "A client",
+      "problem": "I'm surrounded by people, but I feel like nobody really knows me.",
+      "lesson": [
+        "Loneliness is the gap between the connection we have and the connection we need.",
+        "It can affect mood, sleep, health and how we read other people's behaviour.",
+        "The quality of connection matters more than the number of contacts."
+      ],
+      "action": "Reach out to one person and deepen one relationship rather than adding more.",
+      "line": "I've been thinking about you. How have you been?",
+      "closing": "Connection is a need, not a luxury.",
+      "keywords": [
+        "loneliness",
+        "connection",
+        "belonging"
+      ]
+    },
+    {
+      "title": "Understanding Emotional Exhaustion.",
+      "hook": "What is emotional exhaustion?",
+      "speaker": "A client",
+      "problem": "I have nothing left to give, and I feel guilty about it.",
+      "lesson": [
+        "Emotional exhaustion is a state of depletion after sustained stress or caring.",
+        "It is a core feature of burnout and can affect mood, sleep and concentration.",
+        "Rest, boundaries and support help, and persistent exhaustion deserves attention.",
+        "It can affect caregivers and helping professionals in particular."
+      ],
+      "action": "Identify what is draining you, set one boundary, and protect real rest.",
+      "line": "I can't take this on this week. I need to rest.",
+      "closing": "Empty is a signal, not a failure.",
+      "keywords": [
+        "emotional exhaustion",
+        "burnout",
+        "boundaries"
+      ]
+    },
+    {
+      "title": "How to Establish Healthy Personal Boundaries.",
+      "hook": "How do you set personal boundaries?",
+      "speaker": "A client",
+      "problem": "I say yes to everything and then feel resentful and worn out.",
+      "lesson": [
+        "A boundary states what you will or will not do, and what you will do if it is crossed.",
+        "Boundaries protect your time, energy, values and wellbeing.",
+        "They are stated calmly and do not require the other person's agreement.",
+        "Guilt after setting a boundary is common and does not mean it was wrong."
+      ],
+      "action": "State one boundary clearly and follow through consistently.",
+      "line": "I'm not able to take that on this week.",
+      "closing": "A boundary is a clear line, not a punishment.",
+      "keywords": [
+        "boundaries",
+        "limits",
+        "wellbeing"
+      ]
+    },
+    {
+      "title": "Why Rest Is Important for Psychological Health.",
+      "hook": "Why does rest matter for the mind?",
+      "speaker": "A professional",
+      "problem": "I feel guilty when I rest. Is rest really necessary?",
+      "lesson": [
+        "Rest allows the brain and body to recover from stress and consolidate learning and memory.",
+        "Without recovery, attention, mood and immune function can suffer.",
+        "Rest is a health behaviour, not a reward to be earned.",
+        "Rest does not have to be earned, and it can be planned."
+      ],
+      "action": "Schedule rest like any other task, and protect it from being filled.",
+      "line": "I'm taking the evening off, and I'll be back tomorrow.",
+      "closing": "Rest is maintenance, not a reward.",
+      "keywords": [
+        "rest",
+        "recovery",
+        "stress"
+      ]
+    },
+    {
+      "title": "Understanding Workplace Burnout.",
+      "hook": "How do you recognise burnout?",
+      "speaker": "A professional",
+      "problem": "I'm exhausted, I can't focus, and I feel nothing about my work any more.",
+      "lesson": [
+        "Burnout has three main features: exhaustion, cynicism or detachment, and reduced sense of accomplishment.",
+        "It follows chronic workplace stress that has not been managed, and is not the same as depression.",
+        "Recovery usually needs rest, boundaries and a change in working conditions."
+      ],
+      "action": "Restore rest, set boundaries, and raise the workload with your manager.",
+      "line": "I need to discuss my workload before this gets worse.",
+      "closing": "Burnout is a signal to change conditions.",
+      "keywords": [
+        "burnout",
+        "workplace stress",
+        "boundaries"
+      ]
+    },
+    {
+      "title": "How to Manage Daily Emotional Overload.",
+      "hook": "How do you manage emotional overload?",
+      "speaker": "A client",
+      "problem": "By evening I feel flooded by everything that happened in the day.",
+      "lesson": [
+        "Emotional overload happens when demands exceed a person's capacity to cope.",
+        "Short pauses, breathing, movement and talking to someone can reset the nervous system.",
+        "If overload is constant, reduce demands and seek support.",
+        "Naming the main source of overload makes it easier to change."
+      ],
+      "action": "Take short pauses through the day, and reduce what is on your plate.",
+      "line": "I'll take five minutes before I answer that.",
+      "closing": "Small pauses prevent big overloads.",
+      "keywords": [
+        "overload",
+        "pauses",
+        "stress"
+      ]
+    },
+    {
+      "title": "The Relationship Between Self-Care and Mental Wellness.",
+      "hook": "Does self-care really help mental health?",
+      "speaker": "A student",
+      "problem": "People talk about self-care, but does it actually help?",
+      "lesson": [
+        "Self-care means meeting basic needs: sleep, food, movement, rest, connection and medical care.",
+        "It supports mood and resilience, but it cannot fix harmful circumstances or replace treatment.",
+        "Self-care is a set of regular practices, not a luxury.",
+        "Self-care should not become another task to perform perfectly."
+      ],
+      "action": "Choose one basic need and care for it consistently this week.",
+      "line": "I'll protect my sleep this week.",
+      "closing": "Self-care supports wellness; it does not replace care.",
+      "keywords": [
+        "self-care",
+        "basic needs",
+        "wellness"
+      ]
+    },
+    {
+      "title": "Understanding Obsessive-Compulsive Disorder (OCD).",
+      "hook": "What is OCD really?",
+      "speaker": "A student",
+      "problem": "People joke about being 'a bit OCD'. What is it actually like?",
+      "lesson": [
+        "OCD involves intrusive, unwanted thoughts and repetitive rituals performed to reduce distress.",
+        "The person often recognises the thoughts as unreasonable but feels compelled to act.",
+        "It is not a preference for neatness, and specialist treatment can help.",
+        "It can be distressing and time-consuming, and it is not a personality trait."
+      ],
+      "action": "Avoid reassurance, and support the person to seek specialist treatment.",
+      "line": "I know the thought doesn't make sense, but the urge feels overwhelming.",
+      "closing": "OCD is not a quirk. It is treatable.",
+      "keywords": [
+        "OCD",
+        "intrusive thoughts",
+        "rituals"
+      ]
+    },
+    {
+      "title": "What Is Schizophrenia?",
+      "hook": "What is schizophrenia?",
+      "speaker": "A student",
+      "problem": "What is schizophrenia, and what does it mean for the person?",
+      "lesson": [
+        "Schizophrenia is a serious mental illness that affects thinking, perception and the sense of reality.",
+        "It can include hallucinations, delusions, disorganised thinking and changes in motivation and social functioning.",
+        "It is not a split personality, it is not a character flaw, and treatment can help."
+      ],
+      "action": "Learn the facts, avoid stigmatising language, and support early professional help.",
+      "line": "Schizophrenia is an illness, not a definition of a person.",
+      "closing": "Serious, treatable, and deserving of respect.",
+      "keywords": [
+        "schizophrenia",
+        "psychosis",
+        "treatment"
+      ]
+    },
+    {
+      "title": "Understanding Eating Disorders.",
+      "hook": "What are eating disorders?",
+      "speaker": "A student",
+      "problem": "What are eating disorders, and why are they serious?",
+      "lesson": [
+        "Eating disorders involve disturbed eating, body image and weight control, and can be life-threatening.",
+        "They may include restriction, bingeing, purging or excessive exercise, and are not about vanity.",
+        "Early professional treatment improves outcomes, and medical monitoring may be needed.",
+        "Families can play an important role in supporting recovery."
+      ],
+      "action": "Encourage professional help early, and avoid commenting on weight or food.",
+      "line": "I'm worried about how you've been eating. Can we talk?",
+      "closing": "Early help matters. Avoid comments on weight.",
+      "keywords": [
+        "eating disorders",
+        "body image",
+        "early treatment"
+      ]
+    },
+    {
+      "title": "What Is a Phobia?",
+      "hook": "What is a phobia?",
+      "speaker": "A student",
+      "problem": "How is a phobia different from ordinary fear?",
+      "lesson": [
+        "A phobia is an intense, disproportionate fear of a specific object, situation or activity.",
+        "It leads to avoidance, which brings relief and keeps the fear strong.",
+        "Graded exposure is a common treatment, and a professional can guide it.",
+        "A person may know the fear is out of proportion and still feel it."
+      ],
+      "action": "Seek a professional assessment and approach the feared situation in small steps.",
+      "line": "Let's build a ladder of small steps together.",
+      "closing": "Avoidance keeps the fear alive.",
+      "keywords": [
+        "phobia",
+        "fear",
+        "graded exposure"
+      ]
+    },
+    {
+      "title": "Understanding Substance Use Disorders.",
+      "hook": "What is a substance use disorder?",
+      "speaker": "A family member",
+      "problem": "My brother's drinking is affecting his job and his family. Is it an illness?",
+      "lesson": [
+        "A substance use disorder is a pattern of use that causes significant impairment or distress.",
+        "It affects brain and behaviour, and often involves craving, loss of control and continued use despite harm.",
+        "Treatment can include behavioural therapies, medication and peer support; relapse is common and not failure."
+      ],
+      "action": "Seek specialist advice, avoid enabling, and support the family as well as the person.",
+      "line": "I love him, and I can't fix this alone. I need support too.",
+      "closing": "Addiction is treatable, and relapse is not failure.",
+      "keywords": [
+        "substance use",
+        "treatment",
+        "family support"
+      ]
+    },
+    {
+      "title": "What Is Dissociation?",
+      "hook": "What is dissociation?",
+      "speaker": "A counseling student",
+      "problem": "What is dissociation, and when should I be concerned?",
+      "lesson": [
+        "Dissociation is a disconnection between thoughts, feelings, memories, surroundings or sense of identity.",
+        "It can be a response to overwhelming stress or trauma, and may be mild or more serious.",
+        "Frequent or distressing episodes deserve a professional assessment."
+      ],
+      "action": "Stay calm, help the person orient to the present, and arrange a professional assessment.",
+      "line": "You are here with me. Can you tell me what you notice in the room?",
+      "closing": "Dissociation is a signal that needs careful assessment.",
+      "keywords": [
+        "dissociation",
+        "trauma",
+        "assessment"
+      ]
+    },
+    {
+      "title": "Understanding Personality Disorders.",
+      "hook": "What are personality disorders?",
+      "speaker": "A student",
+      "problem": "What does the term personality disorder actually mean?",
+      "lesson": [
+        "A personality disorder is an enduring pattern of thinking, feeling and relating that differs markedly from cultural expectations.",
+        "It begins early, is inflexible, and causes distress or impairment.",
+        "Diagnosis requires a skilled professional, and therapy can help people change.",
+        "The diagnosis should never be used to dismiss a person's concerns."
+      ],
+      "action": "Use person-first language and avoid using the diagnosis as a label.",
+      "line": "A diagnosis describes a pattern, not the whole person.",
+      "closing": "Describe the pattern, not the person.",
+      "keywords": [
+        "personality disorders",
+        "diagnosis",
+        "person-first language"
+      ]
+    },
+    {
+      "title": "What Is Attention-Deficit/Hyperactivity Disorder in Adults?",
+      "hook": "Can adults have ADHD?",
+      "speaker": "A client",
+      "problem": "I've always been disorganised and restless. Could it be ADHD?",
+      "lesson": [
+        "ADHD is a neurodevelopmental condition that begins in childhood and can continue into adulthood.",
+        "In adults it may show as distractibility, disorganisation, restlessness, impulsivity and time difficulties.",
+        "It is not a lack of effort, and assessment by a professional is needed.",
+        "Many adults are diagnosed later in life."
+      ],
+      "action": "Seek a professional assessment and learn strategies that fit your life.",
+      "line": "What would a professional assessment involve?",
+      "closing": "ADHD in adults is real and treatable.",
+      "keywords": [
+        "ADHD",
+        "adults",
+        "assessment"
+      ]
+    },
+    {
+      "title": "Recognising Possible Signs of a Mental Health Crisis.",
+      "hook": "What are the signs of a mental health crisis?",
+      "speaker": "A teacher",
+      "problem": "How do I recognise that someone may be in a mental health crisis?",
+      "lesson": [
+        "Signs include a rapid change in behaviour, severe agitation, confusion, withdrawal, or inability to care for oneself.",
+        "Talk of self-harm, suicide or hopelessness should always be taken seriously.",
+        "A crisis needs a calm, immediate response and professional or emergency support."
+      ],
+      "action": "Stay with the person, listen calmly, and contact crisis or emergency services.",
+      "line": "I'm here with you. Let's get help together.",
+      "closing": "Take it seriously. Stay. Get help.",
+      "keywords": [
+        "crisis",
+        "warning signs",
+        "emergency"
+      ]
+    },
+    {
+      "title": "Why Some Mental Health Conditions Require Specialist Referral.",
+      "hook": "When is a specialist referral needed?",
+      "speaker": "A counselor",
+      "problem": "How do I know when a client needs specialist care?",
+      "lesson": [
+        "Refer when a client's needs exceed your competence, when risk is high, or when diagnosis or medication is needed.",
+        "Complex trauma, psychosis, eating disorders and severe mood episodes often need specialist services.",
+        "Referral is part of good care, not a failure."
+      ],
+      "action": "Discuss the referral with the client, explain the reason, and support the handover.",
+      "line": "A specialist service can offer you more than I can here.",
+      "closing": "Referring is caring, not giving up.",
+      "keywords": [
+        "referral",
+        "specialist",
+        "competence"
+      ]
+    },
+    {
+      "title": "What Should You Do When Someone Talks About Suicide?",
+      "hook": "What if someone talks about suicide?",
+      "speaker": "A friend",
+      "problem": "My friend said he doesn't want to be here any more. I'm scared and don't know what to do.",
+      "lesson": [
+        "Take any talk of suicide seriously; asking about it does not put the idea in someone's head.",
+        "Stay with the person, listen calmly, and do not leave them alone if risk seems high.",
+        "Contact emergency or crisis services and a trusted professional.",
+        "You do not need to be a professional to ask and stay."
+      ],
+      "action": "Ask directly, stay with the person, and contact crisis or emergency services.",
+      "line": "I'm really glad you told me. I'm going to stay with you and get help.",
+      "closing": "Ask. Stay. Get help.",
+      "keywords": [
+        "suicide",
+        "crisis",
+        "stay with them"
+      ]
+    },
+    {
+      "title": "Five Things You Should Never Say to Someone in Crisis.",
+      "hook": "What should you never say in a crisis?",
+      "speaker": "A friend",
+      "problem": "I want to help my friend, but I'm worried about saying the wrong thing.",
+      "lesson": [
+        "Avoid 'just calm down', 'you're overreacting', 'others have it worse', 'everything happens for a reason' and 'I know exactly how you feel'.",
+        "These phrases minimise the person's experience and can increase shame and isolation.",
+        "Instead say 'I'm here', 'that sounds really hard' and 'let's get help together'."
+      ],
+      "action": "Replace minimising phrases with presence, validation and an offer of help.",
+      "line": "That sounds really hard. I'm here with you.",
+      "closing": "Be present. Do not minimise.",
+      "keywords": [
+        "crisis",
+        "language",
+        "support"
+      ]
+    },
+    {
+      "title": "What Is Psychological First Aid?",
+      "hook": "What is psychological first aid?",
+      "speaker": "A counselor",
+      "problem": "What is psychological first aid, and who is it for?",
+      "lesson": [
+        "Psychological first aid is an initial, humane response to someone in distress after a traumatic event.",
+        "It follows three steps: look, listen and link.",
+        "It is not therapy or a forced debrief, and it helps people connect with support.",
+        "It can be offered by trained people in the community."
+      ],
+      "action": "Look for needs and risk, listen without pressure, and link the person to support.",
+      "line": "I'm here to listen. What do you need right now?",
+      "closing": "Look. Listen. Link.",
+      "keywords": [
+        "psychological first aid",
+        "distress",
+        "support"
+      ]
+    },
+    {
+      "title": "How to Support Someone Experiencing a Panic Attack.",
+      "hook": "How do you help during a panic attack?",
+      "speaker": "A friend",
+      "problem": "My friend is having a panic attack. What should I do right now?",
+      "lesson": [
+        "Stay calm, give the person space, and ask what they need.",
+        "Encourage slow breathing and grounding, and stay until the attack passes.",
+        "Seek medical help if it is the first episode, symptoms are unusual, or the person is not recovering."
+      ],
+      "action": "Stay calm, encourage slow breathing, and seek medical help if this is new or unusual.",
+      "line": "I'm here. Let's breathe out slowly together.",
+      "closing": "Stay calm. Breathe. Stay with them.",
+      "keywords": [
+        "panic attack",
+        "support",
+        "breathing"
+      ]
+    },
+    {
+      "title": "Understanding Crisis Intervention Counseling.",
+      "hook": "What is crisis intervention counseling?",
+      "speaker": "A counseling student",
+      "problem": "What is crisis intervention, and how is it different from therapy?",
+      "lesson": [
+        "Crisis intervention is short-term support for someone in an acute emotional or safety crisis.",
+        "It focuses on immediate safety, stabilisation and connecting the person to ongoing care.",
+        "It is not long-term therapy.",
+        "The counselor stays calm, focuses on the present, and avoids exploring the past."
+      ],
+      "action": "Assess safety first, stabilise, and connect the person with ongoing support.",
+      "line": "Right now, my priority is your safety. Let's work out what happens next.",
+      "closing": "Stabilise first. Then connect.",
+      "keywords": [
+        "crisis",
+        "safety",
+        "stabilisation"
+      ]
+    },
+    {
+      "title": "What Is a Mental Health Safety Plan?",
+      "hook": "What is a mental health safety plan?",
+      "speaker": "A counselor",
+      "problem": "What goes into a safety plan, and who should have one?",
+      "lesson": [
+        "A safety plan lists warning signs, coping strategies, people to contact and services to call.",
+        "It also covers ways to make the environment safer and what to do in an emergency.",
+        "It is written with the person, kept accessible, and reviewed over time."
+      ],
+      "action": "Write the plan together, keep it accessible, and review it when circumstances change.",
+      "line": "Let's write down the first step you can take when you feel unsafe.",
+      "closing": "A written plan helps when thinking is hard.",
+      "keywords": [
+        "safety plan",
+        "warning signs",
+        "emergency"
+      ]
+    },
+    {
+      "title": "When Does a Counselor Need to Break Confidentiality?",
+      "hook": "When must a counselor break confidentiality?",
+      "speaker": "A counseling student",
+      "problem": "When is a counselor allowed to share what a client has told them?",
+      "lesson": [
+        "Confidentiality protects the client, but it is not absolute.",
+        "Common limits include serious risk of harm, suspected abuse of a child or vulnerable person, and legal requirements.",
+        "The limits should be explained at the start, and only necessary information is shared."
+      ],
+      "action": "Explain the limits at the first session and follow your organisation's policy.",
+      "line": "If someone is in serious danger, I may need to share information.",
+      "closing": "Clear limits protect trust.",
+      "keywords": [
+        "confidentiality",
+        "risk",
+        "reporting"
+      ]
+    },
+    {
+      "title": "Understanding Mandatory Reporting Responsibilities.",
+      "hook": "What is mandatory reporting?",
+      "speaker": "A counseling student",
+      "problem": "Who has to report suspected abuse, and what does the law require?",
+      "lesson": [
+        "Mandatory reporting is a legal duty to report suspected abuse or neglect of children or vulnerable adults.",
+        "The duty, thresholds and authorities vary by jurisdiction and profession.",
+        "Report promptly, do not investigate, and document what was disclosed.",
+        "The person should be told what will happen, where it is safe to do so."
+      ],
+      "action": "Know the law where you practise, report promptly, and record what was said.",
+      "line": "I have a duty to report this concern, and I will support you.",
+      "closing": "Report promptly. Do not investigate.",
+      "keywords": [
+        "mandatory reporting",
+        "safeguarding",
+        "law"
+      ]
+    },
+    {
+      "title": "How to Recognise Professional Counseling Boundaries.",
+      "hook": "How do you recognise professional boundaries?",
+      "speaker": "A counseling student",
+      "problem": "How do I know when a boundary is being crossed?",
+      "lesson": [
+        "Professional boundaries define the counselor's role, time, contact and self-disclosure.",
+        "Warning signs include secrecy, favouritism, contact outside agreed hours and blurred roles.",
+        "Clear boundaries protect the client and the work, and should be explained early.",
+        "A supervisor can help when a boundary feels unclear."
+      ],
+      "action": "State your policy at the start and review it in supervision when it is tested.",
+      "line": "I don't connect with clients on social media. It keeps our work clear.",
+      "closing": "Clear boundaries create safety.",
+      "keywords": [
+        "boundaries",
+        "ethics",
+        "supervision"
+      ]
+    },
+    {
+      "title": "Why Mental Health Counselors Must Avoid Making Unsupported Diagnoses.",
+      "hook": "Why avoid unsupported diagnoses?",
+      "speaker": "A counseling student",
+      "problem": "Why can't I just tell a client what diagnosis they have?",
+      "lesson": [
+        "A diagnosis requires a thorough assessment by a qualified professional.",
+        "Unsupported labels can mislead, stigmatise, delay proper care and affect what services a person receives.",
+        "Counselors work within their competence, describe what they observe and refer when needed.",
+        "Clients should be told what a diagnosis can and cannot tell them."
+      ],
+      "action": "Describe what you observe, work within your scope, and refer for diagnosis.",
+      "line": "I can describe what I see. A diagnosis needs a specialist assessment.",
+      "closing": "Describe, do not label.",
+      "keywords": [
+        "diagnosis",
+        "competence",
+        "referral"
+      ]
+    },
+    {
+      "title": "A University Student Experiencing Severe Examination Anxiety.",
+      "hook": "A student who freezes in exams.",
+      "speaker": "A university student",
+      "problem": "I study for weeks, then my mind goes blank and my heart races in the exam hall.",
+      "lesson": [
+        "Exam anxiety is a stress response that can temporarily block recall, even with good preparation.",
+        "It is maintained by catastrophic predictions and avoidance of exam situations.",
+        "Preparation, breathing, graded practice and professional support can help."
+      ],
+      "action": "Practise under timed conditions, challenge catastrophic predictions, and seek support if severe.",
+      "line": "If I blank, I will pause, breathe and move to the next question.",
+      "closing": "Prepare the plan, not only the content.",
+      "keywords": [
+        "exam anxiety",
+        "recall",
+        "preparation"
+      ]
+    },
+    {
+      "title": "A Mother Experiencing Emotional Exhaustion After Childbirth.",
+      "hook": "A mother exhausted after childbirth.",
+      "speaker": "A family member",
+      "problem": "Since the baby came, my sister is tearful, exhausted and says she feels detached.",
+      "lesson": [
+        "Exhaustion after childbirth is common, but persistent low mood, anxiety or detachment may signal postnatal depression.",
+        "It is not a failure of love or effort, and it can be treated.",
+        "Urgent help is needed for thoughts of harming herself or the baby, or if she seems confused or unusually elated."
+      ],
+      "action": "Encourage a professional assessment promptly, and seek urgent help for any risk.",
+      "line": "You're not failing. Let's get support for you today.",
+      "closing": "Postnatal distress needs prompt, caring support.",
+      "keywords": [
+        "postnatal depression",
+        "assessment",
+        "urgent help"
+      ],
+      "flags": [
+        "crisis"
+      ]
+    },
+    {
+      "title": "A Worker Experiencing Workplace Burnout.",
+      "hook": "A worker who has burned out.",
+      "speaker": "A professional",
+      "problem": "I used to care about my work. Now I feel empty and exhausted every day.",
+      "lesson": [
+        "Burnout involves exhaustion, cynicism and a reduced sense of accomplishment.",
+        "It usually follows chronic workplace stress, low control or poor support.",
+        "Recovery needs rest, boundaries and often a change in working conditions."
+      ],
+      "action": "Identify the main drains, restore rest, and raise the workload with a manager.",
+      "line": "I need to talk about my workload. It is not sustainable.",
+      "closing": "Burnout is a workplace problem, not a personal failing.",
+      "keywords": [
+        "burnout",
+        "workplace stress",
+        "boundaries"
+      ]
+    },
+    {
+      "title": "A Client Who Has Lost Interest in Everyday Activities.",
+      "hook": "A client who has stopped caring.",
+      "speaker": "A client",
+      "problem": "I don't enjoy anything any more, even things I used to love.",
+      "lesson": [
+        "Losing interest in enjoyable activities is a common sign of depression.",
+        "It can also follow burnout, physical illness, grief or a major life change.",
+        "The change deserves a professional assessment, especially if it lasts two weeks or more.",
+        "The counselor asks about the person's own explanation."
+      ],
+      "action": "Ask about mood, sleep and energy, and arrange a professional assessment.",
+      "line": "When did you last enjoy something? What has changed?",
+      "closing": "Loss of interest is a signal worth hearing.",
+      "keywords": [
+        "loss of interest",
+        "depression",
+        "assessment"
+      ]
+    },
+    {
+      "title": "A Person Experiencing Anxiety in Public Places.",
+      "hook": "A person anxious in public places.",
+      "speaker": "A client",
+      "problem": "I panic on buses and in queues, so I avoid going out at all.",
+      "lesson": [
+        "Anxiety in public places can be a sign of social anxiety or agoraphobia.",
+        "Avoidance brings short-term relief and makes the fear stronger over time.",
+        "A professional assessment and gradual, supported exposure can help.",
+        "A companion can make the first steps easier."
+      ],
+      "action": "Start with a small, supported outing and build up gradually, with professional guidance.",
+      "line": "I'll get off at the next stop, breathe, and try again another day.",
+      "closing": "Small steps widen the world again.",
+      "keywords": [
+        "anxiety",
+        "public places",
+        "exposure"
+      ]
+    },
+    {
+      "title": "A Client Who Cannot Sleep Because of Persistent Worry.",
+      "hook": "A client who cannot sleep.",
+      "speaker": "A client",
+      "problem": "I lie awake for hours worrying about the next day.",
+      "lesson": [
+        "Worry and arousal at night can maintain insomnia.",
+        "Stimulus control and a consistent routine help retrain sleep.",
+        "Relaxation and cognitive strategies reduce the worry itself.",
+        "Caffeine, alcohol and screens late in the day can make the problem worse."
+      ],
+      "action": "Keep a fixed wake time, get out of bed if awake, and set a worry period.",
+      "line": "If I'm awake after twenty minutes, I'll get up and read until I'm sleepy.",
+      "closing": "Retrain the bed, then the worry.",
+      "keywords": [
+        "insomnia",
+        "worry",
+        "sleep routine"
+      ]
+    },
+    {
+      "title": "A Person Struggling With Grief After Losing a Loved One.",
+      "hook": "A person grieving a loss.",
+      "speaker": "A client",
+      "problem": "Six months after my father's death, I still cry every day.",
+      "lesson": [
+        "Grief has no fixed timeline and varies between people and cultures.",
+        "Persistent distress and functional impairment are reasons to seek support.",
+        "Support, routine and therapy can help the person rebuild a life alongside the loss.",
+        "Grief can also surface around anniversaries, holidays and life milestones."
+      ],
+      "action": "Listen without judging the timeline, and encourage support.",
+      "line": "There is no right time for grief. Tell me about your father.",
+      "closing": "Grief has no deadline.",
+      "keywords": [
+        "grief",
+        "loss",
+        "support"
+      ]
+    },
+    {
+      "title": "A Client Who Feels Overwhelmed by Financial Pressure.",
+      "hook": "A client overwhelmed by money worries.",
+      "speaker": "A client",
+      "problem": "I can't pay the bills, and I can't stop thinking about it. I feel like a failure.",
+      "lesson": [
+        "Financial pressure can affect sleep, mood, relationships and concentration.",
+        "Shame can stop people asking for help, which increases isolation and stress.",
+        "Practical advice, budgeting support and counseling can be used together.",
+        "Clear, practical information can reduce anxiety."
+      ],
+      "action": "Seek practical money advice, and address the emotional load with support.",
+      "line": "You're not a failure. Let's look at what support is available.",
+      "closing": "Money stress is real. Ask for help.",
+      "keywords": [
+        "financial stress",
+        "shame",
+        "practical support"
+      ]
+    },
+    {
+      "title": "A Person Experiencing Emotional Distress After a Major Life Change.",
+      "hook": "Distress after a major life change.",
+      "speaker": "A client",
+      "problem": "Since I moved and started a new job, I feel lost and overwhelmed.",
+      "lesson": [
+        "Major life changes can disrupt identity, routine, support networks and sense of control.",
+        "Distress is a common response and does not always mean a mental illness.",
+        "Support, routine and time help; persistent distress deserves assessment.",
+        "Even positive changes can involve loss and adjustment."
+      ],
+      "action": "Rebuild routines, stay connected, and seek help if distress persists.",
+      "line": "What has changed most for you since the move?",
+      "closing": "Change is a strain, not a failure.",
+      "keywords": [
+        "life change",
+        "transition",
+        "support"
+      ]
+    },
+    {
+      "title": "How a Mental Health Counselor Develops an Individual Support Plan.",
+      "hook": "How is a support plan developed?",
+      "speaker": "A counseling student",
+      "problem": "How do I develop an individual support plan with a client?",
+      "lesson": [
+        "The plan is built with the client, not for them, and starts with their goals and strengths.",
+        "It includes needs, risks, supports, practical steps and who to contact.",
+        "The plan is reviewed regularly and adjusted as circumstances change."
+      ],
+      "action": "Agree goals, risks and supports with the client, write them down, and review them.",
+      "line": "What matters most to you, and what would be a first step?",
+      "closing": "The plan is made with the person.",
+      "keywords": [
+        "support plan",
+        "goals",
+        "collaboration"
+      ]
+    },
+    {
+      "title": "What Does a Mental Health Counselor Actually Do?",
+      "hook": "What does a mental health counselor do?",
+      "speaker": "A prospective student",
+      "problem": "What does a mental health counselor actually do in practice?",
+      "lesson": [
+        "Mental health counselors help people understand and change thoughts, feelings and behaviour that cause distress.",
+        "They use assessment, therapy, support, crisis response and referral.",
+        "They work with individuals, families, groups and communities, within ethical and legal boundaries.",
+        "They also work with families and other services."
+      ],
+      "action": "Look at the settings where counselors work and the training they need.",
+      "line": "A counselor helps people make sense of what hurts and find a way forward.",
+      "closing": "Counseling turns understanding into support.",
+      "keywords": [
+        "role",
+        "counseling",
+        "settings"
+      ]
+    },
+    {
+      "title": "Mental Health Counselor vs. Psychiatrist: Understanding Their Roles.",
+      "hook": "Counselor or psychiatrist?",
+      "speaker": "A student",
+      "problem": "People mix up these roles. What is the difference between a counselor and a psychiatrist?",
+      "lesson": [
+        "Mental health counselors are trained in counseling, assessment and therapy, and usually do not prescribe medication.",
+        "Psychiatrists are medical doctors who can diagnose and prescribe medication.",
+        "Roles, titles and scope vary by country, and the professions often work together.",
+        "A person may see both, depending on their needs."
+      ],
+      "action": "Check the qualifications and scope of practice in your country.",
+      "line": "Both support mental health. Their training differs.",
+      "closing": "Different training, shared purpose.",
+      "keywords": [
+        "counselor",
+        "psychiatrist",
+        "roles"
+      ]
+    },
+    {
+      "title": "Five Professional Skills Every Mental Health Counselor Needs.",
+      "hook": "What skills does a counselor need?",
+      "speaker": "A counseling student",
+      "problem": "Which professional skills matter most for mental health counseling?",
+      "lesson": [
+        "Core skills include active listening, empathy, assessment, risk management and ethical decision-making.",
+        "Self-awareness and the ability to use supervision are also essential.",
+        "These skills improve with practice, feedback and reflection.",
+        "Cultural humility and clear documentation are also essential."
+      ],
+      "action": "Choose one skill to focus on and ask for feedback on it in supervision.",
+      "line": "Where do I show this skill, and where do I miss it?",
+      "closing": "Skills are built in practice and supervision.",
+      "keywords": [
+        "skills",
+        "risk management",
+        "supervision"
+      ]
+    },
+    {
+      "title": "What Is Evidence-Based Mental Health Practice?",
+      "hook": "What is evidence-based practice?",
+      "speaker": "A counseling student",
+      "problem": "Does evidence-based practice mean using a manual for every client?",
+      "lesson": [
+        "Evidence-based practice integrates research evidence, clinical expertise and the client's values and context.",
+        "It helps counselors choose methods that are likely to help and avoid unsupported claims.",
+        "It does not mean using the same technique with everyone.",
+        "The evidence is reviewed and updated over time."
+      ],
+      "action": "Ask what the evidence says, what you know from practice, and what fits this client.",
+      "line": "What has helped you before, and what feels right for you now?",
+      "closing": "Evidence guides. The client decides.",
+      "keywords": [
+        "evidence-based practice",
+        "research",
+        "client values"
+      ]
+    },
+    {
+      "title": "How Mental Health Counseling Helps Communities.",
+      "hook": "How does counseling help communities?",
+      "speaker": "A counselor",
+      "problem": "Is mental health counseling only about one-to-one therapy?",
+      "lesson": [
+        "Counselors also work on prevention, education, consultation and program evaluation.",
+        "They support schools, workplaces and community organisations, and respond to crises.",
+        "The aim is to improve wellbeing beyond the individual.",
+        "Counselors can also train teachers, employers and community workers to recognise distress and respond appropriately, so support reaches people before a crisis."
+      ],
+      "action": "Look for roles in prevention, consultation or community services in your area.",
+      "line": "What would help families in this community most?",
+      "closing": "The work reaches beyond the consulting room.",
+      "keywords": [
+        "community",
+        "prevention",
+        "consultation"
+      ]
+    },
+    {
+      "title": "What Do Students Study in a Master's in Mental Health Counseling?",
+      "hook": "What do counseling students study?",
+      "speaker": "A prospective student",
+      "problem": "What would I actually study in a Master's in Mental Health Counseling?",
+      "lesson": [
+        "Programmes typically cover psychological theory, human development, assessment, counseling skills, ethics and research methods.",
+        "They include supervised practice so students can apply skills under supervision.",
+        "Content, duration and licensure outcomes vary by institution and jurisdiction.",
+        "Students also learn about cultural and social influences on mental health."
+      ],
+      "action": "Request the current programme handbook and check the licensure route in your jurisdiction.",
+      "line": "What are the modules, the supervised hours and the career outcomes?",
+      "closing": "Study the science and the practice together.",
+      "keywords": [
+        "curriculum",
+        "supervised practice",
+        "licensure"
+      ]
+    },
+    {
+      "title": "Five Career Opportunities in Mental Health Counseling.",
+      "hook": "Where can mental health counselors work?",
+      "speaker": "A prospective student",
+      "problem": "What career opportunities are open to a mental health counselor?",
+      "lesson": [
+        "Counselors may work in private practice, hospitals, community agencies, schools, universities, rehabilitation services or employee assistance programmes.",
+        "Some focus on clinical work, others on prevention, education, research or management.",
+        "Licensure and scope vary by jurisdiction.",
+        "Some counselors also work in policy, training or service development."
+      ],
+      "action": "Research the settings that interest you and the credentials they require.",
+      "line": "Which setting fits how you want to work?",
+      "closing": "Many settings. One shared purpose.",
+      "keywords": [
+        "careers",
+        "settings",
+        "licensure"
+      ]
+    },
+    {
+      "title": "Why Mental Health Assessment Is Important.",
+      "hook": "Why is mental health assessment important?",
+      "speaker": "A counseling student",
+      "problem": "Why do counselors spend so much time on assessment?",
+      "lesson": [
+        "Assessment identifies a person's difficulties, strengths, risks and needs.",
+        "It guides diagnosis, treatment planning, referral and safety decisions.",
+        "A good assessment is collaborative, culturally sensitive and explained clearly.",
+        "Assessment is ongoing: it is reviewed as the person's needs and circumstances change."
+      ],
+      "action": "Explain the purpose, involve the client, and share the findings clearly.",
+      "line": "This will help us understand what is going on and what would help.",
+      "closing": "Assess to understand, not to label.",
+      "keywords": [
+        "assessment",
+        "treatment planning",
+        "collaboration"
+      ]
+    },
+    {
+      "title": "A Day in the Life of a Mental Health Counselor.",
+      "hook": "What does a counselor's day look like?",
+      "speaker": "A prospective student",
+      "problem": "What does a mental health counselor do in a typical day?",
+      "lesson": [
+        "A day may include sessions, assessments, notes, phone calls, meetings and supervision.",
+        "There may also be crisis response, group work and coordination with other services.",
+        "The work is varied, and the emotional load is real.",
+        "Self-care and boundaries are part of the job."
+      ],
+      "action": "Shadow a counselor and ask about the parts of the job that are not sessions.",
+      "line": "The sessions are the visible work. The rest keeps them useful.",
+      "closing": "Varied days, real responsibility.",
+      "keywords": [
+        "daily work",
+        "sessions",
+        "supervision"
+      ]
+    },
+    {
+      "title": "Why Study for a Master's in Mental Health Counseling at TBU-GE USA?",
+      "hook": "Why study counseling at TBU-GE USA?",
+      "speaker": "A prospective student",
+      "problem": "Why should I consider studying mental health counseling at TBU-GE USA?",
+      "lesson": [
+        "The programme is designed to build knowledge of mental health, counseling skills and professional practice.",
+        "It can prepare graduates for work in community, health, education and private settings.",
+        "Prospective students should verify the programme details, entry requirements and licensure route for their jurisdiction."
+      ],
+      "action": "Request the current programme information and check the licensure requirements where you will practise.",
+      "line": "What are the programme structure, entry requirements and career outcomes?",
+      "closing": "Learn the skills. Serve with care.",
+      "keywords": [
+        "programme",
+        "careers",
+        "verified information"
+      ]
+    }
+  ]
+}

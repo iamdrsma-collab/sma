@@ -1,0 +1,978 @@
+{
+  "programmeId": "MFT",
+  "topics": [
+    {
+      "title": "Why Do Couples Stop Communicating?",
+      "hook": "Why do couples stop talking?",
+      "speaker": "A couple",
+      "problem": "We live in the same house, but we barely speak any more.",
+      "lesson": [
+        "Couples often stop talking to avoid conflict or because previous talks ended badly.",
+        "Silence can become a habit that protects and isolates at the same time.",
+        "A structured, low-pressure conversation can reopen the channel.",
+        "A therapist can help the couple hear what each has been protecting."
+      ],
+      "action": "Set aside fifteen minutes, take turns, and do not interrupt.",
+      "line": "Can we take fifteen minutes to talk, without criticising each other?",
+      "closing": "Silence protects, but it also disconnects.",
+      "keywords": [
+        "communication",
+        "avoidance",
+        "structured talk"
+      ]
+    },
+    {
+      "title": "Five Signs a Marriage Needs Better Communication.",
+      "hook": "What are the signs of poor communication?",
+      "speaker": "A couple",
+      "problem": "How do we know whether our communication is a real problem?",
+      "lesson": [
+        "Signs include frequent arguments that go nowhere, criticism, defensiveness, stonewalling and contempt.",
+        "Others are avoiding important topics, assuming the worst, and not feeling heard.",
+        "One bad conversation is normal; a repeated pattern is a signal."
+      ],
+      "action": "Notice the pattern for a week, then talk about it at a calm moment.",
+      "line": "We keep having the same argument. Can we talk about how we talk?",
+      "closing": "A repeated pattern is a signal.",
+      "keywords": [
+        "signs",
+        "patterns",
+        "communication"
+      ]
+    },
+    {
+      "title": "Why Do Small Arguments Become Big Relationship Problems?",
+      "hook": "Why do small arguments get so big?",
+      "speaker": "A couple",
+      "problem": "We start with the dishes and end up talking about whether we care about each other.",
+      "lesson": [
+        "Small arguments often carry older hurts, unmet needs or questions about respect and care.",
+        "The topic becomes a symbol for something deeper, so the argument grows.",
+        "Naming the deeper issue changes the conversation.",
+        "Slowing down helps both partners hear the real concern."
+      ],
+      "action": "Pause and ask what the argument is really about underneath the topic.",
+      "line": "Is this about the dishes, or about feeling unappreciated?",
+      "closing": "Look under the topic for the need.",
+      "keywords": [
+        "recurring conflict",
+        "underlying needs",
+        "symbols"
+      ]
+    },
+    {
+      "title": "Understanding Emotional Intimacy in Marriage.",
+      "hook": "What is emotional intimacy?",
+      "speaker": "A couple",
+      "problem": "We are practical partners, but I don't feel emotionally close.",
+      "lesson": [
+        "Emotional intimacy is the ability to share feelings, fears and needs and feel understood.",
+        "It requires trust, vulnerability and responsiveness from both partners.",
+        "It deepens through repeated moments of disclosure and acceptance.",
+        "It also means being able to repair after a disagreement and to stay curious about a partner's inner life."
+      ],
+      "action": "Share one feeling each day and respond with curiosity, not advice.",
+      "line": "What are you feeling about that?",
+      "closing": "Intimacy grows through being known.",
+      "keywords": [
+        "intimacy",
+        "vulnerability",
+        "responsiveness"
+      ]
+    },
+    {
+      "title": "What Makes a Healthy Marriage?",
+      "hook": "What makes a marriage healthy?",
+      "speaker": "A young adult",
+      "problem": "What does a healthy marriage actually look like day to day?",
+      "lesson": [
+        "Healthy marriages are built on respect, honesty, kindness, shared responsibility and the freedom to be yourself.",
+        "Partners can disagree, repair after conflict and make decisions together.",
+        "No marriage is perfect; what matters is how difficulties are handled.",
+        "Both partners also need time for themselves and for the relationship."
+      ],
+      "action": "Look for respect, repair and shared responsibility rather than perfection.",
+      "line": "Do I feel respected and free to be myself?",
+      "closing": "Respect and repair, not perfection.",
+      "keywords": [
+        "healthy marriage",
+        "respect",
+        "repair"
+      ]
+    },
+    {
+      "title": "Why Do Couples Sometimes Feel Like Strangers?",
+      "hook": "Why do couples feel like strangers?",
+      "speaker": "A couple",
+      "problem": "We have nothing in common any more. How did that happen?",
+      "lesson": [
+        "Couples drift apart when they stop sharing experiences and stop talking about their inner lives.",
+        "Life transitions such as parenthood, career change or illness can stretch a relationship.",
+        "The gap can be closed through new shared experiences and honest conversation."
+      ],
+      "action": "Schedule a shared activity and ask one open question each week.",
+      "line": "What is something you would like us to do together this month?",
+      "closing": "Growing apart is a drift. Drifts can be reversed.",
+      "keywords": [
+        "growing apart",
+        "shared experiences",
+        "transitions"
+      ]
+    },
+    {
+      "title": "Understanding Trust in Romantic Relationships.",
+      "hook": "What is trust in a relationship?",
+      "speaker": "A couple",
+      "problem": "I want to trust my partner, but I keep checking and questioning.",
+      "lesson": [
+        "Trust is built on consistency, honesty and reliability over time.",
+        "It is damaged by deception, broken promises or inconsistency, and by how the breach is handled.",
+        "Trust is rebuilt through transparent, predictable behaviour, not through words alone.",
+        "Trust is easier to keep than to rebuild."
+      ],
+      "action": "Agree on what transparency looks like and behave consistently over time.",
+      "line": "I need consistency. Let's agree what that looks like.",
+      "closing": "Trust is rebuilt in consistent behaviour.",
+      "keywords": [
+        "trust",
+        "consistency",
+        "repair"
+      ]
+    },
+    {
+      "title": "Why Appreciation Matters in Marriage.",
+      "hook": "Why does appreciation matter in marriage?",
+      "speaker": "A couple",
+      "problem": "We do things for each other every day, but neither of us says anything.",
+      "lesson": [
+        "Appreciation makes each partner's effort visible and builds goodwill.",
+        "Couples who express gratitude tend to feel more satisfied and supported.",
+        "It works best when it is specific and genuine, not a routine compliment.",
+        "It also helps partners notice what is going right, not only what is wrong."
+      ],
+      "action": "Notice one specific thing your partner did today and thank them for it.",
+      "line": "Thank you for handling the school run this morning.",
+      "closing": "Notice the effort. Name it.",
+      "keywords": [
+        "appreciation",
+        "gratitude",
+        "goodwill"
+      ]
+    },
+    {
+      "title": "What Happens When Couples Stop Listening to Each Other?",
+      "hook": "What happens when couples stop listening?",
+      "speaker": "A couple",
+      "problem": "I talk, but my partner is already preparing a reply. I don't feel heard.",
+      "lesson": [
+        "Listening stops when partners prepare a defence, interrupt or assume they know what will be said.",
+        "Over time, both people stop sharing, and distance grows.",
+        "Reflecting back what was heard and checking understanding can restore listening.",
+        "Small misunderstandings then become larger."
+      ],
+      "action": "Before replying, summarise what your partner said and check that you understood.",
+      "line": "What I hear is that you feel alone. Is that right?",
+      "closing": "Listen to understand, not to reply.",
+      "keywords": [
+        "listening",
+        "reflection",
+        "understanding"
+      ]
+    },
+    {
+      "title": "The Difference Between Love and Emotional Compatibility.",
+      "hook": "Is love enough for a relationship?",
+      "speaker": "A young adult",
+      "problem": "We love each other, but we want very different lives. Is love enough?",
+      "lesson": [
+        "Love involves affection, commitment and care; compatibility involves how two people fit in values, goals and habits.",
+        "Love can be strong while partners differ on money, family, communication or lifestyle.",
+        "Differences can be negotiated when both are willing to talk and compromise."
+      ],
+      "action": "Talk openly about values, goals and expectations before making long-term commitments.",
+      "line": "What do we each want our life to look like in five years?",
+      "closing": "Love matters. So does how you fit.",
+      "keywords": [
+        "love",
+        "compatibility",
+        "values"
+      ]
+    },
+    {
+      "title": "How to Disagree Without Destroying Your Relationship.",
+      "hook": "How do you disagree without damage?",
+      "speaker": "A couple",
+      "problem": "Every disagreement turns into a fight, and we say things we can't take back.",
+      "lesson": [
+        "Disagreement is normal; what matters is how it is handled.",
+        "Start gently, stay on one issue, and take a break if either person is overwhelmed.",
+        "Avoid contempt, name-calling and bringing up old grievances."
+      ],
+      "action": "Choose a calm time, describe the issue without blame, and ask for one change.",
+      "line": "I want to talk about the chores, not about who is to blame.",
+      "closing": "How you disagree matters most.",
+      "keywords": [
+        "conflict",
+        "disagreement",
+        "repair"
+      ]
+    },
+    {
+      "title": "Demonstrating the Right Way to Apologise to Your Spouse.",
+      "hook": "How do you apologise properly?",
+      "speaker": "A counseling student",
+      "problem": "My partner says my apologies don't feel real. What makes an apology work?",
+      "lesson": [
+        "A useful apology names what happened, acknowledges the hurt and takes responsibility.",
+        "It avoids 'but', excuses and turning the apology into a request for comfort.",
+        "It includes what will be different next time.",
+        "The hurt partner may need time before the apology feels real."
+      ],
+      "action": "Name the action, acknowledge the hurt, take responsibility, and say what will change.",
+      "line": "I interrupted you, and that hurt. I'm sorry. Next time I'll listen.",
+      "closing": "A real apology has no 'but'.",
+      "keywords": [
+        "apology",
+        "responsibility",
+        "repair"
+      ]
+    },
+    {
+      "title": "Five Communication Mistakes Married Couples Make.",
+      "hook": "Which communication mistakes hurt marriage?",
+      "speaker": "A couple",
+      "problem": "We keep making the same mistakes when we talk. What are we doing wrong?",
+      "lesson": [
+        "Common mistakes are criticising character, using 'you always' and 'you never', interrupting, stonewalling and keeping score.",
+        "Mind reading and bringing up old grievances also damage the conversation.",
+        "Each mistake has a clear alternative: describe, ask, pause, reflect and stay on the topic."
+      ],
+      "action": "Replace one mistake with its alternative this week, and notice the difference.",
+      "line": "When you come home late, I feel worried. Could you text me?",
+      "closing": "Name the mistake, use the alternative.",
+      "keywords": [
+        "communication",
+        "mistakes",
+        "alternatives"
+      ]
+    },
+    {
+      "title": "What Is Active Listening in Marriage?",
+      "hook": "What is active listening in marriage?",
+      "speaker": "A counseling student",
+      "problem": "How do I teach a couple to really hear each other?",
+      "lesson": [
+        "Active listening means giving full attention and showing that you have understood.",
+        "It uses open questions, reflections, summaries and appropriate silence.",
+        "The listener checks their understanding before responding.",
+        "It also means listening for the feeling under the words, not only the facts."
+      ],
+      "action": "Reflect the feeling and meaning back, then check that you got it right.",
+      "line": "It sounds like you felt alone last night. Is that right?",
+      "closing": "Listen to understand, then respond.",
+      "keywords": [
+        "active listening",
+        "reflection",
+        "marriage"
+      ]
+    },
+    {
+      "title": "Why Couples Need to Understand Each Other's Love Languages.",
+      "hook": "What are love languages?",
+      "speaker": "A couple",
+      "problem": "We both try to show love, but we don't feel it from each other.",
+      "lesson": [
+        "The 'love languages' idea is a popular way to describe how people prefer to give and receive affection.",
+        "It can help couples talk about whether they prefer words, time, gifts, service or touch.",
+        "It is a conversation tool, not a validated test; preferences can change."
+      ],
+      "action": "Ask your partner how they most feel cared for, and share your own preference.",
+      "line": "When do you feel most loved by me?",
+      "closing": "Ask what makes your partner feel loved.",
+      "keywords": [
+        "love languages",
+        "preferences",
+        "affection"
+      ]
+    },
+    {
+      "title": "How to Handle Repeated Arguments.",
+      "hook": "How do you stop the same argument?",
+      "speaker": "A couple",
+      "problem": "It is always the same argument, and it never gets resolved.",
+      "lesson": [
+        "Recurring arguments often hide a deeper need for security, respect, fairness or being heard.",
+        "The surface topic becomes a symbol for the deeper issue.",
+        "Naming the underlying need, and agreeing one small change, breaks the loop."
+      ],
+      "action": "Ask what the argument is really about, and agree one small change for next time.",
+      "line": "When we argue about money, what are we really worried about?",
+      "closing": "Look under the topic for the need.",
+      "keywords": [
+        "repeated arguments",
+        "underlying needs",
+        "patterns"
+      ]
+    },
+    {
+      "title": "The Psychology of Defensive Communication.",
+      "hook": "Why do we get defensive?",
+      "speaker": "A client",
+      "problem": "Whenever my partner raises a concern, I feel attacked and I push back.",
+      "lesson": [
+        "Defensiveness is a protective response to feeling criticised, judged or threatened.",
+        "It can show as denying, counter-attacking, explaining or shutting down.",
+        "It blocks problem-solving; taking responsibility for one's part opens it up.",
+        "Naming the threat can reduce the need to defend."
+      ],
+      "action": "Pause, find the part that is true, and acknowledge it before explaining.",
+      "line": "You're right that I was late. I didn't think about the impact.",
+      "closing": "Defensiveness protects, and it also blocks.",
+      "keywords": [
+        "defensiveness",
+        "criticism",
+        "responsibility"
+      ]
+    },
+    {
+      "title": "How to Express Disappointment Without Insulting Your Partner.",
+      "hook": "How do you express disappointment kindly?",
+      "speaker": "A couple",
+      "problem": "When I'm disappointed, it comes out as an insult, and then we fight.",
+      "lesson": [
+        "Disappointment is a feeling; an insult is a judgment of the person.",
+        "Use a specific observation, your feeling, and a clear request.",
+        "Avoid 'you always' and 'you never', which trigger defensiveness.",
+        "Timing matters; choose a calm moment."
+      ],
+      "action": "Use the pattern: when this happens, I feel this, and I would like this.",
+      "line": "When plans change at the last minute, I feel disappointed. Could you tell me earlier?",
+      "closing": "State the feeling, not the insult.",
+      "keywords": [
+        "disappointment",
+        "requests",
+        "blame"
+      ]
+    },
+    {
+      "title": "What Is Healthy Conflict Resolution?",
+      "hook": "What is healthy conflict resolution?",
+      "speaker": "A counseling student",
+      "problem": "What does healthy conflict resolution look like in practice?",
+      "lesson": [
+        "Healthy conflict resolution addresses one issue at a time, without blame or contempt.",
+        "Both people describe their view, reflect the other's, and propose options.",
+        "They agree a small change, review it, and repair if it goes wrong.",
+        "It aims for understanding first and a solution second."
+      ],
+      "action": "Describe, reflect, propose options, agree one change, and review it.",
+      "line": "Let's take turns. What do you see as the issue?",
+      "closing": "Resolve the issue, protect the relationship.",
+      "keywords": [
+        "conflict resolution",
+        "repair",
+        "agreement"
+      ]
+    },
+    {
+      "title": "Three Questions Couples Should Ask Each Other Every Week.",
+      "hook": "Which questions should couples ask weekly?",
+      "speaker": "A couple",
+      "problem": "We want a simple way to stay connected during a busy week.",
+      "lesson": [
+        "A weekly check-in helps couples notice problems early and stay connected.",
+        "Useful questions are: what went well this week, what felt hard, and what do you need from me?",
+        "Keep it brief, take turns, and listen without fixing."
+      ],
+      "action": "Set aside ten minutes each week, take turns, and listen without interrupting.",
+      "line": "What went well this week, and what do you need from me?",
+      "closing": "A short weekly check-in keeps connection alive.",
+      "keywords": [
+        "weekly check-in",
+        "connection",
+        "questions"
+      ]
+    },
+    {
+      "title": "Why Do Some Marriages Experience Emotional Distance?",
+      "hook": "Why do marriages become emotionally distant?",
+      "speaker": "A couple",
+      "problem": "We are still together, but there is no warmth between us any more.",
+      "lesson": [
+        "Emotional distance often grows when partners stop sharing feelings and stop responding to bids for connection.",
+        "Resentment, stress, illness or avoidance can deepen the gap.",
+        "Distance can be reduced through small, regular moments of honest connection.",
+        "Distance is easier to close early than late."
+      ],
+      "action": "Respond to small bids for connection and share one feeling each day.",
+      "line": "I noticed you looked tired. How are you feeling?",
+      "closing": "Distance grows in silence. Connection in small moments.",
+      "keywords": [
+        "emotional distance",
+        "connection",
+        "bids"
+      ]
+    },
+    {
+      "title": "Understanding Financial Disagreements in Marriage.",
+      "hook": "Why do couples argue about money?",
+      "speaker": "A couple",
+      "problem": "Money is the only thing we argue about, and it is getting worse.",
+      "lesson": [
+        "Financial disagreements often reflect deeper values about safety, freedom, security and fairness.",
+        "Different money habits can trigger fear, shame and power struggles.",
+        "Shared goals and regular, calm conversations reduce the conflict.",
+        "A neutral budget can make the conversation less personal."
+      ],
+      "action": "Set a regular money meeting with a clear agenda and no blame.",
+      "line": "Let's look at the numbers together and choose one goal.",
+      "closing": "Money is the topic. The pattern is the problem.",
+      "keywords": [
+        "finances",
+        "values",
+        "shared goals"
+      ]
+    },
+    {
+      "title": "How Parenting Responsibilities Can Affect Marriage.",
+      "hook": "Why does parenting strain a marriage?",
+      "speaker": "A parent",
+      "problem": "Since the baby came, my partner and I barely have a conversation.",
+      "lesson": [
+        "Parenthood brings sleep loss, role changes, financial pressure and less time together.",
+        "Partners may feel unequal in workload or unseen by the other.",
+        "Protecting the couple relationship is part of caring for the child.",
+        "Resentment grows when the division of labour is assumed rather than discussed."
+      ],
+      "action": "Protect a short weekly check-in and divide the workload explicitly.",
+      "line": "Let's divide the week and see what each of us needs.",
+      "closing": "Protect the couple to protect the family.",
+      "keywords": [
+        "parenthood",
+        "workload",
+        "couple time"
+      ]
+    },
+    {
+      "title": "What Happens When One Partner Feels Unappreciated?",
+      "hook": "What happens when you feel unappreciated?",
+      "speaker": "A couple",
+      "problem": "I do everything, and my partner never notices or says thank you.",
+      "lesson": [
+        "Feeling unappreciated can lead to resentment, withdrawal and quiet scorekeeping.",
+        "Partners often show care in different ways and may not notice what the other needs.",
+        "Expressing the need directly, and noticing each other's efforts, can shift the pattern."
+      ],
+      "action": "Name the specific contribution you want noticed, and notice your partner's efforts.",
+      "line": "I feel unappreciated when the housework isn't noticed. Could we talk about it?",
+      "closing": "Name the need. Notice the effort.",
+      "keywords": [
+        "appreciation",
+        "resentment",
+        "needs"
+      ]
+    },
+    {
+      "title": "Understanding Jealousy in Relationships.",
+      "hook": "What is jealousy telling you?",
+      "speaker": "A client",
+      "problem": "I get jealous when my partner spends time with others, and I hate it.",
+      "lesson": [
+        "Jealousy is a feeling that often signals fear of loss, rejection or not being enough.",
+        "It can be triggered by past experiences, insecurity or changes in the relationship.",
+        "It becomes harmful when it leads to control, checking or accusations."
+      ],
+      "action": "Name the fear underneath, talk about it, and avoid checking or accusing.",
+      "line": "I feel jealous, and I think it's about fear of losing you. Can we talk?",
+      "closing": "Jealousy is a signal, not a verdict.",
+      "keywords": [
+        "jealousy",
+        "insecurity",
+        "communication"
+      ]
+    },
+    {
+      "title": "How Infidelity Affects Marital Trust.",
+      "hook": "How does infidelity affect trust?",
+      "speaker": "A couple",
+      "problem": "I found out about the affair. I don't know whether I can ever trust again.",
+      "lesson": [
+        "Infidelity is a major breach of trust and can cause shock, anger, grief and symptoms similar to trauma.",
+        "It affects the betrayed partner, the person who had the affair and the wider family.",
+        "Repair requires honesty, accountability, time and often professional help."
+      ],
+      "action": "Pause major decisions, seek a safe space to talk, and get professional support.",
+      "line": "We don't have to decide today. We need to understand what happened.",
+      "closing": "Rush nothing. Decide with support.",
+      "keywords": [
+        "infidelity",
+        "trust",
+        "support"
+      ]
+    },
+    {
+      "title": "Can a Marriage Recover After Betrayal?",
+      "hook": "Can a marriage recover after betrayal?",
+      "speaker": "A couple",
+      "problem": "We want to stay together after the betrayal, but we don't know how to start.",
+      "lesson": [
+        "Some marriages do recover, but it takes time, transparency and consistent follow-through.",
+        "The person who broke trust must take responsibility without defensiveness.",
+        "Both partners need space to express hurt, and professional help can support the process."
+      ],
+      "action": "Set clear expectations, be transparent, and work with a therapist.",
+      "line": "I know this will take time. I am willing to do the work.",
+      "closing": "Recovery is possible, and it is slow.",
+      "keywords": [
+        "betrayal",
+        "transparency",
+        "time"
+      ]
+    },
+    {
+      "title": "Why Some Couples Avoid Difficult Conversations.",
+      "hook": "Why do couples avoid hard conversations?",
+      "speaker": "A couple",
+      "problem": "There are things we never talk about because we know it will end in a fight.",
+      "lesson": [
+        "Couples avoid difficult topics to protect the peace or avoid triggering old hurts.",
+        "Avoidance brings short-term calm and long-term distance, and problems grow.",
+        "A calm time, a clear purpose and a time limit make the conversation safer."
+      ],
+      "action": "Choose a calm time, agree the topic and a time limit, and start gently.",
+      "line": "There's something important we keep avoiding. Could we talk for ten minutes?",
+      "closing": "Avoidance protects the peace, not the relationship.",
+      "keywords": [
+        "avoidance",
+        "difficult conversations",
+        "safety"
+      ]
+    },
+    {
+      "title": "Understanding Emotional Neglect in Marriage.",
+      "hook": "What is emotional neglect in marriage?",
+      "speaker": "A client",
+      "problem": "My partner provides for us, but I feel invisible. Is that neglect?",
+      "lesson": [
+        "Emotional neglect is a pattern of ignoring or dismissing a partner's emotional needs.",
+        "It can be unintentional, often learned in families where feelings were not discussed.",
+        "It can be addressed through honest conversation and, often, couples therapy."
+      ],
+      "action": "Name the need clearly, and consider couples therapy if the pattern persists.",
+      "line": "I feel invisible when you don't ask about my day. Could we talk about that?",
+      "closing": "Neglect is often invisible. Name the need.",
+      "keywords": [
+        "emotional neglect",
+        "needs",
+        "couples therapy"
+      ]
+    },
+    {
+      "title": "When Should Couples Consider Marriage Counseling?",
+      "hook": "When should couples consider counseling?",
+      "speaker": "A couple",
+      "problem": "How do we know whether it's time to get help?",
+      "lesson": [
+        "Consider counseling when the same problems repeat, communication has broken down, or trust is damaged.",
+        "It can also help with major transitions, parenting differences or a decision about the future.",
+        "You do not have to wait for a crisis, and both partners need to feel safe."
+      ],
+      "action": "Agree on one issue to start with, and seek a qualified couples therapist.",
+      "line": "Can we try counseling for a few sessions and see if it helps?",
+      "closing": "Ask for help before the crisis.",
+      "keywords": [
+        "marriage counseling",
+        "timing",
+        "communication"
+      ]
+    },
+    {
+      "title": "How Family Relationships Influence Children's Behaviour.",
+      "hook": "How does family shape a child's behaviour?",
+      "speaker": "A teacher",
+      "problem": "A child's behaviour is causing problems at school. Why look at the family?",
+      "lesson": [
+        "Children learn how to express feelings, cope with stress and relate to others from their family.",
+        "A child's behaviour can reflect stress, conflict or change in the family system.",
+        "Working with the family can change the pattern that keeps the behaviour going."
+      ],
+      "action": "Ask about family routines, roles and stress, and involve caregivers in the plan.",
+      "line": "What happens at home just before the behaviour starts?",
+      "closing": "Look at the pattern, not only the child.",
+      "keywords": [
+        "family systems",
+        "behaviour",
+        "context"
+      ]
+    },
+    {
+      "title": "Understanding Family Roles and Responsibilities.",
+      "hook": "What are family roles?",
+      "speaker": "A client",
+      "problem": "I've always been the responsible one, and now I can't switch off.",
+      "lesson": [
+        "Families often assign roles such as the responsible one, the peacekeeper, the problem child or the invisible one.",
+        "Roles can help the family function, but they can limit the individual.",
+        "Awareness makes it possible to choose rather than repeat."
+      ],
+      "action": "Name the role you carried, and notice where it limits you now.",
+      "line": "I was the one who held everyone together. I am allowed to rest.",
+      "closing": "Roles are learned. They can be revised.",
+      "keywords": [
+        "family roles",
+        "patterns",
+        "choice"
+      ]
+    },
+    {
+      "title": "Why Family Boundaries Matter.",
+      "hook": "Why do family boundaries matter?",
+      "speaker": "A client",
+      "problem": "Everyone in my family is in everyone else's business. Is that normal?",
+      "lesson": [
+        "Boundaries define who is responsible for what, and what is private.",
+        "Clear boundaries help family members feel safe, respected and autonomous.",
+        "Boundaries that are too rigid create distance; boundaries that are too loose create enmeshment.",
+        "Boundaries can change as children grow and circumstances change."
+      ],
+      "action": "Agree what is private and who decides what, and respect it consistently.",
+      "line": "I care about you, and this decision is mine to make.",
+      "closing": "Clear boundaries make closeness safer.",
+      "keywords": [
+        "boundaries",
+        "privacy",
+        "autonomy"
+      ]
+    },
+    {
+      "title": "What Is a Dysfunctional Family System?",
+      "hook": "What is a dysfunctional family system?",
+      "speaker": "A counseling student",
+      "problem": "What do therapists mean by a dysfunctional family?",
+      "lesson": [
+        "The term describes patterns that consistently harm members, such as chronic conflict, neglect, control or unclear roles.",
+        "It describes patterns, not people, and it should be used carefully to avoid blaming.",
+        "Families can change when the pattern is recognised and new responses are practised."
+      ],
+      "action": "Describe the pattern rather than labelling the family, and look for what can change.",
+      "line": "What happens in this family when someone disagrees?",
+      "closing": "Name the pattern, not the family.",
+      "keywords": [
+        "family systems",
+        "patterns",
+        "careful language"
+      ]
+    },
+    {
+      "title": "How Parental Conflict Affects Children.",
+      "hook": "How does parental conflict affect children?",
+      "speaker": "A teacher",
+      "problem": "A pupil is struggling since his parents started arguing at home.",
+      "lesson": [
+        "Frequent, intense and unresolved conflict can make children anxious, distracted and insecure.",
+        "Children may blame themselves or feel responsible for fixing the problem.",
+        "Constructive conflict that is resolved in front of children can be a model for them."
+      ],
+      "action": "Protect children from intense conflict, and explain that it is not their fault.",
+      "line": "Our argument is not your fault. You are not responsible for fixing it.",
+      "closing": "Keep children out of the middle.",
+      "keywords": [
+        "parental conflict",
+        "children",
+        "responsibility"
+      ]
+    },
+    {
+      "title": "Understanding Sibling Rivalry From a Family Therapy Perspective.",
+      "hook": "Why do siblings fight so much?",
+      "speaker": "A parent",
+      "problem": "My two children fight constantly. It feels like I spend all day refereeing.",
+      "lesson": [
+        "Sibling rivalry is common and often reflects competition for attention, fairness and space.",
+        "A family systems view looks at how parents respond and whether children feel equally valued.",
+        "Adult intervention should teach skills, not declare a winner."
+      ],
+      "action": "Avoid taking sides, teach conflict skills, and give each child individual attention.",
+      "line": "I won't decide who started it. Tell me what each of you needs.",
+      "closing": "Teach the skill, not the verdict.",
+      "keywords": [
+        "sibling rivalry",
+        "fairness",
+        "conflict skills"
+      ]
+    },
+    {
+      "title": "How to Improve Parent-Teenager Communication.",
+      "hook": "How do you talk to a teenager?",
+      "speaker": "A parent",
+      "problem": "Every conversation with my teenager turns into an argument. I don't know how to reach him.",
+      "lesson": [
+        "Choose a calm moment; heated conversations rarely resolve anything.",
+        "Use open questions, listen fully, and criticise the behaviour rather than the person.",
+        "Clear, predictable boundaries are more helpful than arguments about every detail."
+      ],
+      "action": "Start with a neutral observation, ask one open question, and agree one small step.",
+      "line": "I noticed you've been quiet. Can we talk for five minutes?",
+      "closing": "Connection opens the door to correction.",
+      "keywords": [
+        "communication",
+        "teenagers",
+        "boundaries"
+      ]
+    },
+    {
+      "title": "Why Family Meetings Can Improve Relationships.",
+      "hook": "Why hold a family meeting?",
+      "speaker": "A parent",
+      "problem": "We only talk when something goes wrong. Could a regular meeting help?",
+      "lesson": [
+        "Regular family meetings create a predictable space to talk about plans, concerns and feelings.",
+        "They work when everyone gets a turn, the focus stays on solutions, and criticism is left out.",
+        "They help children feel heard and teach problem-solving."
+      ],
+      "action": "Hold a short weekly meeting with a clear agenda and a turn for each person.",
+      "line": "What went well this week, and what should we change?",
+      "closing": "A regular meeting makes talking easier.",
+      "keywords": [
+        "family meetings",
+        "problem-solving",
+        "listening"
+      ]
+    },
+    {
+      "title": "How to Manage Conflicts Between In-Laws.",
+      "hook": "How do you handle in-law conflict?",
+      "speaker": "A couple",
+      "problem": "My in-laws are involved in every decision, and it's causing tension between us.",
+      "lesson": [
+        "Extended family can provide support and belonging, but unclear roles and boundaries can create conflict.",
+        "The couple benefits from agreeing their own position before responding to family.",
+        "Boundaries are easier to hold when both partners present them together.",
+        "Listening first does not mean agreeing."
+      ],
+      "action": "Agree on boundaries as a couple and communicate them warmly but firmly.",
+      "line": "We value your help. We will make this decision ourselves.",
+      "closing": "Agree together, then communicate.",
+      "keywords": [
+        "in-laws",
+        "boundaries",
+        "couple unity"
+      ]
+    },
+    {
+      "title": "Understanding the Emotional Needs of Different Family Members.",
+      "hook": "Do family members have different emotional needs?",
+      "speaker": "A counseling student",
+      "problem": "How do I understand what each family member needs emotionally?",
+      "lesson": [
+        "Emotional needs differ by age, temperament, history and role in the family.",
+        "Children need safety and responsiveness; teenagers need autonomy with support; adults need respect and partnership.",
+        "Needs also change during illness, loss, transitions and caregiving.",
+        "Needs can also conflict, and the family has to negotiate."
+      ],
+      "action": "Ask each family member what they need, and review it as circumstances change.",
+      "line": "What do you need from us right now?",
+      "closing": "Ask each person. Needs differ.",
+      "keywords": [
+        "emotional needs",
+        "development",
+        "family"
+      ]
+    },
+    {
+      "title": "How a Marriage Therapist Begins a Couples Session.",
+      "hook": "How does a couples session begin?",
+      "speaker": "A counseling student",
+      "problem": "Both partners want to talk at once. How do I start the session?",
+      "lesson": [
+        "The therapist welcomes both partners, explains confidentiality and its limits, and agrees ground rules.",
+        "Each partner describes the problem in their own words, without interruption.",
+        "The therapist listens for the pattern between them and asks what each wants to be different."
+      ],
+      "action": "Set the ground rules, hear each partner, then reflect the pattern you notice.",
+      "line": "What would be different if this problem were smaller?",
+      "closing": "Hear both voices. Look for the pattern.",
+      "keywords": [
+        "couples session",
+        "ground rules",
+        "pattern"
+      ]
+    },
+    {
+      "title": "Demonstrating a Couples Communication Exercise.",
+      "hook": "How do you teach a couple to communicate?",
+      "speaker": "A counseling student",
+      "problem": "How do I teach a couple to talk without the conversation escalating?",
+      "lesson": [
+        "A simple exercise is speaker and listener: one speaks, the other reflects back what they heard.",
+        "The speaker uses a specific observation and a feeling; the listener checks understanding before replying.",
+        "Then they switch roles.",
+        "Keep the exercise short, and stop if either person feels overwhelmed."
+      ],
+      "action": "Walk the couple through speaker and listener, then switch roles.",
+      "line": "What I hear you saying is that you feel alone. Is that right?",
+      "closing": "Reflect first, respond second.",
+      "keywords": [
+        "communication exercise",
+        "reflection",
+        "couples"
+      ]
+    },
+    {
+      "title": "How to Help Couples Identify Their Main Conflict.",
+      "hook": "How do you find a couple's main conflict?",
+      "speaker": "A counselor",
+      "problem": "Each partner blames the other, and neither can see the pattern.",
+      "lesson": [
+        "Ask each partner what they want to be different and what they do when they don't get it.",
+        "Map the sequence, such as one pursuing and the other withdrawing.",
+        "Name the pattern as the problem, not the person."
+      ],
+      "action": "Draw the sequence together and find one place to interrupt it.",
+      "line": "So when you ask for more, he pulls back, and you feel more alone.",
+      "closing": "The cycle is the enemy, not the partner.",
+      "keywords": [
+        "conflict",
+        "cycle",
+        "pattern"
+      ]
+    },
+    {
+      "title": "A Practical Demonstration of Reflective Listening.",
+      "hook": "How does reflective listening work?",
+      "speaker": "A counseling student",
+      "problem": "How do I demonstrate reflective listening with a couple?",
+      "lesson": [
+        "Reflective listening means one partner speaks while the other reflects back what they heard.",
+        "The listener names the feeling and the meaning, then checks their understanding.",
+        "It slows the interaction and reduces misunderstanding.",
+        "The speaker then confirms or corrects the reflection."
+      ],
+      "action": "Ask the listener to say what they heard and felt, then check with the speaker.",
+      "line": "What I hear you saying is that you feel alone. Is that right?",
+      "closing": "Reflect first, respond second.",
+      "keywords": [
+        "reflective listening",
+        "couples",
+        "understanding"
+      ]
+    },
+    {
+      "title": "How a Therapist Handles a Couple Who Keep Interrupting Each Other.",
+      "hook": "What if a couple keeps interrupting?",
+      "speaker": "A counselor",
+      "problem": "Both partners talk over each other, and nothing gets heard. How do I intervene?",
+      "lesson": [
+        "Interruptions usually signal urgency: each partner feels they will not be heard.",
+        "The therapist slows the pace, sets a turn-taking rule, and names what is happening.",
+        "Each person is asked to wait until the other has finished and been reflected."
+      ],
+      "action": "Pause the conversation, set a turn-taking rule, and reflect each partner before switching.",
+      "line": "I'm going to pause us. Let her finish, then I'll come to you.",
+      "closing": "Slow the pace so both can be heard.",
+      "keywords": [
+        "interruptions",
+        "turn-taking",
+        "pace"
+      ]
+    },
+    {
+      "title": "Demonstrating a Relationship Assessment Interview.",
+      "hook": "How do you assess a relationship?",
+      "speaker": "A counseling student",
+      "problem": "What does a relationship assessment interview cover?",
+      "lesson": [
+        "The interview asks about the presenting problem, the history of the relationship, communication, conflict and repair.",
+        "It explores each partner's view, strengths, stressors, family background and goals.",
+        "It also screens for safety, abuse and risk.",
+        "The therapist summarises the assessment and shares it with the couple."
+      ],
+      "action": "Hear both partners, ask about history and safety, and summarise the pattern and strengths.",
+      "line": "What brought you here, and what would you like to be different?",
+      "closing": "Assess the pattern, the history and the safety.",
+      "keywords": [
+        "assessment",
+        "interview",
+        "safety"
+      ]
+    },
+    {
+      "title": "How to Help Couples Set Relationship Goals.",
+      "hook": "How do couples set goals?",
+      "speaker": "A counseling student",
+      "problem": "Each partner wants something different. How do we agree on goals?",
+      "lesson": [
+        "Ask each partner what would be different if therapy helped.",
+        "Find the shared goal beneath the different wishes, such as feeling closer or arguing less.",
+        "Make the goal specific and small enough to act on, and review it.",
+        "Check progress together at each session."
+      ],
+      "action": "Hear both goals, find the overlap, and agree one shared step.",
+      "line": "What is one thing you both want to be different in three months?",
+      "closing": "Find the shared goal under the wishes.",
+      "keywords": [
+        "goals",
+        "shared",
+        "couples"
+      ]
+    },
+    {
+      "title": "What Happens During a Premarital Counseling Session?",
+      "hook": "What happens in premarital counseling?",
+      "speaker": "An engaged couple",
+      "problem": "We are getting married soon. What would a premarital session involve?",
+      "lesson": [
+        "Premarital counseling helps a couple discuss expectations, values, communication, finances, family and future plans.",
+        "It identifies strengths and areas to work on, and teaches practical skills.",
+        "It is educational and collaborative, not a test the couple can fail."
+      ],
+      "action": "Choose a topic you have not discussed and talk it through before the wedding.",
+      "line": "What do you each expect from marriage, and where do those differ?",
+      "closing": "Premarital counseling is preparation, not a test.",
+      "keywords": [
+        "premarital counseling",
+        "expectations",
+        "skills"
+      ]
+    },
+    {
+      "title": "How to Help Couples Rebuild Emotional Intimacy.",
+      "hook": "How do couples rebuild intimacy?",
+      "speaker": "A counselor",
+      "problem": "A couple has stopped sharing feelings. How do I help them reconnect?",
+      "lesson": [
+        "Emotional intimacy is rebuilt through small, repeated moments of honest sharing and responsiveness.",
+        "The therapist helps partners express needs and respond to each other in new ways.",
+        "Old hurts may need to be acknowledged before closeness feels safe.",
+        "The pace should feel safe for both partners."
+      ],
+      "action": "Ask each partner to share one feeling and one need, and respond with curiosity.",
+      "line": "What do you need from me when you feel low?",
+      "closing": "Closeness is rebuilt in small moments.",
+      "keywords": [
+        "intimacy",
+        "responsiveness",
+        "repair"
+      ]
+    },
+    {
+      "title": "Demonstrating a Fair-Fighting Agreement for Couples.",
+      "hook": "What is a fair-fighting agreement?",
+      "speaker": "A counseling student",
+      "problem": "How do I help a couple argue without damaging each other?",
+      "lesson": [
+        "A fair-fighting agreement sets rules: one issue at a time, no insults, no threats, and no bringing up old grievances.",
+        "Partners take turns, stay on the topic, and take a break if either is overwhelmed.",
+        "They agree to repair afterwards."
+      ],
+      "action": "Agree the rules in a calm moment, write them down, and use them next time.",
+      "line": "One issue, no insults, and we can pause if either of us needs to.",
+      "closing": "Set the rules before the argument.",
+      "keywords": [
+        "fair fighting",
+        "rules",
+        "repair"
+      ]
+    }
+  ]
+}

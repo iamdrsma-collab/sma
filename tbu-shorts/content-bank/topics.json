@@ -1,0 +1,687 @@
+{
+  "institution": "TRIUNE BIBLICAL UNIVERSITY GLOBAL EXTENSION, USA",
+  "shortName": "TBU-GE USA",
+  "website": "https://www.tbuglobalextensionusa.com",
+  "document": "400 YouTube Shorts Ideas",
+  "academicYear": "2026/2027",
+  "videoFormat": {
+    "aspectRatio": "9:16 vertical",
+    "length": "30–60 seconds",
+    "presentation": "Practical demonstrations",
+    "branding": "TBU-GE USA"
+  },
+  "programmes": [
+    {
+      "id": "CAC",
+      "name": "Master's in Children and Adolescent Counseling",
+      "seriesIdentity": "Understanding Children, Adolescents and Their Behaviour.",
+      "focus": "The videos should demonstrate child development, childhood behaviour, adolescent psychology, counseling skills, school-related challenges and family interactions.",
+      "sections": [
+        {
+          "code": "A",
+          "title": "Understanding children's behaviour",
+          "topics": [
+            "Why Does a Child Suddenly Become Aggressive?",
+            "Five Reasons Children Refuse to Listen.",
+            "What Is Your Child Trying to Communicate Through Crying?",
+            "Why Some Children Prefer Playing Alone.",
+            "Understanding Attention-Seeking Behaviour in Children.",
+            "Why Children Tell Lies: What Parents Should Understand.",
+            "What Causes Sudden Changes in a Child's Behaviour?",
+            "Why Some Children Are Afraid of Making Mistakes.",
+            "Understanding Childhood Tantrums: What Should Parents Do?",
+            "Is Your Child Stubborn or Struggling to Express Emotions?"
+          ]
+        },
+        {
+          "code": "B",
+          "title": "Adolescent psychology",
+          "topics": [
+            "Why Teenagers Suddenly Become Secretive.",
+            "Understanding the Teenage Identity Crisis.",
+            "Why Teenagers Want More Independence.",
+            "Five Emotional Changes During Adolescence.",
+            "Why Teenagers Sometimes Reject Parental Advice.",
+            "Understanding Peer Pressure Among Adolescents.",
+            "Why Teenagers Compare Themselves With Others.",
+            "Social Media and Teenage Self-Esteem.",
+            "Why Some Teenagers Withdraw From Friends.",
+            "How to Communicate With a Difficult Teenager."
+          ]
+        },
+        {
+          "code": "C",
+          "title": "Childhood emotional development",
+          "topics": [
+            "How Children Learn to Manage Their Emotions.",
+            "Teaching Children How to Express Anger.",
+            "What Is Emotional Regulation in Children?",
+            "Why Emotional Security Matters in Childhood.",
+            "How to Help a Child Who Is Constantly Worried.",
+            "Understanding Childhood Separation Anxiety.",
+            "Five Signs a Child May Be Experiencing Emotional Distress.",
+            "How to Teach Children Empathy.",
+            "Why Children Need Emotional Validation.",
+            "Helping Children Develop Healthy Self-Esteem."
+          ]
+        },
+        {
+          "code": "D",
+          "title": "Practical counseling demonstrations",
+          "topics": [
+            "How a Child Counselor Begins a First Session.",
+            "Demonstrating a Child-Friendly Counseling Conversation.",
+            "How to Use Drawing in Child Counseling.",
+            "What Is Play Therapy? A Practical Demonstration.",
+            "How to Build Trust With a Withdrawn Child.",
+            "Three Questions to Ask an Upset Child.",
+            "How to Counsel a Child Who Refuses to Talk.",
+            "Demonstrating an Emotion Identification Exercise.",
+            "How to Use Storytelling During Child Counseling.",
+            "How a Counselor Handles a Child's Emotional Outburst."
+          ]
+        },
+        {
+          "code": "E",
+          "title": "School and social challenges",
+          "topics": [
+            "Why Some Children Hate Going to School.",
+            "Understanding Bullying Among Schoolchildren.",
+            "How to Recognise the Emotional Effects of Bullying.",
+            "Helping a Child Who Has No Friends.",
+            "Why Some Children Fear Classroom Participation.",
+            "Understanding Examination Anxiety in Children.",
+            "How Teachers Can Recognise Emotional Distress.",
+            "The Psychological Impact of School Rejection.",
+            "How to Help Children Adjust to a New School.",
+            "Five Ways to Build a Child's Social Confidence."
+          ]
+        },
+        {
+          "code": "F",
+          "title": "Parenting and family relationships",
+          "topics": [
+            "How Parental Arguments Affect Children.",
+            "What Children Experience During Parental Separation.",
+            "How to Talk to Children About Divorce.",
+            "Why Children Need Consistent Boundaries.",
+            "The Difference Between Discipline and Punishment.",
+            "How Parents Can Respond to Childhood Anger.",
+            "Why Comparing Siblings Can Be Harmful.",
+            "Understanding Sibling Rivalry.",
+            "How to Rebuild Trust After Shouting at Your Child.",
+            "Five Parenting Habits That Support Emotional Development."
+          ]
+        },
+        {
+          "code": "G",
+          "title": "Child protection and developmental concerns",
+          "topics": [
+            "Recognising Possible Signs of Childhood Trauma.",
+            "What Is Childhood Neglect?",
+            "How Childhood Experiences Can Affect Adult Behaviour.",
+            "Recognising Possible Developmental Delays.",
+            "What Is Neurodiversity in Children?",
+            "Understanding Attention-Deficit/Hyperactivity Disorder (ADHD).",
+            "Autism: Understanding Different Communication Needs.",
+            "How to Respond When a Child Discloses Abuse.",
+            "Why Child Safeguarding Matters in Counseling.",
+            "When Should a Child Be Referred to a Specialist?"
+          ]
+        },
+        {
+          "code": "H",
+          "title": "Advanced professional knowledge",
+          "topics": [
+            "What Is Attachment Theory?",
+            "Secure vs. Insecure Attachment in Children.",
+            "Understanding Piaget's Stages of Cognitive Development.",
+            "Erikson's Theory of Psychosocial Development Explained.",
+            "What Is Behavioural Observation in Child Counseling?",
+            "How to Conduct a Child Development Assessment.",
+            "Understanding Family Systems in Child Behaviour.",
+            "What Is Cognitive Behavioural Therapy for Children?",
+            "How to Set Counseling Goals for Adolescents.",
+            "Ethical Boundaries in Child and Adolescent Counseling."
+          ]
+        },
+        {
+          "code": "I",
+          "title": "Real-life case illustrations",
+          "topics": [
+            "A Child Who Suddenly Stops Talking at School.",
+            "A Teenager Who Refuses to Leave Their Bedroom.",
+            "A Child Who Becomes Aggressive After a New Sibling Arrives.",
+            "A Teenager Who Is Constantly Afraid of Rejection.",
+            "A Child Who Cries Every Morning Before School.",
+            "A Teenager Who Has Lost Interest in Favourite Activities.",
+            "A Child Who Constantly Seeks Approval.",
+            "A Teenager Experiencing Friendship Breakdown.",
+            "A Child Who Is Afraid of Sleeping Alone.",
+            "How a Counselor Approaches a Child With Low Self-Confidence."
+          ]
+        },
+        {
+          "code": "J",
+          "title": "Academic and university awareness",
+          "topics": [
+            "What Does a Child and Adolescent Counselor Actually Do?",
+            "Five Skills Every Child Counselor Should Develop.",
+            "Child Counseling vs. Adult Counseling: What's the Difference?",
+            "Why Study Children's Developmental Psychology?",
+            "What Happens During a Child Counseling Assessment?",
+            "Can Teachers Benefit From Studying Child Counseling?",
+            "Five Career Areas in Child and Adolescent Counseling.",
+            "Why Play Therapy Is Important in Child Counseling.",
+            "A Day in the Life of a Child and Adolescent Counselor.",
+            "Why Study for a Master's in Children and Adolescent Counseling at TBU-GE USA?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CP",
+      "name": "Master's in Counseling Psychology",
+      "seriesIdentity": "The Psychology Behind Human Behaviour.",
+      "focus": "This programme should focus on human behaviour, psychological theories, counseling methods, personality, emotional challenges, relationships, decision-making and professional practice.",
+      "sections": [
+        {
+          "code": "A",
+          "title": "Understanding human behaviour",
+          "topics": [
+            "Why Do People Behave Differently Under Pressure?",
+            "What Makes Human Behaviour So Complex?",
+            "Why Do Some People Overthink Everything?",
+            "Why Do People Sometimes Sabotage Their Own Success?",
+            "Understanding the Psychology of Habit Formation.",
+            "Why Do We Repeat the Same Mistakes?",
+            "The Psychology of Human Motivation.",
+            "Why Do People Fear Rejection?",
+            "How Childhood Experiences Influence Adult Behaviour.",
+            "Understanding the Psychology of Decision-Making."
+          ]
+        },
+        {
+          "code": "B",
+          "title": "Personality and individual differences",
+          "topics": [
+            "What Is Personality Psychology?",
+            "Introverts vs. Extroverts: Understanding the Difference.",
+            "Why Are Some People More Emotionally Sensitive?",
+            "Can Personality Change Over Time?",
+            "Understanding the Big Five Personality Traits.",
+            "Why Do People React Differently to Criticism?",
+            "The Psychology of Confidence.",
+            "Understanding Perfectionism.",
+            "Why Some People Avoid Social Situations.",
+            "How Personality Influences Relationships."
+          ]
+        },
+        {
+          "code": "C",
+          "title": "Emotions and emotional intelligence",
+          "topics": [
+            "What Is Emotional Intelligence?",
+            "Five Signs of Strong Emotional Intelligence.",
+            "How to Recognise Your Emotional Triggers.",
+            "Why Do People Struggle to Express Their Feelings?",
+            "Understanding Emotional Awareness.",
+            "How to Respond Instead of React.",
+            "The Psychology of Anger.",
+            "Why Emotional Validation Matters.",
+            "How to Develop Better Emotional Control.",
+            "The Difference Between Suppressing and Regulating Emotions."
+          ]
+        },
+        {
+          "code": "D",
+          "title": "Counseling skills demonstrations",
+          "topics": [
+            "How to Begin a Professional Counseling Session.",
+            "What Is Active Listening?",
+            "Demonstrating the Power of Open-Ended Questions.",
+            "How to Respond to a Client Who Is Crying.",
+            "What Should a Counselor Do When a Client Remains Silent?",
+            "Demonstrating Empathetic Communication.",
+            "How to Build a Therapeutic Relationship.",
+            "The Difference Between Sympathy and Empathy.",
+            "How to Summarise a Client's Story.",
+            "Five Mistakes Beginner Counselors Should Avoid."
+          ]
+        },
+        {
+          "code": "E",
+          "title": "Psychological theories",
+          "topics": [
+            "Freud's Psychoanalytic Theory Explained in 60 Seconds.",
+            "Carl Rogers and Person-Centred Counseling.",
+            "What Is Cognitive Behavioural Therapy?",
+            "Understanding Maslow's Hierarchy of Needs.",
+            "Albert Bandura's Social Learning Theory.",
+            "What Is Attachment Theory in Adult Relationships?",
+            "Understanding Behaviourism.",
+            "Erikson's Eight Stages of Psychosocial Development.",
+            "What Is Humanistic Psychology?",
+            "How Psychological Theories Help Counselors Understand Clients."
+          ]
+        },
+        {
+          "code": "F",
+          "title": "Everyday psychological challenges",
+          "topics": [
+            "Why Do People Experience Social Anxiety?",
+            "Understanding the Psychology of Loneliness.",
+            "Why Do Some People Struggle With Self-Worth?",
+            "What Is Imposter Syndrome?",
+            "Understanding Procrastination From a Psychological Perspective.",
+            "Why Do People Find It Difficult to Forgive?",
+            "The Psychology of Fear.",
+            "How Stress Influences Human Behaviour.",
+            "Understanding Grief and Bereavement.",
+            "Why Do People Sometimes Feel Emotionally Exhausted?"
+          ]
+        },
+        {
+          "code": "G",
+          "title": "Practical therapeutic interventions",
+          "topics": [
+            "What Happens During Cognitive Behavioural Therapy?",
+            "How to Identify Negative Thought Patterns.",
+            "Demonstrating a Thought Record Exercise.",
+            "What Is Solution-Focused Brief Therapy?",
+            "How to Use Goal Setting in Counseling.",
+            "What Is Motivational Interviewing?",
+            "How to Help a Client Explore Personal Strengths.",
+            "Understanding Behavioural Activation.",
+            "What Is Mindfulness-Based Counseling?",
+            "How to Measure Progress in Counseling."
+          ]
+        },
+        {
+          "code": "H",
+          "title": "Professional ethics and assessment",
+          "topics": [
+            "Why Confidentiality Is Important in Counseling.",
+            "What Are the Limits of Client Confidentiality?",
+            "What Is Informed Consent?",
+            "How to Maintain Professional Boundaries.",
+            "What Is a Psychological Assessment?",
+            "Counseling Psychology vs. Clinical Psychology.",
+            "Why Counselors Must Avoid Labelling Clients.",
+            "Understanding Cultural Competence in Counseling.",
+            "How to Recognise When a Client Needs Referral.",
+            "Why Evidence-Based Practice Matters."
+          ]
+        },
+        {
+          "code": "I",
+          "title": "Real-life case illustrations",
+          "topics": [
+            "A Client Who Cannot Make Important Decisions.",
+            "A University Student Experiencing Examination Stress.",
+            "A Client Who Constantly Blames Themselves.",
+            "A Person Who Cannot Accept Constructive Criticism.",
+            "A Client Who Feels Unworthy of Success.",
+            "A Person Who Struggles to Maintain Friendships.",
+            "A Client Who Experiences Persistent Worry.",
+            "A Professional Who Is Experiencing Workplace Burnout.",
+            "A Client Who Has Lost Motivation.",
+            "How a Counselor Helps Someone Develop Self-Awareness."
+          ]
+        },
+        {
+          "code": "J",
+          "title": "Academic and university awareness",
+          "topics": [
+            "What Does a Counseling Psychologist Actually Do?",
+            "Five Qualities of an Effective Counseling Psychologist.",
+            "Why Is Psychological Theory Important in Counseling?",
+            "How Do Counseling Psychologists Help Communities?",
+            "Five Areas of Specialisation in Counseling Psychology.",
+            "What Makes a Good Counseling Researcher?",
+            "Why Counseling Psychology Is Relevant in Modern Society.",
+            "What Can You Learn in a Master's in Counseling Psychology?",
+            "The Difference Between a Counseling Student and a Professional Counselor.",
+            "Why Study Counseling Psychology at TBU-GE USA?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "MHC",
+      "name": "Master's in Mental Health Counseling",
+      "seriesIdentity": "Mental Health Explained: Awareness, Understanding and Recovery.",
+      "focus": "This series should concentrate on mental health literacy, psychological distress, emotional well-being, assessment, counseling interventions, crisis response, recovery and professional ethics.",
+      "sections": [
+        {
+          "code": "A",
+          "title": "Mental health awareness",
+          "topics": [
+            "What Does Mental Health Really Mean?",
+            "Mental Health vs. Mental Illness: What's the Difference?",
+            "Five Common Misconceptions About Mental Health.",
+            "Why Mental Health Is Just as Important as Physical Health.",
+            "Can Someone Appear Happy While Struggling Emotionally?",
+            "Understanding Emotional and Psychological Well-Being.",
+            "Why People Sometimes Hide Their Mental Health Struggles.",
+            "Five Signs Someone May Need Emotional Support.",
+            "Why Mental Health Conversations Should Not Be Stigmatised.",
+            "When Should Someone Consider Speaking to a Mental Health Professional?"
+          ]
+        },
+        {
+          "code": "B",
+          "title": "Anxiety and stress",
+          "topics": [
+            "What Happens to Your Body During Anxiety?",
+            "Understanding Generalised Anxiety Disorder.",
+            "Why Do Some People Experience Panic Attacks?",
+            "Panic Attack vs. Anxiety Attack: Understanding the Difference.",
+            "Five Everyday Activities That Can Increase Stress.",
+            "What Is Social Anxiety Disorder?",
+            "Why Do Some People Fear Leaving Their Homes?",
+            "Understanding Health Anxiety.",
+            "How Does Chronic Stress Affect the Brain?",
+            "Demonstrating a Simple Grounding Exercise."
+          ]
+        },
+        {
+          "code": "C",
+          "title": "Depression and mood disorders",
+          "topics": [
+            "What Is Depression? Beyond Feeling Sad.",
+            "Five Possible Warning Signs of Depression.",
+            "Can Someone Experience Depression Without Crying?",
+            "Understanding Persistent Depressive Disorder.",
+            "What Is Bipolar Disorder?",
+            "Bipolar Disorder vs. Ordinary Mood Changes.",
+            "Why Depression Can Affect Sleep and Appetite.",
+            "Understanding Seasonal Affective Disorder.",
+            "Why Telling Someone With Depression to Cheer Up Is Unhelpful.",
+            "How Mental Health Counselors Support People Experiencing Depression."
+          ]
+        },
+        {
+          "code": "D",
+          "title": "Trauma and psychological recovery",
+          "topics": [
+            "What Is Psychological Trauma?",
+            "How Traumatic Experiences Can Affect the Brain.",
+            "Understanding Post-Traumatic Stress Disorder (PTSD).",
+            "What Are Trauma Triggers?",
+            "Why Some People Avoid Talking About Painful Experiences.",
+            "Understanding Emotional Flashbacks.",
+            "What Is Trauma-Informed Counseling?",
+            "Why Safety Matters in Trauma Counseling.",
+            "How to Respond to Someone Experiencing Emotional Distress.",
+            "What Does Psychological Recovery Look Like?"
+          ]
+        },
+        {
+          "code": "E",
+          "title": "Mental health counseling techniques",
+          "topics": [
+            "How to Conduct an Initial Mental Health Counseling Session.",
+            "What Is a Mental Status Examination?",
+            "Demonstrating a Mental Health Screening Conversation.",
+            "How Counselors Assess Emotional Distress.",
+            "What Is a Suicide Risk Assessment?",
+            "How to Respond to a Client Expressing Hopelessness.",
+            "Understanding Safety Planning in Mental Health Counseling.",
+            "What Is Cognitive Behavioural Therapy?",
+            "How to Use Grounding Techniques in Counseling.",
+            "Why Therapeutic Rapport Matters in Mental Health Treatment."
+          ]
+        },
+        {
+          "code": "F",
+          "title": "Everyday mental wellness",
+          "topics": [
+            "Five Habits That Support Psychological Well-Being.",
+            "Why Sleep Matters for Mental Health.",
+            "How Physical Activity Supports Emotional Well-Being.",
+            "The Psychology of Loneliness.",
+            "Understanding Emotional Exhaustion.",
+            "How to Establish Healthy Personal Boundaries.",
+            "Why Rest Is Important for Psychological Health.",
+            "Understanding Workplace Burnout.",
+            "How to Manage Daily Emotional Overload.",
+            "The Relationship Between Self-Care and Mental Wellness."
+          ]
+        },
+        {
+          "code": "G",
+          "title": "Serious mental health conditions and specialist awareness",
+          "topics": [
+            "Understanding Obsessive-Compulsive Disorder (OCD).",
+            "What Is Schizophrenia?",
+            "Understanding Eating Disorders.",
+            "What Is a Phobia?",
+            "Understanding Substance Use Disorders.",
+            "What Is Dissociation?",
+            "Understanding Personality Disorders.",
+            "What Is Attention-Deficit/Hyperactivity Disorder in Adults?",
+            "Recognising Possible Signs of a Mental Health Crisis.",
+            "Why Some Mental Health Conditions Require Specialist Referral."
+          ]
+        },
+        {
+          "code": "H",
+          "title": "Crisis intervention and professional responsibilities",
+          "topics": [
+            "What Should You Do When Someone Talks About Suicide?",
+            "Five Things You Should Never Say to Someone in Crisis.",
+            "What Is Psychological First Aid?",
+            "How to Support Someone Experiencing a Panic Attack.",
+            "Understanding Crisis Intervention Counseling.",
+            "What Is a Mental Health Safety Plan?",
+            "When Does a Counselor Need to Break Confidentiality?",
+            "Understanding Mandatory Reporting Responsibilities.",
+            "How to Recognise Professional Counseling Boundaries.",
+            "Why Mental Health Counselors Must Avoid Making Unsupported Diagnoses."
+          ]
+        },
+        {
+          "code": "I",
+          "title": "Real-life professional case illustrations",
+          "topics": [
+            "A University Student Experiencing Severe Examination Anxiety.",
+            "A Mother Experiencing Emotional Exhaustion After Childbirth.",
+            "A Worker Experiencing Workplace Burnout.",
+            "A Client Who Has Lost Interest in Everyday Activities.",
+            "A Person Experiencing Anxiety in Public Places.",
+            "A Client Who Cannot Sleep Because of Persistent Worry.",
+            "A Person Struggling With Grief After Losing a Loved One.",
+            "A Client Who Feels Overwhelmed by Financial Pressure.",
+            "A Person Experiencing Emotional Distress After a Major Life Change.",
+            "How a Mental Health Counselor Develops an Individual Support Plan."
+          ]
+        },
+        {
+          "code": "J",
+          "title": "Academic and university awareness",
+          "topics": [
+            "What Does a Mental Health Counselor Actually Do?",
+            "Mental Health Counselor vs. Psychiatrist: Understanding Their Roles.",
+            "Five Professional Skills Every Mental Health Counselor Needs.",
+            "What Is Evidence-Based Mental Health Practice?",
+            "How Mental Health Counseling Helps Communities.",
+            "What Do Students Study in a Master's in Mental Health Counseling?",
+            "Five Career Opportunities in Mental Health Counseling.",
+            "Why Mental Health Assessment Is Important.",
+            "A Day in the Life of a Mental Health Counselor.",
+            "Why Study for a Master's in Mental Health Counseling at TBU-GE USA?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "MFT",
+      "name": "Master's in Marriage and Family Therapy",
+      "seriesIdentity": "Understanding Relationships, Marriage and Family Dynamics.",
+      "focus": "This programme offers particularly strong opportunities for dramatic demonstrations, role-playing, relationship scenarios, communication exercises and practical therapy simulations.",
+      "sections": [
+        {
+          "code": "A",
+          "title": "Marriage and relationship psychology",
+          "topics": [
+            "Why Do Couples Stop Communicating?",
+            "Five Signs a Marriage Needs Better Communication.",
+            "Why Do Small Arguments Become Big Relationship Problems?",
+            "Understanding Emotional Intimacy in Marriage.",
+            "What Makes a Healthy Marriage?",
+            "Why Do Couples Sometimes Feel Like Strangers?",
+            "Understanding Trust in Romantic Relationships.",
+            "Why Appreciation Matters in Marriage.",
+            "What Happens When Couples Stop Listening to Each Other?",
+            "The Difference Between Love and Emotional Compatibility."
+          ]
+        },
+        {
+          "code": "B",
+          "title": "Communication and conflict resolution",
+          "topics": [
+            "How to Disagree Without Destroying Your Relationship.",
+            "Demonstrating the Right Way to Apologise to Your Spouse.",
+            "Five Communication Mistakes Married Couples Make.",
+            "What Is Active Listening in Marriage?",
+            "Why Couples Need to Understand Each Other's Love Languages.",
+            "How to Handle Repeated Arguments.",
+            "The Psychology of Defensive Communication.",
+            "How to Express Disappointment Without Insulting Your Partner.",
+            "What Is Healthy Conflict Resolution?",
+            "Three Questions Couples Should Ask Each Other Every Week."
+          ]
+        },
+        {
+          "code": "C",
+          "title": "Marriage challenges",
+          "topics": [
+            "Why Do Some Marriages Experience Emotional Distance?",
+            "Understanding Financial Disagreements in Marriage.",
+            "How Parenting Responsibilities Can Affect Marriage.",
+            "What Happens When One Partner Feels Unappreciated?",
+            "Understanding Jealousy in Relationships.",
+            "How Infidelity Affects Marital Trust.",
+            "Can a Marriage Recover After Betrayal?",
+            "Why Some Couples Avoid Difficult Conversations.",
+            "Understanding Emotional Neglect in Marriage.",
+            "When Should Couples Consider Marriage Counseling?"
+          ]
+        },
+        {
+          "code": "D",
+          "title": "Family relationships and parenting",
+          "topics": [
+            "How Family Relationships Influence Children's Behaviour.",
+            "Understanding Family Roles and Responsibilities.",
+            "Why Family Boundaries Matter.",
+            "What Is a Dysfunctional Family System?",
+            "How Parental Conflict Affects Children.",
+            "Understanding Sibling Rivalry From a Family Therapy Perspective.",
+            "How to Improve Parent-Teenager Communication.",
+            "Why Family Meetings Can Improve Relationships.",
+            "How to Manage Conflicts Between In-Laws.",
+            "Understanding the Emotional Needs of Different Family Members."
+          ]
+        },
+        {
+          "code": "E",
+          "title": "Practical marriage counseling demonstrations",
+          "topics": [
+            "How a Marriage Therapist Begins a Couples Session.",
+            "Demonstrating a Couples Communication Exercise.",
+            "How to Help Couples Identify Their Main Conflict.",
+            "A Practical Demonstration of Reflective Listening.",
+            "How a Therapist Handles a Couple Who Keep Interrupting Each Other.",
+            "Demonstrating a Relationship Assessment Interview.",
+            "How to Help Couples Set Relationship Goals.",
+            "What Happens During a Premarital Counseling Session?",
+            "How to Help Couples Rebuild Emotional Intimacy.",
+            "Demonstrating a Fair-Fighting Agreement for Couples."
+          ]
+        },
+        {
+          "code": "F",
+          "title": "Family therapy techniques",
+          "topics": [
+            "What Is Family Systems Therapy?",
+            "Understanding the Genogram: A Family Therapy Tool.",
+            "How to Draw a Three-Generation Family Genogram.",
+            "What Is Structural Family Therapy?",
+            "Understanding Family Roles Through a Practical Example.",
+            "What Is Strategic Family Therapy?",
+            "How Family Therapists Identify Repeated Patterns.",
+            "What Is Family Sculpting in Therapy?",
+            "How to Conduct a Family Therapy Session.",
+            "Why Every Family Member Deserves to Be Heard."
+          ]
+        },
+        {
+          "code": "G",
+          "title": "Premarital and marital education",
+          "topics": [
+            "Five Questions Every Couple Should Discuss Before Marriage.",
+            "Why Couples Should Discuss Finances Before Marriage.",
+            "Understanding Expectations Before Marriage.",
+            "How to Discuss Children Before Getting Married.",
+            "Why Premarital Counseling Is Important.",
+            "What Couples Should Know About Emotional Compatibility.",
+            "How to Discuss Household Responsibilities Before Marriage.",
+            "Understanding Personal Boundaries Before Marriage.",
+            "Five Topics Couples Should Never Ignore Before Marriage.",
+            "How to Prepare for the Transition Into Married Life."
+          ]
+        },
+        {
+          "code": "H",
+          "title": "Separation, divorce and family transitions",
+          "topics": [
+            "How Separation Affects Family Relationships.",
+            "What Children Need During Parental Divorce.",
+            "How to Discuss Divorce With Children.",
+            "Understanding Co-Parenting After Divorce.",
+            "Why Former Partners Need Healthy Communication Boundaries.",
+            "How Remarriage Changes Family Dynamics.",
+            "Understanding Step-Family Relationships.",
+            "How to Help Children Adjust to a New Family Structure.",
+            "When Reconciliation May Not Be Safe or Appropriate.",
+            "The Role of Family Therapy During Major Family Transitions."
+          ]
+        },
+        {
+          "code": "I",
+          "title": "Real-life therapy case illustrations",
+          "topics": [
+            "A Couple Who Argue About Money Every Week.",
+            "A Husband and Wife Who Have Stopped Communicating.",
+            "A Couple Experiencing Trust Issues After Infidelity.",
+            "Parents Who Cannot Agree on How to Discipline Their Children.",
+            "A Family Experiencing Conflict Between Two Generations.",
+            "A Newly Married Couple Struggling With Expectations.",
+            "A Couple Who Feel Emotionally Disconnected.",
+            "A Parent Who Feels Rejected by a Teenage Child.",
+            "A Blended Family Struggling to Adjust.",
+            "How a Marriage Therapist Helps a Couple Identify Repeated Conflict Patterns."
+          ]
+        },
+        {
+          "code": "J",
+          "title": "Academic and university awareness",
+          "topics": [
+            "What Does a Marriage and Family Therapist Actually Do?",
+            "Marriage Counseling vs. Family Therapy: What's the Difference?",
+            "Five Skills Every Marriage and Family Therapist Should Develop.",
+            "Why Family Systems Theory Is Important.",
+            "What Happens During a Professional Couples Assessment?",
+            "Five Career Opportunities in Marriage and Family Therapy.",
+            "Why Family Therapy Is Important in Modern Society.",
+            "What Do Students Study in a Master's in Marriage and Family Therapy?",
+            "A Day in the Life of a Marriage and Family Therapist.",
+            "Why Study for a Master's in Marriage and Family Therapy at TBU-GE USA?"
+          ]
+        }
+      ]
+    }
+  ]
+}

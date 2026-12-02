@@ -1,0 +1,993 @@
+{
+  "programmeId": "CP",
+  "topics": [
+    {
+      "title": "Why Do People Behave Differently Under Pressure?",
+      "hook": "Why do people react differently under pressure?",
+      "speaker": "A manager",
+      "problem": "Two people get the same deadline. One thrives and the other freezes. Why?",
+      "lesson": [
+        "Stress responses vary with temperament, past experience, skills and the meaning a person gives the situation.",
+        "Pressure can sharpen focus for some and overwhelm thinking for others.",
+        "A person's response can change with support, practice and rest."
+      ],
+      "action": "Ask what the pressure means to the person, then match support to their response.",
+      "line": "What part of this feels hardest for you right now?",
+      "closing": "Pressure reveals patterns. It does not fix them.",
+      "keywords": [
+        "stress",
+        "appraisal",
+        "individual differences"
+      ]
+    },
+    {
+      "title": "What Makes Human Behaviour So Complex?",
+      "hook": "Why is human behaviour so hard to predict?",
+      "speaker": "A counseling student",
+      "problem": "I can explain a client's behaviour on paper, but real people keep surprising me.",
+      "lesson": [
+        "Behaviour arises from biology, thoughts, emotions, relationships, culture and context.",
+        "The same behaviour can have different causes in different people.",
+        "Good understanding holds several explanations lightly and tests them.",
+        "Behaviour also changes with circumstances, so a pattern in one setting may not appear in another."
+      ],
+      "action": "Ask what the behaviour does for the person, and what it costs them.",
+      "line": "What does this habit do for you, and what does it cost?",
+      "closing": "Stay curious. Resist single explanations.",
+      "keywords": [
+        "complexity",
+        "context",
+        "curiosity"
+      ]
+    },
+    {
+      "title": "Why Do Some People Overthink Everything?",
+      "hook": "Why do some people overthink everything?",
+      "speaker": "A client",
+      "problem": "I replay every conversation and decision for hours. I can't switch my mind off.",
+      "lesson": [
+        "Overthinking is often an attempt to control uncertainty or prevent a feared outcome.",
+        "It can feel like problem-solving, but it rarely leads to action.",
+        "Worry and rumination are different: worry is about the future, rumination about the past."
+      ],
+      "action": "Name it as thinking, not solving, and move to one small action.",
+      "line": "You've thought it through. What's one step you can take today?",
+      "closing": "Thinking is not the same as solving.",
+      "keywords": [
+        "overthinking",
+        "worry",
+        "rumination"
+      ]
+    },
+    {
+      "title": "Why Do People Sometimes Sabotage Their Own Success?",
+      "hook": "Why do people sabotage their own success?",
+      "speaker": "A client",
+      "problem": "Every time things go well, I find a way to ruin it. I don't understand myself.",
+      "lesson": [
+        "Self-sabotage can protect a person from feared failure, judgment or the pressure of higher expectations.",
+        "It may also be a way to stay loyal to a familiar identity.",
+        "The pattern is learned, so it can be unlearned."
+      ],
+      "action": "Spot the moment you pull back, name the fear, and take one small step instead.",
+      "line": "What are you afraid will happen if this goes well?",
+      "closing": "The pattern protected you once. It can change.",
+      "keywords": [
+        "self-sabotage",
+        "fear of failure",
+        "patterns"
+      ]
+    },
+    {
+      "title": "Understanding the Psychology of Habit Formation.",
+      "hook": "How do habits actually form?",
+      "speaker": "A student",
+      "problem": "I try to build good habits, but they fall apart after a week.",
+      "lesson": [
+        "A habit has a cue, a routine and a reward, repeated in a stable context.",
+        "Repetition moves the behaviour from effortful to automatic.",
+        "Missing a day does not ruin a habit; returning quickly matters more.",
+        "Changing the cue is often easier than changing the routine."
+      ],
+      "action": "Keep the cue the same, make the routine small, and reward it immediately.",
+      "line": "After I make my tea, I will write for five minutes.",
+      "closing": "Make it small, then make it repeat.",
+      "keywords": [
+        "habits",
+        "cue",
+        "routine"
+      ]
+    },
+    {
+      "title": "Why Do We Repeat the Same Mistakes?",
+      "hook": "Why do we repeat the same mistakes?",
+      "speaker": "A client",
+      "problem": "I keep choosing the same kind of partner and ending up hurt the same way.",
+      "lesson": [
+        "Familiar patterns feel safe, even when they are painful.",
+        "Repeating a mistake can be an attempt to master an earlier unresolved experience.",
+        "The pattern is not a character flaw; it is a learned expectation.",
+        "The pattern often repeats until it is noticed and understood."
+      ],
+      "action": "Name the pattern, look for its origin, and practise one different response.",
+      "line": "What did you hope would be different this time?",
+      "closing": "Awareness is the first interruption of a pattern.",
+      "keywords": [
+        "repetition",
+        "patterns",
+        "awareness"
+      ]
+    },
+    {
+      "title": "The Psychology of Human Motivation.",
+      "hook": "What really motivates people?",
+      "speaker": "A manager",
+      "problem": "My team ignores the bonus scheme. What actually drives people?",
+      "lesson": [
+        "Motivation includes basic needs, emotions, values, goals and beliefs about what is possible.",
+        "External rewards can help, but they rarely sustain effort on their own.",
+        "People act when the goal matters to them and they believe they can reach it."
+      ],
+      "action": "Connect the task to a value the person holds and make the first step achievable.",
+      "line": "Why does this matter to you, and what would a good first step be?",
+      "closing": "Meaning moves people more than pressure.",
+      "keywords": [
+        "motivation",
+        "values",
+        "self-efficacy"
+      ]
+    },
+    {
+      "title": "Why Do People Fear Rejection?",
+      "hook": "Why do people fear rejection so much?",
+      "speaker": "A client",
+      "problem": "I avoid applying for things because I'm sure they'll reject me.",
+      "lesson": [
+        "Humans depend on belonging, so rejection can feel like a threat to safety.",
+        "Past rejection or criticism can make the expectation stronger.",
+        "Avoiding the risk keeps the fear intact.",
+        "A fear of rejection can shrink a person's world, even when the risk is small."
+      ],
+      "action": "Test the prediction in small ways and record what actually happens.",
+      "line": "What would you do if you knew rejection would not define you?",
+      "closing": "Rejection is a moment, not a verdict.",
+      "keywords": [
+        "rejection",
+        "belonging",
+        "avoidance"
+      ]
+    },
+    {
+      "title": "How Childhood Experiences Influence Adult Behaviour.",
+      "hook": "How does childhood shape adult behaviour?",
+      "speaker": "A client",
+      "problem": "I react like a child whenever someone criticises me. Why?",
+      "lesson": [
+        "Early relationships teach people what to expect from others and how to cope with stress.",
+        "Those expectations can continue into adulthood without being noticed.",
+        "Understanding the origin makes change possible.",
+        "The reactions that protected a child can become a problem for the adult they become."
+      ],
+      "action": "Notice the reaction, trace it to its origin, and practise a current response.",
+      "line": "How old do you feel in that moment?",
+      "closing": "The past explains it. The present can change it.",
+      "keywords": [
+        "childhood",
+        "expectations",
+        "change"
+      ]
+    },
+    {
+      "title": "Understanding the Psychology of Decision-Making.",
+      "hook": "How do people actually make decisions?",
+      "speaker": "A student",
+      "problem": "I thought decisions were logical, but I keep choosing with my gut.",
+      "lesson": [
+        "Decisions use both reasoning and emotion; emotion often marks what matters.",
+        "Heuristics save time but can produce systematic errors.",
+        "Decisions improve when you slow down, name the options and check the evidence.",
+        "Too many options can delay a decision as much as too few."
+      ],
+      "action": "Name the options, list the likely consequences, and check your assumptions.",
+      "line": "What would you advise a friend to do in this situation?",
+      "closing": "Slow the decision to see it clearly.",
+      "keywords": [
+        "decision-making",
+        "heuristics",
+        "emotion"
+      ]
+    },
+    {
+      "title": "What Is Personality Psychology?",
+      "hook": "What is personality psychology?",
+      "speaker": "A student",
+      "problem": "What does personality psychology actually study?",
+      "lesson": [
+        "Personality psychology studies the stable patterns of thinking, feeling and behaving that distinguish people.",
+        "It looks at traits, motives, values and how people adapt to situations.",
+        "It describes tendencies, not fixed destinies.",
+        "Personality is studied through interviews, questionnaires and observation, and each method has limits."
+      ],
+      "action": "Observe your own patterns across situations rather than judging a single moment.",
+      "line": "What do I tend to do when I am under pressure?",
+      "closing": "Personality describes tendencies, not destinies.",
+      "keywords": [
+        "personality",
+        "traits",
+        "patterns"
+      ]
+    },
+    {
+      "title": "Introverts vs. Extroverts: Understanding the Difference.",
+      "hook": "What is the real difference between introverts and extroverts?",
+      "speaker": "A manager",
+      "problem": "My quiet team member never speaks in meetings. Is he disengaged?",
+      "lesson": [
+        "Introversion and extroversion describe where people draw energy: solitude or social activity.",
+        "Introverts can be sociable; they usually recover through quiet time.",
+        "Neither style is better; they suit different tasks and environments.",
+        "Most people fall somewhere between the two, and the position can shift with context."
+      ],
+      "action": "Give introverts time to prepare and contribute in writing or in small groups.",
+      "line": "Would you prefer to share your thoughts after the meeting?",
+      "closing": "Different energy, equal value.",
+      "keywords": [
+        "introversion",
+        "extroversion",
+        "energy"
+      ]
+    },
+    {
+      "title": "Why Are Some People More Emotionally Sensitive?",
+      "hook": "Why are some people more emotionally sensitive?",
+      "speaker": "A client",
+      "problem": "Small comments stay with me for days. I wish I could let things go.",
+      "lesson": [
+        "Sensitivity can reflect temperament, past experiences and how much stress a person is carrying.",
+        "Highly sensitive people notice more and process it more deeply.",
+        "Sensitivity is not weakness; it needs skills and boundaries, not shame."
+      ],
+      "action": "Name the feeling, check the evidence, and give yourself time before responding.",
+      "line": "That comment stung. What do I know about what they meant?",
+      "closing": "Sensitivity is a trait to manage, not a flaw.",
+      "keywords": [
+        "sensitivity",
+        "temperament",
+        "boundaries"
+      ]
+    },
+    {
+      "title": "Can Personality Change Over Time?",
+      "hook": "Can your personality actually change?",
+      "speaker": "A client",
+      "problem": "I've always been anxious and shy. Is that just who I am forever?",
+      "lesson": [
+        "Personality is relatively stable, but it is not fixed.",
+        "Life experiences, deliberate habits and therapy can shift traits.",
+        "Change is usually gradual and comes from repeated behaviour.",
+        "Change is more likely when the new behaviour is practised in the situations that matter."
+      ],
+      "action": "Choose one small behaviour and repeat it in the situations where you want to differ.",
+      "line": "Who would you be if you acted as if this were already true?",
+      "closing": "Personality is stable, not frozen.",
+      "keywords": [
+        "personality change",
+        "habits",
+        "growth"
+      ]
+    },
+    {
+      "title": "Understanding the Big Five Personality Traits.",
+      "hook": "What are the Big Five personality traits?",
+      "speaker": "A student",
+      "problem": "Everyone mentions the Big Five. What are they, and what do they predict?",
+      "lesson": [
+        "The Big Five are openness, conscientiousness, extraversion, agreeableness and neuroticism.",
+        "They describe broad tendencies that are fairly stable across adulthood.",
+        "They predict some outcomes, such as job performance, but not a person's worth."
+      ],
+      "action": "Use the traits as a lens for your own habits, not as a box to accept.",
+      "line": "Which of these five sounds most like you, and in which situations?",
+      "closing": "Traits describe tendencies, not worth.",
+      "keywords": [
+        "Big Five",
+        "traits",
+        "stability"
+      ]
+    },
+    {
+      "title": "Why Do People React Differently to Criticism?",
+      "hook": "Why does criticism hit some people so hard?",
+      "speaker": "A client",
+      "problem": "My boss gave me feedback and I've been upset for days.",
+      "lesson": [
+        "Criticism can touch earlier experiences of being judged or rejected.",
+        "The meaning a person gives the feedback matters more than the words.",
+        "A calm response separates the useful part from the emotional sting.",
+        "The same feedback can feel like information to one person and a verdict to another."
+      ],
+      "action": "Pause, summarise the feedback, and ask for one specific example.",
+      "line": "Can you give me an example so I can understand what to change?",
+      "closing": "Take the information. Leave the sting.",
+      "keywords": [
+        "criticism",
+        "feedback",
+        "meaning"
+      ]
+    },
+    {
+      "title": "The Psychology of Confidence.",
+      "hook": "What is confidence, really?",
+      "speaker": "A student",
+      "problem": "I look confident, but inside I feel like a fraud.",
+      "lesson": [
+        "Confidence is a belief that you can cope with a situation, not a guarantee of success.",
+        "It grows from evidence: practice, preparation and small risks taken.",
+        "It can be shaky and still be real.",
+        "Confidence in one area does not automatically transfer to another."
+      ],
+      "action": "Build a record of small tasks done, and review it before the next challenge.",
+      "line": "What have I done before that was harder than this?",
+      "closing": "Confidence follows evidence, not the other way round.",
+      "keywords": [
+        "confidence",
+        "self-efficacy",
+        "evidence"
+      ]
+    },
+    {
+      "title": "Understanding Perfectionism.",
+      "hook": "Is perfectionism really a strength?",
+      "speaker": "A client",
+      "problem": "If I don't do it perfectly, I feel like I've failed completely.",
+      "lesson": [
+        "Perfectionism sets standards so high that they interfere with performance and wellbeing.",
+        "It often hides fear of judgment, failure or loss of control.",
+        "Aiming for excellence is different from demanding perfection.",
+        "Perfectionism can also delay action, because a task never feels ready to start."
+      ],
+      "action": "Set a good-enough standard for low-stakes tasks and practise finishing them.",
+      "line": "What would good enough look like here?",
+      "closing": "Excellence aims. Perfectionism traps.",
+      "keywords": [
+        "perfectionism",
+        "standards",
+        "fear of failure"
+      ]
+    },
+    {
+      "title": "Why Some People Avoid Social Situations.",
+      "hook": "Why do some people avoid social situations?",
+      "speaker": "A client",
+      "problem": "I turn down every invitation, then feel lonely. I don't know why.",
+      "lesson": [
+        "Avoidance often follows fear of being judged, rejected or visibly anxious.",
+        "Each avoided event brings relief, which teaches the brain that the situation is dangerous.",
+        "Gradual, supported exposure rebuilds confidence.",
+        "Avoidance is not laziness; it is usually an attempt to feel safe."
+      ],
+      "action": "Make a ladder of small social steps and climb it one rung at a time.",
+      "line": "I'll stay for twenty minutes, then leave.",
+      "closing": "Avoidance shrinks the world. Small steps widen it.",
+      "keywords": [
+        "avoidance",
+        "social anxiety",
+        "exposure"
+      ]
+    },
+    {
+      "title": "How Personality Influences Relationships.",
+      "hook": "How does personality shape relationships?",
+      "speaker": "A client",
+      "problem": "My partner and I want completely different things from a weekend.",
+      "lesson": [
+        "Personality shapes how people communicate, recharge, handle conflict and show care.",
+        "Differences are normal; the skill is understanding and negotiating them.",
+        "Similarity is not the only route to a good relationship.",
+        "Understanding your own and your partner's patterns makes it easier to give each other space without pulling away."
+      ],
+      "action": "Ask how your partner prefers to recharge and to be supported, then adapt.",
+      "line": "What does a good weekend look like for you?",
+      "closing": "Differences need understanding, not fixing.",
+      "keywords": [
+        "personality",
+        "relationships",
+        "differences"
+      ]
+    },
+    {
+      "title": "What Is Emotional Intelligence?",
+      "hook": "What is emotional intelligence?",
+      "speaker": "A manager",
+      "problem": "Everyone talks about emotional intelligence. What does it actually mean?",
+      "lesson": [
+        "Emotional intelligence is the ability to recognise, understand and manage emotions in yourself and others.",
+        "It includes self-awareness, self-regulation, empathy and relationship skills.",
+        "It can be developed through practice and reflection.",
+        "It does not mean suppressing emotion; it means understanding emotion and choosing how to respond."
+      ],
+      "action": "Name your emotion, pause, and choose your response before you speak.",
+      "line": "I'm feeling frustrated, so let me think before I answer.",
+      "closing": "Emotional intelligence is a skill, not a gift.",
+      "keywords": [
+        "emotional intelligence",
+        "self-awareness",
+        "empathy"
+      ]
+    },
+    {
+      "title": "Five Signs of Strong Emotional Intelligence.",
+      "hook": "What are the signs of emotional intelligence?",
+      "speaker": "A manager",
+      "problem": "How can I tell whether someone has strong emotional intelligence?",
+      "lesson": [
+        "Signs include naming emotions accurately, pausing before reacting, listening with curiosity, and repairing after conflict.",
+        "Emotionally intelligent people also notice others' feelings without taking them personally.",
+        "These behaviours can be learned and strengthened.",
+        "They can also say sorry and change their behaviour after a mistake."
+      ],
+      "action": "Pick one sign and practise it for a week, then review what changed.",
+      "line": "It sounds like that was frustrating for you. Tell me more.",
+      "closing": "Emotional intelligence shows in small moments.",
+      "keywords": [
+        "signs",
+        "self-regulation",
+        "repair"
+      ]
+    },
+    {
+      "title": "How to Recognise Your Emotional Triggers.",
+      "hook": "What are your emotional triggers?",
+      "speaker": "A client",
+      "problem": "Some comments make me react instantly, and I don't know why.",
+      "lesson": [
+        "A trigger is a cue that connects to an earlier painful experience.",
+        "Triggers show up in the body before the thought catches up.",
+        "Noticing the pattern gives you a pause.",
+        "Triggers are personal; what sets one person off may not affect another at all."
+      ],
+      "action": "Track the moment, the body sensation and the story you told yourself.",
+      "line": "My chest tightened. What did I think this meant?",
+      "closing": "Notice the trigger, then choose the response.",
+      "keywords": [
+        "triggers",
+        "body signals",
+        "pause"
+      ]
+    },
+    {
+      "title": "Why Do People Struggle to Express Their Feelings?",
+      "hook": "Why is it hard to say how you feel?",
+      "speaker": "A client",
+      "problem": "When someone asks how I am, I say fine, even when I'm not.",
+      "lesson": [
+        "People may have learned that feelings are unsafe, weak or unwelcome.",
+        "Some families model silence; others model anger.",
+        "A small emotional vocabulary makes precise expression harder.",
+        "Naming a feeling accurately makes it easier to ask for the right support."
+      ],
+      "action": "Start with one feeling word a day and use it in a safe conversation.",
+      "line": "I'm feeling a bit overwhelmed, to be honest.",
+      "closing": "Name the feeling before you share it.",
+      "keywords": [
+        "expression",
+        "vocabulary",
+        "safety"
+      ]
+    },
+    {
+      "title": "Understanding Emotional Awareness.",
+      "hook": "What is emotional awareness?",
+      "speaker": "A student",
+      "problem": "I know I'm upset, but I can't tell what I'm actually feeling.",
+      "lesson": [
+        "Emotional awareness is the ability to notice and name what you feel and why.",
+        "It includes recognising the urge to act and the need underneath.",
+        "Awareness does not mean acting on every feeling.",
+        "A daily check-in can build the habit of noticing."
+      ],
+      "action": "Pause and ask: what am I feeling, how strong is it, and what do I need?",
+      "line": "I'm irritated, about a six out of ten, because I'm tired.",
+      "closing": "Name it to understand it.",
+      "keywords": [
+        "awareness",
+        "naming",
+        "needs"
+      ]
+    },
+    {
+      "title": "How to Respond Instead of React.",
+      "hook": "How do you respond instead of react?",
+      "speaker": "A client",
+      "problem": "I snap at people and regret it afterwards every time.",
+      "lesson": [
+        "A reaction is automatic; a response is chosen.",
+        "Strong emotion narrows attention and speeds up action.",
+        "A pause creates the space to choose.",
+        "A pause can be as short as one slow breath out, or as long as a walk around the block."
+      ],
+      "action": "Use a pause: breathe out slowly, name the feeling, then decide what to say.",
+      "line": "Let me think about that before I answer.",
+      "closing": "The pause is where the choice lives.",
+      "keywords": [
+        "pause",
+        "response",
+        "self-regulation"
+      ]
+    },
+    {
+      "title": "The Psychology of Anger.",
+      "hook": "What is anger really telling us?",
+      "speaker": "A client",
+      "problem": "I lose my temper over small things and then feel guilty.",
+      "lesson": [
+        "Anger is a signal that something important is threatened or a boundary has been crossed.",
+        "It prepares the body to act and can feel justified.",
+        "Anger becomes harmful when it is suppressed or acted out.",
+        "Anger often points to a value or a boundary that matters."
+      ],
+      "action": "Ask what the anger is protecting, then express the need without attacking.",
+      "line": "I'm angry because this matters to me. I need us to talk about it.",
+      "closing": "Listen to anger. Choose its expression.",
+      "keywords": [
+        "anger",
+        "boundaries",
+        "expression"
+      ]
+    },
+    {
+      "title": "Why Emotional Validation Matters.",
+      "hook": "Why does validation matter so much?",
+      "speaker": "A client",
+      "problem": "When I try to explain how I feel, people tell me I'm overreacting.",
+      "lesson": [
+        "Validation acknowledges a feeling as real without necessarily agreeing with it.",
+        "It reduces defensiveness and helps people feel understood.",
+        "Being understood makes it easier to change.",
+        "Validation is not agreement; you can accept a feeling and still disagree with the action."
+      ],
+      "action": "Reflect the feeling back before you offer advice or a different view.",
+      "line": "It makes sense that you feel that way. Tell me more.",
+      "closing": "Validation opens the door to change.",
+      "keywords": [
+        "validation",
+        "understanding",
+        "defensiveness"
+      ]
+    },
+    {
+      "title": "How to Develop Better Emotional Control.",
+      "hook": "How do you build emotional control?",
+      "speaker": "A student",
+      "problem": "My emotions run my day. How do I get better at managing them?",
+      "lesson": [
+        "Emotional control is the ability to tolerate a feeling without acting on it immediately.",
+        "It grows with sleep, stress management, naming and practice.",
+        "The goal is not to feel less but to choose what to do.",
+        "It also helps to plan what to do when a strong feeling arrives."
+      ],
+      "action": "Practise a pause routine when calm, so it is available when upset.",
+      "line": "I'll take ten minutes and come back to this.",
+      "closing": "Control is practice, not suppression.",
+      "keywords": [
+        "emotional control",
+        "tolerance",
+        "practice"
+      ]
+    },
+    {
+      "title": "The Difference Between Suppressing and Regulating Emotions.",
+      "hook": "Is suppressing a feeling the same as regulating it?",
+      "speaker": "A client",
+      "problem": "I push my feelings down and move on, but they keep coming back.",
+      "lesson": [
+        "Suppression pushes a feeling away; regulation changes how you relate to it.",
+        "Suppressed emotions often return as tension, symptoms or sudden outbursts.",
+        "Regulation notices the feeling and chooses a helpful response.",
+        "Both can look calm from the outside; the difference is what happens inside."
+      ],
+      "action": "Notice the feeling, name it, and decide whether to act, express or set it aside.",
+      "line": "I notice I'm tense. I'll come back to this tonight.",
+      "closing": "Regulate, don't bury.",
+      "keywords": [
+        "suppression",
+        "regulation",
+        "awareness"
+      ]
+    },
+    {
+      "title": "How to Begin a Professional Counseling Session.",
+      "hook": "How do you begin a counseling session?",
+      "speaker": "A counseling student",
+      "problem": "I freeze at the start of every session. What should the first minutes look like?",
+      "lesson": [
+        "Begin with a warm greeting, a check on the client's comfort, and a reminder of confidentiality and its limits.",
+        "Agree on the focus for the session and invite the client's priorities.",
+        "A clear opening creates safety and structure."
+      ],
+      "action": "Greet, check comfort, restate the limits, and ask what would make today useful.",
+      "line": "Welcome. What would be most useful for us to focus on today?",
+      "closing": "A good opening makes the session safer.",
+      "keywords": [
+        "opening",
+        "confidentiality",
+        "agenda"
+      ]
+    },
+    {
+      "title": "What Is Active Listening?",
+      "hook": "What is active listening?",
+      "speaker": "A counseling student",
+      "problem": "I listen, but clients still say they don't feel heard. What am I missing?",
+      "lesson": [
+        "Active listening means giving full attention and showing that you have understood.",
+        "It uses open questions, reflections, summaries and appropriate silence.",
+        "It is the foundation of the therapeutic relationship.",
+        "It also means noticing what is not being said."
+      ],
+      "action": "Reflect the feeling and the meaning back, then check that you got it right.",
+      "line": "It sounds like you're exhausted and unsure what to do next. Is that right?",
+      "closing": "Listening well is the first intervention.",
+      "keywords": [
+        "active listening",
+        "reflection",
+        "rapport"
+      ]
+    },
+    {
+      "title": "Demonstrating the Power of Open-Ended Questions.",
+      "hook": "Why do open questions matter?",
+      "speaker": "A counseling student",
+      "problem": "My clients answer my questions with one word. How do I get more?",
+      "lesson": [
+        "Open questions begin with what, how or could, and invite the client's own words.",
+        "Closed questions narrow the conversation and can feel like an interview.",
+        "Open questions followed by silence often bring the most important material.",
+        "Open questions can be followed by a reflection, so the client feels understood."
+      ],
+      "action": "Replace 'Did that upset you?' with 'What was that like for you?'",
+      "line": "What was that like for you?",
+      "closing": "Open the question, then wait.",
+      "keywords": [
+        "open questions",
+        "silence",
+        "invitation"
+      ]
+    },
+    {
+      "title": "How to Respond to a Client Who Is Crying.",
+      "hook": "What do you do when a client cries?",
+      "speaker": "A counseling student",
+      "problem": "When a client cries, I panic and start talking. What should I do instead?",
+      "lesson": [
+        "Crying is a natural release; it does not need to be stopped.",
+        "Stay present, offer tissues and allow silence.",
+        "Avoid rushing to comfort, reassure or interpret.",
+        "If the client is embarrassed, you can say that crying is welcome here."
+      ],
+      "action": "Slow down, stay with the client, and let them lead when they are ready.",
+      "line": "Take your time. I'm here.",
+      "closing": "Presence is the response. Silence is the space.",
+      "keywords": [
+        "crying",
+        "presence",
+        "silence"
+      ]
+    },
+    {
+      "title": "What Should a Counselor Do When a Client Remains Silent?",
+      "hook": "What does a client's silence mean?",
+      "speaker": "A counseling student",
+      "problem": "The client has been silent for several minutes. Should I fill the gap?",
+      "lesson": [
+        "Silence can mean reflection, safety, resistance, fear or simply thinking.",
+        "It can be therapeutic when the counselor stays calm and curious.",
+        "The counselor can name the silence and offer a choice."
+      ],
+      "action": "Wait, then name the silence gently and offer the client a choice about continuing.",
+      "line": "We've been quiet for a while. Would you like to keep going, or sit with it?",
+      "closing": "Silence is part of the conversation.",
+      "keywords": [
+        "silence",
+        "curiosity",
+        "choice"
+      ]
+    },
+    {
+      "title": "Demonstrating Empathetic Communication.",
+      "hook": "What does empathy sound like?",
+      "speaker": "A counseling student",
+      "problem": "I want to show empathy, but I end up sounding like I'm repeating the client.",
+      "lesson": [
+        "Empathy communicates that you understand the client's experience from their point of view.",
+        "It names the feeling and the meaning without adding judgement.",
+        "It is different from sympathy, which can keep the helper at a distance."
+      ],
+      "action": "Name the feeling and what it means for the client, then check your understanding.",
+      "line": "It sounds like you feel alone in this, and that is exhausting.",
+      "closing": "Empathy is understanding, not agreement.",
+      "keywords": [
+        "empathy",
+        "reflection",
+        "understanding"
+      ]
+    },
+    {
+      "title": "How to Build a Therapeutic Relationship.",
+      "hook": "How do you build a therapeutic relationship?",
+      "speaker": "A counseling student",
+      "problem": "Clients don't seem to trust me. How do I build the relationship?",
+      "lesson": [
+        "The therapeutic relationship rests on empathy, genuineness, respect and reliability.",
+        "It grows through consistency, clear boundaries and honest repair after misunderstandings.",
+        "The relationship itself is one of the strongest predictors of outcome.",
+        "Asking the client how the work feels can reveal problems early."
+      ],
+      "action": "Be consistent, keep your word, and ask the client how the work feels.",
+      "line": "How is this working for you so far?",
+      "closing": "The relationship is the method.",
+      "keywords": [
+        "therapeutic alliance",
+        "consistency",
+        "repair"
+      ]
+    },
+    {
+      "title": "The Difference Between Sympathy and Empathy.",
+      "hook": "What is the difference between sympathy and empathy?",
+      "speaker": "A counseling student",
+      "problem": "When clients are upset, I say 'I feel so sorry for you'. Is that empathy?",
+      "lesson": [
+        "Sympathy is feeling sorry for someone from a distance.",
+        "Empathy is stepping into their experience and communicating that understanding.",
+        "Empathy builds connection; sympathy can unintentionally create distance.",
+        "Empathy does not require you to have had the same experience."
+      ],
+      "action": "Replace 'I feel sorry for you' with a reflection of what they are experiencing.",
+      "line": "That sounds really painful. Tell me what it's been like for you.",
+      "closing": "Empathy joins. Sympathy stands apart.",
+      "keywords": [
+        "sympathy",
+        "empathy",
+        "connection"
+      ]
+    },
+    {
+      "title": "How to Summarise a Client's Story.",
+      "hook": "How do you summarise a client's story?",
+      "speaker": "A counseling student",
+      "problem": "Clients talk for a long time. How do I pull the story together without interrupting?",
+      "lesson": [
+        "A summary pulls together the main themes, feelings and patterns in a few sentences.",
+        "It shows the client they have been heard and helps them see their story more clearly.",
+        "It should end with a check, not a conclusion."
+      ],
+      "action": "Name the key points and the main feeling, then ask the client to correct you.",
+      "line": "So the main thread is that you feel unseen at home. Have I got that right?",
+      "closing": "Summarise to show, not to conclude.",
+      "keywords": [
+        "summary",
+        "themes",
+        "checking"
+      ]
+    },
+    {
+      "title": "Five Mistakes Beginner Counselors Should Avoid.",
+      "hook": "What mistakes do beginner counselors make?",
+      "speaker": "A counseling student",
+      "problem": "I want to avoid the common mistakes. What should I watch for?",
+      "lesson": [
+        "Common mistakes include giving advice too early, filling silences, judging, asking leading questions and losing boundaries.",
+        "They usually come from anxiety about doing the right thing.",
+        "Supervision and reflection help correct them.",
+        "Notice your own anxiety, and slow down rather than doing more."
+      ],
+      "action": "After each session, note one thing you did well and one thing to change.",
+      "line": "What did I do that helped, and what got in the way?",
+      "closing": "Reflect, supervise, improve.",
+      "keywords": [
+        "mistakes",
+        "supervision",
+        "reflection"
+      ]
+    },
+    {
+      "title": "Freud's Psychoanalytic Theory Explained in 60 Seconds.",
+      "hook": "What did Freud actually say?",
+      "speaker": "A student",
+      "problem": "Freud is mentioned everywhere, but what did he actually argue?",
+      "lesson": [
+        "Freud proposed that much of mental life is unconscious.",
+        "He described the id, ego and superego, and saw early experiences as influential.",
+        "His ideas are historically important, but many are not supported by modern evidence.",
+        "His ideas still shape how people talk about the mind."
+      ],
+      "action": "Learn the ideas as history, and check the evidence for each claim.",
+      "line": "Freud was asking questions that still matter, even where his answers fell short.",
+      "closing": "Know the history. Check the evidence.",
+      "keywords": [
+        "Freud",
+        "unconscious",
+        "evidence"
+      ]
+    },
+    {
+      "title": "Carl Rogers and Person-Centred Counseling.",
+      "hook": "What did Carl Rogers believe?",
+      "speaker": "A student",
+      "problem": "What is person-centred counseling, and what did Rogers say makes it work?",
+      "lesson": [
+        "Rogers argued that people grow when they feel genuinely understood and accepted.",
+        "Person-centred counseling offers empathy, congruence and unconditional positive regard.",
+        "The client leads the process; the counselor provides the conditions for change.",
+        "The counselor is not passive; the relationship itself is the intervention."
+      ],
+      "action": "Practise the three conditions in every conversation, not only in sessions.",
+      "line": "I'm with you. Tell me what this is like for you.",
+      "closing": "The conditions are the therapy.",
+      "keywords": [
+        "Rogers",
+        "person-centred",
+        "empathy"
+      ]
+    },
+    {
+      "title": "What Is Cognitive Behavioural Therapy?",
+      "hook": "What is cognitive behavioural therapy?",
+      "speaker": "A student",
+      "problem": "Everyone says CBT works, but what actually happens in it?",
+      "lesson": [
+        "CBT looks at how thoughts, feelings and behaviours influence each other.",
+        "It helps people identify unhelpful thought patterns and test them against evidence.",
+        "It is structured, practical and one of the most widely researched therapies.",
+        "It is usually time-limited and focused on current problems."
+      ],
+      "action": "Notice one unhelpful thought, write the evidence for and against it, and test it.",
+      "line": "What would I say to a friend who had this thought?",
+      "closing": "Test the thought, then change the behaviour.",
+      "keywords": [
+        "CBT",
+        "thoughts",
+        "behaviour"
+      ]
+    },
+    {
+      "title": "Understanding Maslow's Hierarchy of Needs.",
+      "hook": "What is Maslow's hierarchy of needs?",
+      "speaker": "A student",
+      "problem": "Is Maslow's pyramid still a useful way to understand motivation?",
+      "lesson": [
+        "Maslow proposed that people are motivated by needs, often pictured as a pyramid.",
+        "Basic needs such as safety and belonging tend to come before growth needs such as esteem.",
+        "It is a useful teaching model, but research does not support a strict order."
+      ],
+      "action": "Use it as a checklist: ask which need is unmet before judging the behaviour.",
+      "line": "Which need is most pressing for you right now?",
+      "closing": "A useful lens, not a strict ladder.",
+      "keywords": [
+        "Maslow",
+        "needs",
+        "motivation"
+      ]
+    },
+    {
+      "title": "Albert Bandura's Social Learning Theory.",
+      "hook": "How do people learn from others?",
+      "speaker": "A teacher",
+      "problem": "Why do children copy behaviour they see, even when nobody rewards them?",
+      "lesson": [
+        "Bandura showed that people learn by watching others and by seeing the consequences of behaviour.",
+        "Attention, retention, reproduction and motivation all influence learning.",
+        "Self-efficacy, or belief in one's ability, is central to whether a person tries.",
+        "People are more likely to copy models they see as similar to themselves."
+      ],
+      "action": "Model the behaviour you want, and point out the consequences that follow it.",
+      "line": "Watch how I do it, then try it yourself.",
+      "closing": "People learn what they see rewarded.",
+      "keywords": [
+        "Bandura",
+        "modelling",
+        "self-efficacy"
+      ]
+    },
+    {
+      "title": "What Is Attachment Theory in Adult Relationships?",
+      "hook": "How does attachment show up in adult relationships?",
+      "speaker": "A client",
+      "problem": "I pull away whenever a relationship gets close. Why do I do that?",
+      "lesson": [
+        "Adult attachment patterns often echo early ways of seeking and avoiding closeness.",
+        "Some adults seek reassurance; others avoid closeness or feel both at once.",
+        "Patterns can change through secure relationships and therapy."
+      ],
+      "action": "Notice your pattern in close relationships and name the need underneath it.",
+      "line": "I notice I pull away when things get close. I'd like to understand that.",
+      "closing": "Patterns are learned. They can be revised.",
+      "keywords": [
+        "attachment",
+        "intimacy",
+        "patterns"
+      ]
+    },
+    {
+      "title": "Understanding Behaviourism.",
+      "hook": "What is behaviourism?",
+      "speaker": "A student",
+      "problem": "What do behaviourists actually believe about learning?",
+      "lesson": [
+        "Behaviourism focuses on observable behaviour and how the environment shapes it.",
+        "Classical conditioning pairs stimuli; operant conditioning uses consequences such as reward and punishment.",
+        "It explains habit formation well, but it can underplay thoughts and emotions.",
+        "Reinforcement works best when it is immediate and consistent."
+      ],
+      "action": "Look at what happens just before and just after the behaviour you want to change.",
+      "line": "What does this behaviour gain, and what does it cost?",
+      "closing": "Context shapes behaviour. So does meaning.",
+      "keywords": [
+        "behaviourism",
+        "conditioning",
+        "reinforcement"
+      ]
+    },
+    {
+      "title": "Erikson's Eight Stages of Psychosocial Development.",
+      "hook": "What are Erikson's eight stages?",
+      "speaker": "A student",
+      "problem": "I can never remember Erikson's stages. What are they for?",
+      "lesson": [
+        "Erikson described eight stages, each with a crisis to resolve, such as trust versus mistrust.",
+        "The stages run from infancy to older adulthood.",
+        "The model is influential, though not all stages are equally supported by evidence.",
+        "Each stage builds on the ones before it."
+      ],
+      "action": "Match the stage to the person's current task and ask what would help.",
+      "line": "What is the main question this stage asks of you?",
+      "closing": "Each stage asks a question of us.",
+      "keywords": [
+        "Erikson",
+        "stages",
+        "psychosocial"
+      ]
+    },
+    {
+      "title": "What Is Humanistic Psychology?",
+      "hook": "What is humanistic psychology?",
+      "speaker": "A student",
+      "problem": "How is humanistic psychology different from psychoanalysis and behaviourism?",
+      "lesson": [
+        "Humanistic psychology focuses on the whole person, meaning, choice and personal growth.",
+        "It emphasises empathy, authenticity and the client's capacity for change.",
+        "It grew as a response to psychoanalysis and behaviourism.",
+        "It influenced person-centred therapy, Gestalt therapy and positive psychology, and still shapes how counselors think about growth, meaning and the helping relationship."
+      ],
+      "action": "Ask what matters to the person and what kind of life they want to build.",
+      "line": "What would a fuller life look like for you?",
+      "closing": "Meaning and growth are central.",
+      "keywords": [
+        "humanistic",
+        "growth",
+        "meaning"
+      ]
+    },
+    {
+      "title": "How Psychological Theories Help Counselors Understand Clients.",
+      "hook": "How do theories help counselors?",
+      "speaker": "A counseling student",
+      "problem": "With so many theories, how do I choose which one to use?",
+      "lesson": [
+        "Theories offer lenses, not labels, for understanding behaviour.",
+        "They help counselors choose interventions and explain what is happening.",
+        "Good practice uses theory alongside the client's own story and culture.",
+        "A theory that does not fit the client should be set aside."
+      ],
+      "action": "Choose a theory that fits the client, and check it with them rather than imposing it.",
+      "line": "This way of looking at it suggests that. Does that fit for you?",
+      "closing": "Theory is a lens, not a label.",
+      "keywords": [
+        "theory",
+        "lens",
+        "integration"
+      ]
+    }
+  ]
+}
