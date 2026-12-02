@@ -19,7 +19,7 @@ end to end so the whole pipeline can be judged — not just described.
 | Captions | Burned in, sentence level, safe zones respected | 2 lines max, all text ≥ 220 px from top / ≥ 320 px from bottom |
 | Hook | 0–2.5 s, upper third | "The first five years matter more than you think." |
 | Name card | 34.5 s lower third | Series signature from the playbook |
-| End card | 42.5–46.1 s | Wordmark + program + CTA + 988 disclaimer |
+| End card | 42.5–46.1 s | Wordmark + program + CTA (**tbuglobalextensionusa.com**) + 988 disclaimer |
 | Audio | −16.1 LUFS integrated, true peak −1.5 dBFS | Meets the spec in `../README.md` |
 | Colour | TV range, warm documentary grade, film grain, vignette | Guarded against the washy JPEG-range look |
 
@@ -69,10 +69,10 @@ burns the overlays, concatenates, loudness-normalises and muxes to the final MP4
 2. **Stills, not footage.** These are generated stills with camera moves. Real b-roll from a
    shoot — or AI video (Veo/Sora/Runway) using the prompts in the playbook — would add
    motion inside each shot. The shot list here is exactly what you'd hand a director.
-3. **Placeholder CTA.** `triunebiblicaluniversity.edu` and the program title
-   "M.A. in Children & Adolescent Psychology / Counseling" are **placeholders**. Confirm the
-   awarded degree title, the enrollment URL, and any accreditation wording with the Registrar
-   before publishing.
+3. **Program title still needs confirming.** The enrollment link is live and correct —
+   **tbuglobalextensionusa.com** — but the degree name
+   "M.A. in Children & Adolescent Psychology / Counseling" is still my working label. Confirm
+   the awarded title and any accreditation wording with the Registrar before publishing.
 4. **Series sting.** The 3-note audio signature on the end card isn't in yet.
 5. **Accessibility.** Burned captions are in, but no SRT sidecar is exported — YouTube's
    auto-captions will compete with the burned text. Upload the VO transcript as the caption track.

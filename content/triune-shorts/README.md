@@ -58,7 +58,7 @@ so the algorithm learns four distinct but related audiences, and each program ge
 **Series signatures (do these in every Short — they become the brand):**
 - **Cold open, zero intro.** Never "Hi, I'm…". Hook lands at frame 0.
 - **One name card at ~35 s:** lower-third `TRIUNE BIBLICAL UNIVERSITY · GLOBAL EXTENSION (USA)`.
-- **End card, last 3 s:** wordmark on deep navy + `Apply → triunebiblicaluniversity.edu`.
+- **End card, last 3 s:** wordmark on deep navy + `Apply or request information → tbuglobalextensionusa.com`.
 - **Same 3-note audio sting** on the CTA so returning viewers recognise you before they look.
 
 ---

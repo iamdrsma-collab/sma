@@ -12,7 +12,9 @@ timed for a 40–55 second Short.
 | [`02-counseling-psychology.md`](02-counseling-psychology.md) | M.A. — Counseling Psychology | 26–50 |
 | [`03-mental-health-counseling.md`](03-mental-health-counseling.md) | M.A. — Mental Health Counseling | 51–75 |
 | [`04-marriage-family-therapy.md`](04-marriage-family-therapy.md) | M.A. — Marriage & Family Therapy | 76–100 |
+| [`ALL-100-SHORTS.md`](ALL-100-SHORTS.md) | Every Short in one scrollable document (for sharing / review) | 01–100 |
 | [`production-tracker.csv`](production-tracker.csv) | Flat tracker for your content calendar | 100 rows |
+| [`sample-01/`](sample-01/) | **Built sample:** Short #01 rendered end to end — 46 s MP4, shot list, assets, rebuild script | 1 of 100 |
 
 ---
 
@@ -56,7 +58,7 @@ so the algorithm learns four distinct but related audiences, and each program ge
 **Series signatures (do these in every Short — they become the brand):**
 - **Cold open, zero intro.** Never "Hi, I'm…". Hook lands at frame 0.
 - **One name card at ~35 s:** lower-third `TRIUNE BIBLICAL UNIVERSITY · GLOBAL EXTENSION (USA)`.
-- **End card, last 3 s:** wordmark on deep navy + `Apply → triunebiblicaluniversity.edu`.
+- **End card, last 3 s:** wordmark on deep navy + `Apply or request information → tbuglobalextensionusa.com`.
 - **Same 3-note audio sting** on the CTA so returning viewers recognise you before they look.
 
 ---

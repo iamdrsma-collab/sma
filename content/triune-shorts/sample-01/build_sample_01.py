@@ -166,7 +166,12 @@ def endcard_png(path):
     d.line([W / 2 - 90, 630, W / 2 + 90, 630], fill=CLAY + (255,), width=3)
     center("M.A. in Children & Adolescent", f_prog, 690, (222, 214, 200))
     center("Psychology / Counseling", f_prog, 742, (222, 214, 200))
-    center("Apply  ->  triunebiblicaluniversity.edu", f_cta, 900, (255, 255, 255))
+    DOMAIN = "tbuglobalextensionusa.com"
+    center("Apply or request information", font(REG, 32), 866, (176, 184, 196))
+    dsize = 46
+    while dsize > 30 and d.textlength(DOMAIN, font=font(BOLD, dsize)) > 900:
+        dsize -= 2
+    center(DOMAIN, font(BOLD, dsize), 918, (255, 255, 255))
     center("Education, not therapy.", f_small, 1660, (150, 158, 172))
     center("In crisis? Call or text 988 (US) or your local emergency number.", f_small, 1700, (150, 158, 172))
     img.save(path)
