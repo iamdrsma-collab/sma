@@ -1,0 +1,15 @@
+{
+  "id": "33",
+  "out_dir": "shorts/33",
+  "out_file": "TRIUNE-Shorts-33-The-CBT-Triangle.mp4",
+  "program_lines": ["M.A. in Counseling Psychology"],
+  "domain": "tbuglobalextensionusa.com",
+  "hook": "Your feelings aren\u2019t facts. They\u2019re the output of two things you can change.",
+  "segments": [
+    {"image": "shorts/33/shots/s1_chalk.jpg",  "vo": "shorts/33/vo/vo1.mp3", "rate": 0.00038, "caption": "Thoughts. Feelings.\nBehaviour."},
+    {"image": "shorts/33/shots/s2_client.jpg", "vo": "shorts/33/vo/vo2.mp3", "rate": 0.00040, "caption": "\u201cI feel like a failure.\u201d"},
+    {"image": "shorts/33/shots/s3_think.jpg",  "vo": "shorts/33/vo/vo3.mp3", "rate": 0.00045, "caption": "What thought is producing it?"},
+    {"image": "shorts/33/shots/s4_notes.jpg",  "vo": "shorts/33/vo/vo4.mp3", "rate": 0.00055, "caption": "Test. Don\u2019t argue."},
+    {"image": "shorts/33/shots/s5_talk.jpg",   "vo": "shorts/33/vo/vo5.mp3", "rate": 0.00034, "caption": "Don\u2019t win the debate.\nLose the client."}
+  ]
+}
