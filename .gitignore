@@ -2,3 +2,4 @@
 __pycache__/
 *.pyc
 content/triune-shorts/sample-01/build/
+content/triune-shorts/shorts/*/build/

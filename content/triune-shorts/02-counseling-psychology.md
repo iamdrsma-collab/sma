@@ -1,5 +1,8 @@
 # 25 SHORTS · M.A. IN COUNSELING PSYCHOLOGY
 ### TRIUNE BIBLICAL UNIVERSITY — GLOBAL EXTENSION (USA)
+
+> **SPEC LOCK — 9:16.** Every Short in this program is vertical: **1080 × 1920, 30 fps, 38–55 s.** Visual prompts are written for a 9:16 frame, and `tools/short_builder.py` refuses to render anything that isn't 1080×1920.
+
 Shorts 26–50 · full spec and master prompt in [`README.md`](README.md)
 
 ---

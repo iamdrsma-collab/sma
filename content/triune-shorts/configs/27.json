@@ -1,0 +1,15 @@
+{
+  "id": "27",
+  "out_dir": "shorts/27",
+  "out_file": "TRIUNE-Shorts-27-Empathy-Is-Not-Sympathy.mp4",
+  "program_lines": ["M.A. in Counseling Psychology"],
+  "domain": "tbuglobalextensionusa.com",
+  "hook": "Stop confusing sympathy with empathy.",
+  "segments": [
+    {"image": "shorts/27/shots/s1_chairs.jpg",    "vo": "shorts/27/vo/vo1.mp3", "rate": 0.00040, "caption": "Sympathy is a position.\nEmpathy is a movement."},
+    {"image": "shorts/27/shots/s2_leaning.jpg",   "vo": "shorts/27/vo/vo2.mp3", "rate": 0.00036, "caption": "Perspective-taking. No judgment.\nNaming the feeling."},
+    {"image": "shorts/27/shots/s3_listening.jpg", "vo": "shorts/27/vo/vo3.mp3", "rate": 0.00050, "caption": "\u201cThat sounds lonely.\u201d\nNot \u201cat least you have your health.\u201d"},
+    {"image": "shorts/27/shots/s4_wall.jpg",      "vo": "shorts/27/vo/vo4.mp3", "rate": 0.00060, "caption": "A wall, dressed up as comfort."},
+    {"image": "shorts/27/shots/s5_seminar.jpg",   "vo": "shorts/27/vo/vo5.mp3", "rate": 0.00036, "caption": "Empathy can be trained.\nThat\u2019s what we train."}
+  ]
+}

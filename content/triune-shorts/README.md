@@ -14,9 +14,18 @@ timed for a 40–55 second Short.
 | [`04-marriage-family-therapy.md`](04-marriage-family-therapy.md) | M.A. — Marriage & Family Therapy | 76–100 |
 | [`ALL-100-SHORTS.md`](ALL-100-SHORTS.md) | Every Short in one scrollable document (for sharing / review) | 01–100 |
 | [`production-tracker.csv`](production-tracker.csv) | Flat tracker for your content calendar | 100 rows |
-| [`sample-01/`](sample-01/) | **Built sample:** Short #01 rendered end to end — 46 s MP4, shot list, assets, rebuild script | 1 of 100 |
+| [`sample-01/`](sample-01/) | **Built:** #01 — Children & Adolescent — 46.1 s MP4 | 1 of 100 |
+| [`shorts/27/`](shorts/27/) | **Built:** #27 — Counseling Psychology — 46.9 s MP4 | 1 of 100 |
+| [`shorts/51/`](shorts/51/) | **Built:** #51 — Mental Health Counseling — 53.7 s MP4 | 1 of 100 |
+| [`shorts/79/`](shorts/79/) | **In production:** #79 — Marriage & Family Therapy | 1 of 100 |
+| [`tools/short_builder.py`](tools/short_builder.py) | Reusable renderer + 9:16 guard; configs in `configs/` | 4 programs |
 
 ---
+
+> **SPEC LOCK — 9:16.** Every Short in this pack is vertical: **1080 × 1920, 30 fps, 38–55 s.**
+> All visual prompts are written for a 9:16 frame, all burned text sits inside the Shorts safe
+> zones (≥220 px from top, ≥320 px from bottom), and `tools/short_builder.py` hard-fails if a
+> render comes out at any other resolution.
 
 ## 1. Why this content mix works for enrollment
 
