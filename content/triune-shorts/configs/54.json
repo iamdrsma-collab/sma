@@ -1,0 +1,15 @@
+{
+  "id": "54",
+  "out_dir": "shorts/54",
+  "out_file": "TRIUNE-Shorts-54-Panic-Or-Heart-Attack.mp4",
+  "program_lines": ["M.A. in Mental Health Counseling"],
+  "domain": "tbuglobalextensionusa.com",
+  "hook": "A panic attack can feel exactly like a heart attack.",
+  "segments": [
+    {"image": "shorts/54/shots/s1_kerb.jpg",     "vo": "shorts/54/vo/vo1.mp3", "rate": 0.00038, "caption": "It can feel exactly like\na heart attack."},
+    {"image": "shorts/54/shots/s2_corridor.jpg", "vo": "shorts/54/vo/vo2.mp3", "rate": 0.00040, "caption": "New, severe, or unsure?\nTreat it as medical."},
+    {"image": "shorts/54/shots/s3_bathroom.jpg", "vo": "shorts/54/vo/vo3.mp3", "rate": 0.00036, "caption": "A false alarm.\nIt peaks, and it passes."},
+    {"image": "shorts/54/shots/s4_breath.jpg",   "vo": "shorts/54/vo/vo4.mp3", "rate": 0.00045, "caption": "Slow the out-breath.\nStop fighting it."},
+    {"image": "shorts/54/shots/s5_bench.jpg",    "vo": "shorts/54/vo/vo5.mp3", "rate": 0.00034, "caption": "Reassurance doesn\u2019t treat panic.\nUnderstanding the loop does."}
+  ]
+}

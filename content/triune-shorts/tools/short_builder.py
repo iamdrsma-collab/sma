@@ -75,11 +75,17 @@ def assert_nine_by_sixteen(path):
 
 
 # ---------------------------------------------------------------- overlays
-def caption_png(text, path, size=58, y_center=1455, max_w=880):
+def caption_png(text, path, size=58, y_center=1455, max_w=880, max_lines=2):
     img = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(img)
+    # auto-fit: shrink the type until the caption holds to max_lines (2 = spec)
+    lines = []
+    for size in range(58, 38, -2):
+        fnt = font(BOLD, size)
+        lines = wrap_center(d, text, fnt, max_w)
+        if len(lines) <= max_lines:
+            break
     fnt = font(BOLD, size)
-    lines = wrap_center(d, text, fnt, max_w)
     lh = int(size * 1.28)
     block_h = lh * len(lines)
     pad_y, pad_x = 34, 46

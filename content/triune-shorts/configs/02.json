@@ -1,0 +1,15 @@
+{
+  "id": "02",
+  "out_dir": "shorts/02",
+  "out_file": "TRIUNE-Shorts-02-Shy-Or-Anxious.mp4",
+  "program_lines": ["M.A. in Children & Adolescent", "Psychology / Counseling"],
+  "domain": "tbuglobalextensionusa.com",
+  "hook": "Shy or anxious? Most adults miss the difference.",
+  "segments": [
+    {"image": "shorts/02/shots/s1_party.jpg",    "vo": "shorts/02/vo/vo1.mp3", "rate": 0.00040, "caption": "Shy is temperament.\nAnxiety costs a child something."},
+    {"image": "shorts/02/shots/s2_doorway.jpg",  "vo": "shorts/02/vo/vo2.mp3", "rate": 0.00045, "caption": "1. Avoidance that grows."},
+    {"image": "shorts/02/shots/s3_sunday.jpg",   "vo": "shorts/02/vo/vo3.mp3", "rate": 0.00038, "caption": "2. Sunday-night stomach aches."},
+    {"image": "shorts/02/shots/s4_aftermath.jpg","vo": "shorts/02/vo/vo4.mp3", "rate": 0.00045, "caption": "3. The meltdown after, not during."},
+    {"image": "shorts/02/shots/s5_circle.jpg",   "vo": "shorts/02/vo/vo5.mp3", "rate": 0.00036, "caption": "Shy children warm up.\nAnxious children pay a price."}
+  ]
+}

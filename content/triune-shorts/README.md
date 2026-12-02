@@ -18,6 +18,8 @@ timed for a 40–55 second Short.
 | [`shorts/27/`](shorts/27/) | **Built:** #27 — Counseling Psychology — 46.9 s MP4 | 1 of 100 |
 | [`shorts/51/`](shorts/51/) | **Built:** #51 — Mental Health Counseling — 53.7 s MP4 | 1 of 100 |
 | [`shorts/79/`](shorts/79/) | **Built:** #79 — Marriage & Family Therapy — 54.7 s MP4 | 1 of 100 |
+| [`shorts/02/`](shorts/02/) | **Built:** #02 — Children & Adolescent — 46.1 s MP4 | 1 of 100 |
+| [`shorts/54/`](shorts/54/) | **In production:** #54 — Mental Health Counseling (2 VO clips to finish) | 1 of 100 |
 | [`tools/short_builder.py`](tools/short_builder.py) | Reusable renderer + 9:16 guard; configs in `configs/` | 4 configs |
 
 ---
