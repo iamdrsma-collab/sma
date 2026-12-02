@@ -1,0 +1,15 @@
+{
+  "id": "04",
+  "out_dir": "shorts/04",
+  "out_file": "TRIUNE-Shorts-04-Teenage-Brain-Under-Construction.mp4",
+  "program_lines": ["M.A. in Children & Adolescent", "Psychology / Counseling"],
+  "domain": "tbuglobalextensionusa.com",
+  "hook": "Your teen isn\u2019t reckless. Their brain is unfinished.",
+  "segments": [
+    {"image": "shorts/04/shots/s1_bridge.jpg",    "vo": "shorts/04/vo/vo1.mp3", "rate": 0.00038, "caption": "The last part to mature:\njudgment."},
+    {"image": "shorts/04/shots/s2_car_night.jpg", "vo": "shorts/04/vo/vo2.mp3", "rate": 0.00040, "caption": "Reward is at full power."},
+    {"image": "shorts/04/shots/s3_wheel.jpg",     "vo": "shorts/04/vo/vo3.mp3", "rate": 0.00050, "caption": "A race car.\nBrakes still being installed."},
+    {"image": "shorts/04/shots/s4_table.jpg",     "vo": "shorts/04/vo/vo4.mp3", "rate": 0.00036, "caption": "Not an excuse.\nA design specification."},
+    {"image": "shorts/04/shots/s5_dawn.jpg",      "vo": "shorts/04/vo/vo5.mp3", "rate": 0.00034, "caption": "Lectures fail. Structure works."}
+  ]
+}
