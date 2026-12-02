@@ -1,0 +1,15 @@
+{
+  "id": "53",
+  "out_dir": "shorts/53",
+  "out_file": "TRIUNE-Shorts-53-The-Anxiety-Cycle.mp4",
+  "program_lines": ["M.A. in Mental Health Counseling"],
+  "domain": "tbuglobalextensionusa.com",
+  "hook": "Anxiety survives on the thing you do to make it go away.",
+  "segments": [
+    {"image": "shorts/53/shots/s1_phone.jpg",  "vo": "shorts/53/vo/vo1.mp3", "rate": 0.00038, "caption": "Trigger. Appraisal.\nAvoidance."},
+    {"image": "shorts/53/shots/s2_coat.jpg",   "vo": "shorts/53/vo/vo2.mp3", "rate": 0.00040, "caption": "Do something to feel safer."},
+    {"image": "shorts/53/shots/s3_check.jpg",  "vo": "shorts/53/vo/vo3.mp3", "rate": 0.00050, "caption": "Relief is the reinforcer."},
+    {"image": "shorts/53/shots/s4_small.jpg",  "vo": "shorts/53/vo/vo4.mp3", "rate": 0.00036, "caption": "The safe world\ngets smaller."},
+    {"image": "shorts/53/shots/s5_out.jpg",    "vo": "shorts/53/vo/vo5.mp3", "rate": 0.00034, "caption": "That\u2019s why the treatment\nis exposure."}
+  ]
+}
