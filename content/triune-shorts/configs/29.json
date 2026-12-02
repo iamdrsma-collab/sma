@@ -1,0 +1,47 @@
+{
+  "id": "29",
+  "out_dir": "shorts/29",
+  "out_file": "TRIUNE-Shorts-29-Stop-Asking-Why.mp4",
+  "program_lines": [
+    "M.A. in Counseling Psychology"
+  ],
+  "domain": "tbuglobalextensionusa.com",
+  "hook": "The question that shuts down more sessions than any other.",
+  "segments": [
+    {
+      "image": "shorts/29/shots/s1_folded.jpg",
+      "vo": "shorts/29/vo/vo1.mp3",
+      "rate": 0.00038,
+      "caption": "“Why did you do that?”\nSounds like an accusation.",
+      "tail": 0.95
+    },
+    {
+      "image": "shorts/29/shots/s2_hands.jpg",
+      "vo": "shorts/29/vo/vo2.mp3",
+      "rate": 0.00045,
+      "caption": "A justification is rehearsed.\nYou learn nothing.",
+      "tail": 0.95
+    },
+    {
+      "image": "shorts/29/shots/s3_lean.jpg",
+      "vo": "shorts/29/vo/vo3.mp3",
+      "rate": 0.0004,
+      "caption": "What was happening?\nWhat did you need?",
+      "tail": 0.95
+    },
+    {
+      "image": "shorts/29/shots/s4_pause.jpg",
+      "vo": "shorts/29/vo/vo4.mp3",
+      "rate": 0.0005,
+      "caption": "What would you have\nwanted to say?",
+      "tail": 0.95
+    },
+    {
+      "image": "shorts/29/shots/s5_open.jpg",
+      "vo": "shorts/29/vo/vo5.mp3",
+      "rate": 0.00034,
+      "caption": "Why invites a case.\nWhat invites the truth.",
+      "tail": 0.95
+    }
+  ]
+}

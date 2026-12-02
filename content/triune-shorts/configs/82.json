@@ -1,0 +1,15 @@
+{
+  "id": "82",
+  "out_dir": "shorts/82",
+  "out_file": "TRIUNE-Shorts-82-The-Cycle-Underneath.mp4",
+  "program_lines": ["M.A. in Marriage & Family Therapy"],
+  "domain": "tbuglobalextensionusa.com",
+  "hook": "Under every argument is one sentence neither of them can say.",
+  "segments": [
+    {"image": "shorts/82/shots/s1_distance.jpg", "vo": "shorts/82/vo/vo1.mp3", "rate": 0.00038, "caption": "Under the argument,\na sentence nobody says."},
+    {"image": "shorts/82/shots/s2_reach.jpg",    "vo": "shorts/82/vo/vo2.mp3", "rate": 0.00045, "caption": "\u201cAre you there for me?\u201d"},
+    {"image": "shorts/82/shots/s3_chairs.jpg",   "vo": "shorts/82/vo/vo3.mp3", "rate": 0.00036, "caption": "Pursue. Withdraw.\nAnger is secondary."},
+    {"image": "shorts/82/shots/s4_speaks.jpg",   "vo": "shorts/82/vo/vo4.mp3", "rate": 0.00035, "caption": "\u201cI feel like I disappear.\u201d"},
+    {"image": "shorts/82/shots/s5_soft.jpg",     "vo": "shorts/82/vo/vo5.mp3", "rate": 0.00034, "caption": "A corrective emotional experience."}
+  ]
+}

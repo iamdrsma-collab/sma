@@ -1,0 +1,47 @@
+{
+  "id": "79",
+  "out_dir": "shorts/79",
+  "out_file": "TRIUNE-Shorts-79-The-Pursuer-Distancer-Dance.mp4",
+  "program_lines": [
+    "M.A. in Marriage & Family Therapy"
+  ],
+  "domain": "tbuglobalextensionusa.com",
+  "hook": "One partner chases. One retreats. Both want the same thing.",
+  "segments": [
+    {
+      "image": "shorts/79/shots/s1_beach.jpg",
+      "vo": "shorts/79/vo/vo1.mp3",
+      "rate": 0.0004,
+      "caption": "One chases. One retreats.",
+      "tail": 0.32
+    },
+    {
+      "image": "shorts/79/shots/s2_doorway.jpg",
+      "vo": "shorts/79/vo/vo2.mp3",
+      "rate": 0.00045,
+      "caption": "Connection versus safety.",
+      "tail": 0.32
+    },
+    {
+      "image": "shorts/79/shots/s3_livingroom.jpg",
+      "vo": "shorts/79/vo/vo3.mp3",
+      "rate": 0.00038,
+      "caption": "“You never talk to me.”",
+      "tail": 0.32
+    },
+    {
+      "image": "shorts/79/shots/s4_therapy.jpg",
+      "vo": "shorts/79/vo/vo4.mp3",
+      "rate": 0.0005,
+      "caption": "Slow the cycle down.",
+      "tail": 0.32
+    },
+    {
+      "image": "shorts/79/shots/s5_hands.jpg",
+      "vo": "shorts/79/vo/vo5.mp3",
+      "rate": 0.00034,
+      "caption": "Fear of being unimportant.\nFear of being inadequate.",
+      "tail": 0.32
+    }
+  ]
+}

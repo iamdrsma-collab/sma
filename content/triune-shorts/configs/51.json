@@ -1,0 +1,15 @@
+{
+  "id": "51",
+  "out_dir": "shorts/51",
+  "out_file": "TRIUNE-Shorts-51-What-An-MHC-Actually-Does.mp4",
+  "program_lines": ["M.A. in Mental Health Counseling"],
+  "domain": "tbuglobalextensionusa.com",
+  "hook": "The most common job in mental health has a name most people don\u2019t know.",
+  "segments": [
+    {"image": "shorts/51/shots/s1_blinds.jpg",   "vo": "shorts/51/vo/vo1.mp3", "rate": 0.00040, "caption": "One of the largest workforces\nin American mental health."},
+    {"image": "shorts/51/shots/s2_notes.jpg",    "vo": "shorts/51/vo/vo2.mp3", "rate": 0.00050, "caption": "Assess. Diagnose. Treat."},
+    {"image": "shorts/51/shots/s3_corridor.jpg", "vo": "shorts/51/vo/vo3.mp3", "rate": 0.00040, "caption": "Agencies. Hospitals. Schools.\nPrivate practice. Telehealth."},
+    {"image": "shorts/51/shots/s4_twochairs.jpg","vo": "shorts/51/vo/vo4.mp3", "rate": 0.00036, "caption": "Hold a diagnosis and a person\nat the same time."},
+    {"image": "shorts/51/shots/s5_key.jpg",      "vo": "shorts/51/vo/vo5.mp3", "rate": 0.00060, "caption": "Check your state board. Always."}
+  ]
+}
