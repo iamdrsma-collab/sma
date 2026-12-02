@@ -14,6 +14,7 @@ timed for a 40–55 second Short.
 | [`04-marriage-family-therapy.md`](04-marriage-family-therapy.md) | M.A. — Marriage & Family Therapy | 76–100 |
 | [`ALL-100-SHORTS.md`](ALL-100-SHORTS.md) | Every Short in one scrollable document (for sharing / review) | 01–100 |
 | [`production-tracker.csv`](production-tracker.csv) | Flat tracker for your content calendar | 100 rows |
+| [`sample-01/`](sample-01/) | **Built sample:** Short #01 rendered end to end — 46 s MP4, shot list, assets, rebuild script | 1 of 100 |
 
 ---
 
