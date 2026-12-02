@@ -16,6 +16,12 @@ timed for a 40–55 second Short.
 | [`production-tracker.csv`](production-tracker.csv) | Flat tracker for your content calendar | 100 rows |
 | [`sample-01/`](sample-01/) | **Built:** #01 — Children & Adolescent — 46.1 s MP4 | 1 of 100 |
 | [`shorts/04/`](shorts/04/) | **Built:** #04 — Children & Adolescent — 42.6 s MP4 | 1 of 100 |
+| [`shorts/53/`](shorts/53/) | **Built:** #53 — Mental Health Counseling — 45.1 s MP4 | 1 of 100 |
+| [`shorts/93/`](shorts/93/) | **Built:** #93 — Marriage & Family Therapy — 45.4 s MP4 | 1 of 100 |
+| [`shorts/33/`](shorts/33/) | **Built:** #33 — Counseling Psychology — 43.8 s MP4 | 1 of 100 |
+| [`shorts/80/`](shorts/80/) | **Built:** #80 — Marriage & Family Therapy — 56.9 s MP4 — **outlier, see note** | 1 of 100 |
+| [`shorts/12/`](shorts/12/) | **Built:** #12 — Children & Adolescent — 46.8 s · `CRISIS` badge | 1 of 100 |
+| [`shorts/13/`](shorts/13/) | **Built:** #13 — Children & Adolescent — 48.4 s · `CRISIS` badge | 1 of 100 |
 | [`shorts/29/`](shorts/29/) | **Built:** #29 — Counseling Psychology — 39.2 s MP4 | 1 of 100 |
 | [`shorts/82/`](shorts/82/) | **Built:** #82 — Marriage & Family Therapy — 55.0 s MP4 | 1 of 100 |
 | [`shorts/27/`](shorts/27/) | **Built:** #27 — Counseling Psychology — 46.9 s MP4 | 1 of 100 |
@@ -166,3 +172,20 @@ Education, not therapy. If you are in crisis, call or text 988 (US).
 Shorts **02, 04, 12, 27, 29, 33, 51, 54, 79, 82** — highest hook strength, lowest production
 cost (single subject, one room, no child actors), and they cover all four programs so you can
 test which audience responds before committing budget.
+
+---
+
+## Rebuilding a sample
+
+The renderer needs three Python packages; the ffmpeg binary ships inside `imageio-ffmpeg`.
+In a fresh sandbox or CI job the virtualenv must be recreated before rendering — it is
+gitignored and does not survive between sessions:
+
+```bash
+python3 -m venv .venv && .venv/bin/pip install -r content/triune-shorts/requirements.txt
+cd content/triune-shorts
+/home/user/sma/.venv/bin/python tools/short_builder.py configs/53.json
+```
+
+Each render prints `9:16 guard OK -> 1080x1920` per segment and refuses to finish at any
+other resolution.

@@ -175,6 +175,24 @@ def endcard_png(path, program_lines, domain, footers):
     img.save(path)
 
 
+def crisis_badge_png(path, text="In crisis? Call or text 988 (US)"):
+    """Small persistent badge for CRISIS-flagged Shorts. Sits at y=1180:
+    below the name card (1010) and above the caption band (1455)."""
+    img = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(img)
+    fnt = font(BOLD, 30)
+    tw = d.textlength(text, font=fnt)
+    x0 = (W - (tw + 72)) // 2
+    y0 = 1180
+    band = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    ImageDraw.Draw(band).rounded_rectangle(
+        [x0, y0, x0 + tw + 72, y0 + 62], radius=31, fill=(120, 26, 32, 205))
+    img = Image.alpha_composite(img, band)
+    d = ImageDraw.Draw(img)
+    d.text((x0 + 36, y0 + 15), text, font=fnt, fill=(255, 245, 240, 255))
+    img.save(path)
+
+
 # ---------------------------------------------------------------- build
 def build(cfg_path):
     cfg = json.load(open(cfg_path))
@@ -188,8 +206,10 @@ def build(cfg_path):
     hook_p = os.path.join(build_dir, "hook.png")
     lt_p = os.path.join(build_dir, "lower_third.png")
     ec_p = os.path.join(build_dir, "endcard.png")
+    crisis_p = os.path.join(build_dir, "crisis.png")
     hook_png(cfg["hook"], hook_p)
     lower_third_png(lt_p)
+    crisis_badge_png(crisis_p)
     endcard_png(ec_p, cfg["program_lines"], cfg["domain"],
                 cfg.get("footers", ["Education, not therapy.",
                                     "In crisis? Call or text 988 (US) or your local emergency number."]))
@@ -210,13 +230,17 @@ def build(cfg_path):
         inputs = ["-loop", "1", "-framerate", str(FPS), "-t", f"{s['dur']}", "-i", s["img"],
                   "-i", s["vo"],
                   "-loop", "1", "-framerate", str(FPS), "-t", f"{s['dur']}", "-i", s["cap"]]
-        nxt, hook_idx, lt_idx = 3, None, None
+        nxt, hook_idx, lt_idx, crisis_idx = 3, None, None, None
         if i == 1:
             inputs += ["-loop", "1", "-framerate", str(FPS), "-t", "2.6", "-i", hook_p]
             hook_idx, nxt = nxt, nxt + 1
-        if i == len(segs):
+        if i == len(segs) and not cfg.get("crisis_badge"):
+            # CRISIS Shorts drop the brand card: the 988 badge must not compete for the eye
             inputs += ["-loop", "1", "-framerate", str(FPS), "-t", f"{s['dur']}", "-i", lt_p]
             lt_idx, nxt = nxt, nxt + 1
+        if i == len(segs) and cfg.get("crisis_badge"):
+            inputs += ["-loop", "1", "-framerate", str(FPS), "-t", f"{s['dur']}", "-i", crisis_p]
+            crisis_idx, nxt = nxt, nxt + 1
 
         d = s["dur"]
         fc = (f"[0:v]scale=1350:2400:force_original_aspect_ratio=increase,crop=1350:2400,setsar=1,"
@@ -237,6 +261,10 @@ def build(cfg_path):
             fc += (f"[{lt_idx}:v]format=rgba,fade=in:st=2.0:d=0.5:alpha=1[lt];"
                    f"[{last}][lt]overlay=0:0:enable='between(t,2.0,{d})'[v3];")
             last = "v3"
+        if crisis_idx is not None:
+            fc += (f"[{crisis_idx}:v]format=rgba,fade=in:st=0.9:d=0.45:alpha=1[cr];"
+                   f"[{last}][cr]overlay=0:0:enable='between(t,0.9,{d})'[v4];")
+            last = "v4"
         if i == 1:
             fc = fc.replace(f"[{last}]scale=in_range", f"[{last}]fade=in:st=0:d=0.40,scale=in_range", 1)
         if i == len(segs):

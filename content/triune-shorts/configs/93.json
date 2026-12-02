@@ -1,0 +1,15 @@
+{
+  "id": "93",
+  "out_dir": "shorts/93",
+  "out_file": "TRIUNE-Shorts-93-Externalise-The-Problem.mp4",
+  "program_lines": ["M.A. in Marriage & Family Therapy"],
+  "domain": "tbuglobalextensionusa.com",
+  "hook": "Stop asking what\u2019s wrong with the child.",
+  "segments": [
+    {"image": "shorts/93/shots/s1_parent.jpg", "vo": "shorts/93/vo/vo1.mp3", "rate": 0.00038, "caption": "Wrong question."},
+    {"image": "shorts/93/shots/s2_apart.jpg",  "vo": "shorts/93/vo/vo2.mp3", "rate": 0.00045, "caption": "Separate the person\nfrom the problem."},
+    {"image": "shorts/93/shots/s3_gate.jpg",   "vo": "shorts/93/vo/vo3.mp3", "rate": 0.00036, "caption": "\u201cThe anxiety has been visiting.\u201d"},
+    {"image": "shorts/93/shots/s4_play.jpg",   "vo": "shorts/93/vo/vo4.mp3", "rate": 0.00034, "caption": "A relationship\nwith a problem."},
+    {"image": "shorts/93/shots/s5_room.jpg",   "vo": "shorts/93/vo/vo5.mp3", "rate": 0.00034, "caption": "Relationships can be\nrenegotiated."}
+  ]
+}

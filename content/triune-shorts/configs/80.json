@@ -1,0 +1,15 @@
+{
+  "id": "80",
+  "out_dir": "shorts/80",
+  "out_file": "TRIUNE-Shorts-80-The-Four-Horsemen.mp4",
+  "program_lines": ["M.A. in Marriage & Family Therapy"],
+  "domain": "tbuglobalextensionusa.com",
+  "hook": "Four behaviours predict divorce better than almost anything else.",
+  "segments": [
+    {"image": "shorts/80/shots/s1_table.jpg",  "vo": "shorts/80/vo/vo1.mp3", "rate": 0.00038, "caption": "Four behaviours.\nOne strong prediction."},
+    {"image": "shorts/80/shots/s2_turn.jpg",   "vo": "shorts/80/vo/vo2.mp3", "rate": 0.00040, "caption": "Criticism. Contempt."},
+    {"image": "shorts/80/shots/s3_window.jpg", "vo": "shorts/80/vo/vo3.mp3", "rate": 0.00038, "caption": "Defensiveness.\nStonewalling."},
+    {"image": "shorts/80/shots/s4_palm.jpg",   "vo": "shorts/80/vo/vo4.mp3", "rate": 0.00045, "caption": "Gentle start-up.\nAppreciation, out loud."},
+    {"image": "shorts/80/shots/s5_mug.jpg",    "vo": "shorts/80/vo/vo5.mp3", "rate": 0.00034, "caption": "Learned behaviour\ncan be unlearned."}
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "12",
+  "out_dir": "shorts/12",
+  "out_file": "TRIUNE-Shorts-12-Trauma-Informed-In-45-Seconds.mp4",
+  "program_lines": ["M.A. in Children & Adolescent", "Psychology / Counseling"],
+  "domain": "tbuglobalextensionusa.com",
+  "crisis_badge": true,
+  "hook": "Four words change how you treat a traumatised child.",
+  "segments": [
+    {"image": "shorts/12/shots/s1_corridor.jpg", "vo": "shorts/12/vo/vo1.mp3", "rate": 0.00038, "caption": "Safety. Choice.\nTrust. Collaboration."},
+    {"image": "shorts/12/shots/s2_level.jpg",    "vo": "shorts/12/vo/vo2.mp3", "rate": 0.00040, "caption": "\u201cAm I safe right now?\u201d"},
+    {"image": "shorts/12/shots/s3_hands.jpg",    "vo": "shorts/12/vo/vo3.mp3", "rate": 0.00036, "caption": "Answer with the room,\nbefore the words."},
+    {"image": "shorts/12/shots/s4_choose.jpg",   "vo": "shorts/12/vo/vo4.mp3", "rate": 0.00045, "caption": "Two options, not one order.\nControl is medicine."},
+    {"image": "shorts/12/shots/s5_desk.jpg",     "vo": "shorts/12/vo/vo5.mp3", "rate": 0.00034, "caption": "A child who can learn,\nor one scanning the room."}
+  ]
+}
