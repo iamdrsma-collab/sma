@@ -1,0 +1,44 @@
+{
+  "id": "13",
+  "out_dir": "shorts/13",
+  "out_file": "TRIUNE-Shorts-13-Self-Harm-Signs-Adults-Talk-Past.mp4",
+  "program_lines": [
+    "M.A. in Children & Adolescent",
+    "Psychology / Counseling"
+  ],
+  "domain": "tbuglobalextensionusa.com",
+  "crisis_badge": true,
+  "hook": "The signs adults talk past, every single week.",
+  "segments": [
+    {
+      "image": "shorts/13/shots/s1_sleeves.jpg",
+      "vo": "shorts/13/vo/vo1.mp3",
+      "rate": 0.0004,
+      "caption": "Most adults miss every one of these."
+    },
+    {
+      "image": "shorts/13/shots/s2_bands.jpg",
+      "vo": "shorts/13/vo/vo2.mp3",
+      "rate": 0.00045,
+      "caption": "Long sleeves in hot weather.\nUnexplained marks."
+    },
+    {
+      "image": "shorts/13/shots/s3_door.jpg",
+      "vo": "shorts/13/vo/vo3.mp3",
+      "rate": 0.00038,
+      "caption": "A new need for privacy."
+    },
+    {
+      "image": "shorts/13/shots/s4_bed.jpg",
+      "vo": "shorts/13/vo/vo4.mp3",
+      "rate": 0.00034,
+      "caption": "“I’ve noticed.\nI’m not going anywhere.”"
+    },
+    {
+      "image": "shorts/13/shots/s5_room.jpg",
+      "vo": "shorts/13/vo/vo5.mp3",
+      "rate": 0.00034,
+      "caption": "Asking doesn’t plant the idea."
+    }
+  ]
+}
